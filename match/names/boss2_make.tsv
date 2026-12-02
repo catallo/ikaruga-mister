@@ -1,0 +1,1 @@
+8C0A49AC	boss2_make	func	makes the second boss (task boss2_update, draw 8C0A2064, work 0x7A8, list 3): its five node trees (+0x354) with their draw and before routines, five hit objects, two side pieces; the work cleared; its hurt count by the difficulty

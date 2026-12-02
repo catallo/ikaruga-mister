@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C063C24	sdShotStop	func	stops a one-shot port: host command 0x12 (its port, and whether its release is not enabled)
+8C063CA8	sdShotStopAll	func	stops every one-shot port: host command 0x1F

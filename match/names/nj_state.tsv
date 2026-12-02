@@ -1,0 +1,18 @@
+# address	name	kind	comment   (match/src/nj_state.c: Ninja's draw state, the buffers' headers, the background)
+8C0553EE	njTextureFilterMode	func	(mode): the filter bits (13-14) of the blend word
+8C05545E	njColorBlendingMode	func	(target, mode): the source (target 0) or destination blend factor from nj_blend_tab, or mode 0: the alpha bits
+8C055850	njSetBackColor	func	(col1, col2, col3): the background plane (three vertices) to kmSetBackGroundRenderState and kmSetBackGroundPlane
+8C058124	njStartVertexNonTexOpaque	func	(): a plain opaque buffer's header at the record's buffer; returns the first vertex block
+8C058156	njStartVertexNonTexTrans	func	(): a plain translucent buffer's header (the record's word 2); returns the first vertex block
+8C058182	njStartVertexTexOpaque	func	(): a textured opaque buffer's header (words 0 to 3); returns the first vertex block
+8C0581BA	njStartVertexTexTrans	func	(): a textured translucent buffer's header (the record's word 2); returns the first vertex block
+8C05868A	njEndVertex	func	(p): writes p to the word njStartVertex* set as the buffer's end
+8C0586D4	njSetkmColorMode	func	(mode): the PVR colour mode: word 0 (bit 7 by the flags), word 2 (bit 20), word 6 is mode
+8C11ECC8	nj_param	data	Ninja's PVR parameter block pointer (8 words)
+8C11ECCC	nj_buf	data	the buffer record pointer: word 0 the current buffer, word 2 the other one
+8C11EF38	nj_end	data	the record word njEndVertex sets (set by the njStartVertex* routines)
+8C11EF34	nj_vtx_write	data	the next vertex block (the 2D draw routines' write pointer)
+8C11EB6C	nj_flags	data	Ninja's mode flags (bits 10 and 12 pick the colour mode's offset bits)
+8C11EB30	nj_back_w	data	float: the background plane's width
+8C11EB34	nj_back_h	data	float: the background plane's height
+8C0D7830	nj_blend_tab	data	12 words: the blend factor code by blend mode (njColorBlendingMode)

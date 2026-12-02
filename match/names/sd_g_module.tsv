@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0616F0	sdModuleRefInit	func	the module tables set up when the library starts (state pointers, slot table, work blocks marked)
+8C122324	sd_handles	data	the stream, MIDI and one-shot work blocks (0x2760 bytes, 0x70 each): sd_state +0 points at them
+8C124A84	sd_port_recs	data	the stream port records (0x2A00 bytes, 0x2A0 each): sd_state +4 points at them

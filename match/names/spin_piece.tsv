@@ -1,0 +1,1 @@
+8C0A7B9C	spin_piece_update	func	a spinning piece's update: its turn about Y (+0x20) takes its spin (all of it, or half when DAT_8c174e18 is 0), then piece_move

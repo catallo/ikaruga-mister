@@ -1,0 +1,15 @@
+# address	name	kind	comment
+8C078A8C	sbInitSystem	func	Sega's sbinit.c for the NAOMI: interrupts off, syHwInit, the heap (the program's end to 8E000000), the static constructors, fibers, the peripherals, callbacks, interrupts on, the disc's file system, the clock
+8C078BA0	sbExitSystem	func	Sega's sbinit.c: shuts down what sbInitSystem set up, in reverse, and turns interrupts off
+8C078C20	sb_constructors	func	calls each routine of an (empty) table, then CodeWarrior's __call_static_initializers
+8C078C60	sb_destructors	func	calls each routine of an (empty) table, then CodeWarrior's __destroy_global_chain
+8C0DA920	sb_ctors	data	the table of routines sb_constructors calls: empty in this program, so its end is at the same address (the four names are four symbols of the linker's; the C needs them apart)
+8C0DA920	sb_ctors_end	data	the end of sb_ctors
+8C0DA920	sb_dtors	data	the table of routines sb_destructors calls: empty too
+8C0DA920	sb_dtors_end	data	the end of sb_dtors
+8C14B8E4	sb_fbr_work	data	0x80 bytes: syFbrInitEx's work for 16 fibers
+8C14B964	sb_int_stack	data	0x5000 bytes: the stack given (its end) to syHwInit and syFbrInitEx
+8C150964	gdfscurdir	data	sbinit.c's: the disc's directory buffer, 1024 entries
+8C15B994	gdfswork	data	sbinit.c's: the disc's file system work, 8 files
+8C15CD28	gMapleSendBuf	data	sbinit.c's: pdInitPeripheral's send buffer
+8C168D48	gMapleRecvBuf	data	sbinit.c's: pdInitPeripheral's receive buffer

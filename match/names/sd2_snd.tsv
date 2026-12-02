@@ -1,0 +1,11 @@
+# address	name	kind	comment
+8C063CF4	sdSndClearFxPrg	func	the FX program cleared (host command 0x85)
+8C0642FC	sdSndSetFxPrg	func	the FX program and the FX output set (host commands 0x84 and 0x82)
+8C064388	sdSndSetMasterVol	func	the master volume (host command 0x81, the volume in four bits up)
+8C0643E4	sdSndSetPanMode	func	the pan mode (host command 0x8A): mono 0xFF, stereo 0
+8C064460	sdSndStopAll	func	every sound stopped: the stop-all command, then the sixteen PCM stream ports' work stopped
+8C06405C	sdSndMemClear	func	the sound memory cleared from an offset, a size in bytes, through the copy routine
+8C0641FC	sdSndMemWriteWord	func	one word written to the sound memory at an offset (a multiple of 4 below 0x800000) through the copy routine
+8C063D48	sdSndMemBlockAllocate	func	a bank's sound memory address and size: its table entry in the state and the sound memory's two words
+8C063D44	sdSndMemAllocateBank	func	the same as sdSndMemBlockAllocate (a jump to it)
+8C063EE4	sdSndMemBlockGetMap	func	a bank's sound memory address and size from its table entry into two words

@@ -1,0 +1,8 @@
+8C09E9D8	dusk_fog	func	stage 1's dusk fog: black with its range at -350, then a fade over 300 frames to orange (255, 160, 100), near -220
+8C09EA74	dusk_start	func	the dusk's light set (FUN_8c09e944) and fog (dusk_fog)
+8C09EA90	dusk_update	func	the dusk task's update (list 0, work 0x14): from stage position 7500 the sky scrolls faster to 4, slower to 2, then (when stage flag +0x35 clears) the dusk starts and the camera rolls to and fro (stage +0x130)
+8C09EBC4	dusk_create	func	makes the dusk task (list 0, work 0x14, update dusk_update, draw 8C09E7D4), zeroed
+8C09EC00	dusk_banner_init	func	the banner task's start: work +0x14 = 0x800, +0x18 = 0xC700
+8C09EC10	dusk_banner_update	func	the banner's update: counts frames at +2, ends after 600
+8C09EC38	dusk_banner_create	func	makes the banner task (FUN_8c09e6c0 with dusk_banner_init and dusk_banner_update)
+8C09EC50	dusk_begin	func	the stage 1 script's call at position 7000: the banner and the dusk task

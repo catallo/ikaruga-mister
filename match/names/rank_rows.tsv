@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0D2048	rank_rows_reset	func	(rows): the 21 rows: a row sliding in or holding (1, 2) is shown (level 255, slide 0) and waits as 3; 4 is hidden and waits as 0
+8C0D2088	rank_rows_near	func	(top, height, rows): a row waiting (0 or 3) whose place is within half the height and 8 of the centre goes on a state
+8C0D20E0	rank_rows_slide	func	(rows): 1 raises the level and slide by up to 18 a frame to 255 (then 2); 2 lowers the slide by up to 24 to 0 (then 3); 4 lowers the level to 0

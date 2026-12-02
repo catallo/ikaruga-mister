@@ -1,0 +1,10 @@
+# address	name	kind	comment
+8C078E48	game_exit	func	the game's shut-down (main, after the frame loop): snd_close, returns 0
+8C078F70	pause_update	func	game_frame's first step: counts g_paused_q down to 1 (paused); as the pause begins it pauses the sounds (snd_midi_pause, snd_shot_pause), and when pause_end is set it lets them go on and g_paused_q is 0; the sounds are left alone in scene 11; clears pause_end
+8C174D68	sw_service	data	4 bytes (on, off, pressed, released): the service switch (sw_edges_q)
+8C174D6C	sw_test	data	4 bytes (on, off, pressed, released): the test switch; pressed ends the game (game_frame sets main_quit)
+8C174D78	credit_conf	data	NLA_CREDIT_CONF *: the NAOMI library's coin settings (game_init)
+8C174D80	credit_info	data	NLA_CREDIT_INFO (0x6C bytes): the credits, filled by the NAOMI library; Player[0].Status is p1_state_q, Player[1].Status p2_state_q
+8C174E04	g_frame_run	data	long: frames of tasks run by game_frame (not counted while paused)
+8C174E2C	pause_sounds	data	byte: 1 while the pause holds the sounds (pause_update pauses them as the pause begins)
+8C174E30	pause_end	data	byte: set to leave the pause; pause_update clears it each frame

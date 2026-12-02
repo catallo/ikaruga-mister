@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C05EEAC	sdMemBlkDestroy	func	destroys a memory block handle (in use becomes freed)
+8C05ED50	sdMemBlkCpuTransfer	func	the CPU transfer of a memory block to a destination

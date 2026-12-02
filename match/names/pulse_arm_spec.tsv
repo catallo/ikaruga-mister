@@ -1,0 +1,1 @@
+8C0BFB38	pulse_arm_spec_make	func	a pulsing arm from a stage spec (pulse_arm_make, room 0x18): speed x from the spec, step pulse_arm_step, side, timer, step and amp in its extra

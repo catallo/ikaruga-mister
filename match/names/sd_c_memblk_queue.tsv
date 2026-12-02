@@ -1,0 +1,8 @@
+# address	name	kind	comment
+8C12E44C	sd_queue_buf_ref	data	void *: the table QueueInit was given (kept for the library)
+8C12E450	sd_queue_num_ref	data	Sint32: the queue's size as QueueInit was given
+8C12E454	sd_queue_ref	data	void **: the address of the queue's table pointer (state +0x78)
+8C05F7B8	sdMemBlkQueueInit	func	the memory block queue on a table: entries set to 0xFF, then the 8 bytes at 8C0DA7C0
+8C05F778	sdMemBlkQueueGetPushNum	func	the number of entries in the queue
+8C05F8A8	sdMemBlkQueuePop	func	takes the oldest entry off the queue: its handle and argument
+8C05F990	sdMemBlkQueuePush	func	puts a handle and its argument on the queue (0x6000101 when full)

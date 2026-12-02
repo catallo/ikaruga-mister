@@ -1,0 +1,5 @@
+8C056310	njDrawPolygon	func	(polygon, count, trans): count plain 3D vertices as one strip of store-queue blocks
+8C056C34	njDrawPolygon3DExEnd	func	the plain 3D run ends (njEndVertex)
+8C0574C8	njDrawTexture3DExStart	func	(trans): starts a textured 3D run (PVR colour mode, buffer)
+8C057510	njDrawTexture3DExSetData	func	(p, count): count textured vertices transformed and written (or clipped, or nothing)
+8C0575AC	njDrawTexture3DExEnd	func	the textured 3D run ends (njEndVertex)

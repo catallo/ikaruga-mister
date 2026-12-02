@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C04E860	tm_bookkeeping	func	the bookkeeping page: games, times, the mean time, a histogram by minute (two steps, then the menu)
+8C04F14C	tm_dirs_angle_plus90	func	two text directions at the angle plus a quarter turn (angle 0: a=(0,16) b=(-16,0))
+8C04F1F4	tm_dirs_angle	func	two text directions at the angle (angle 0: a=(16,0) b=(0,16))

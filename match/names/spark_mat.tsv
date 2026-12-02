@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0CE73C	spark_mat_make	func	makes a spark at a matrix (task 8C0CE6B4 update, 8C0CE638 draw, list 4, work 0x20): alpha 0xFF, random sprite, scale, angle; colour by the ship's mode
+8C0CE6B4	spark_mat_update	func	the spark's update: alpha down 0x33 a frame (task_end under 0x34), depth up 1.5, scale grows, sprite picked again on odd frames
+8C0CE638	spark_mat_draw	func	the spark's draw: its matrix turned and placed at its depth, alpha in draw_color_a, its sprite in the scene

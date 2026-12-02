@@ -1,0 +1,2 @@
+8C0AE7AC	area_box_step	func	a box that rises (DAT_8c200df4 a frame) and is probed by area_add while above -40 less its top; ends past stage 420 or below -80
+8C0AE824	area_box_make	func	(src): makes a box (area_box_step, 0x24 bytes) at src's height, its points by its kind (0-5)

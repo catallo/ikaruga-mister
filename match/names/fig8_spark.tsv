@@ -1,0 +1,2 @@
+8C0C9D24	fig8_spark_make	func	makes a spark (task 0xA4 bytes, list 4, update 8C0C9980): its owner, kind (bit 7 and bit 0), place, value (its draw angle), speed and size; nearest ship; hit object
+8C0C983C	fig8_spark_draw	func	a spark's draw: its matrix at its place, its model, its hit; with its flag, two glow sprites

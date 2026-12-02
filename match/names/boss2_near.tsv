@@ -1,0 +1,1 @@
+8C0AAF84	boss2_near_draw	func	a piece nearer the camera: its model (motion 0x30002 at its frame) in its own matrix at its place less the camera distance; its draw result kept in culled

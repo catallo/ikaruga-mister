@@ -1,0 +1,6 @@
+8C088874	shot_update_q	func	the ship's shot: flies it up; ends it off the field, or when it hits (probes 8C08B1E4)
+8C088A08	shot_create_q	func	makes the ship's shot (task 8C088874/8C088664, work 0x64, list 2): player, flags, pos, vel, kind
+8C088B00	angle_diff	func	an angle minus a 16-bit angle, wrapped into -0x7FFF..0x7FFF
+8C088B48	laser_draw	func	the homing laser's draw: its hit structure queued while it flies with a target; the ribbon (up to 32 corners, fading by life) as a textured strip
+8C088D44	laser_update	func	the homing laser's update: lock-on and turning towards a target, flight, the end (off the field, a hit, the stage's flag), the ribbon's corners from the ring of places
+8C0894CC	laser_create	func	(speed, player, flags, pos, heading): makes the homing laser (task 8C088D44/8C088B48, work 0x284, list 2), taking a target at once if one is near

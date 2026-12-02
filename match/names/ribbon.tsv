@@ -1,0 +1,3 @@
+8C0C890C	ribbon_draw	func	a ribbon's draw: its points (+0xF0, up to 32) on the screen as a textured strip of corners, its width (+0x270) growing by +0x274 at each odd corner, drawn with its blend
+8C0C9074	ribbon_make	func	makes a ribbon (task 0x278: update 8C0C8AFC, draw ribbon_draw, list 4) at origin, with step and width; a hit object of team with 10 hit points
+8C0C8AFC	ribbon_update	func	a ribbon's update: steers its head toward a ship (turning speed and step grow), keeps the last 16 places in a ring, makes the strip's corners along them; ends or fades when hit or off the screen

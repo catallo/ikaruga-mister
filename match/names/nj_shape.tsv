@@ -1,0 +1,12 @@
+# address	name	kind	comment   (match/src/nj_shape.c: the compact shapes)
+8C11F0DC	nj_shape_info	data	NjShapeInfo[2]: the two shape motions being walked (0x1c bytes each)
+8C11F114	nj_shape_cur	data	NjShapeInfo *: the slot in use
+8C05AE4C	njSetNextShapeNodeEx	func	(): the shape motion goes to its next node
+8C05AE6C	njStartShapeEx	func	(shape, frame): a shape motion started: its first node, the stamp counted on
+8C05AE9E	njSetCurShapeInfoPtr	func	(info): the slot in use
+8C05AEA4	njSetCurShapeInfoSlot	func	(slot): the slot in use is one of the two
+8C05AED8	njCalcShapeVlist	func	(model): the vertex chunks the node has keys for written over with the shape at the frame
+8C05AF28	njGetShapeGroupID	func	(): the current vertex chunk key group, its two shapes and rate found once a shape motion
+8C05B034	njCnkPushPopShape	func	(obj): the tree walked with the motion and the shape, each model drawn; Sega's _njCnkPushPopShape
+8C05B1B8	njSetShapeVlist	func	(vlist, vtype): a vertex chunk written over from the key group two shapes
+8C05B2EA	njSetShapeVlistSub	func	(dst, a, b, n, rate): n vertices between a and b; Sega's _njSetShapeVlistSub

@@ -1,0 +1,3 @@
+8C0BB648	wheel_shot_draw	func	a shot's draw: its place (x, y, z less the camera distance), turned about x and by its angle; its object drawn, a hit in side 3 when not hit
+8C0BB6E8	wheel_shot_place	func	a shot's place on its angle from the wheel's place (radius, and 6.25 further out); its velocity is the change
+8C0BB7A4	wheel_shot_update	func	a shot's update: staged; at timer 0 a burst (kill_fx 0x42) and a sound (0x109) and the end; else phases: radius up to 12.5, wisps every 12 frames, radius down to 7.5 and the end

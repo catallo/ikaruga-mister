@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0D4388	side_mark_make	func	(colour): a side's mark: task (list 5, work 0x10, draw side_mark_draw), timer 240, place x 296 (colour 0) or 280, y 240, z 1.0017
+8C0D42AC	side_mark_draw	func	(work): the mark's timer down, ends at 0; else in 12 of 16 frames its sprites 0x50900-1 (colour 0) or 0x50902-4 at its place
+8C0D4400	side_mark_start	func	the stage's start (not the attract): the colour is the backup byte 0x13, or DAT_8c174e14 when 3; 0 makes side 0's mark, 2 side 1's

@@ -1,0 +1,8 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_mpoly.c: the Simple multi-light chunk model's polygon strips)
+8C043EB4	njCnkSimpleMultiPolygon	func	(m0, m1, m2, m3, o0, o1, o2, strips, vbuf, flags, out): the facing triangles of the strips as store-queue blocks, the colour times the material plus the offset; returns the next block
+8C044090	njCnkSimpleMultiPolygonClip	func	(same): with the near clip: a triangle with a vertex not in front ends the strip; one in front and facing in view space is cut by NearClip
+8C0443E4	njCnkSimpleMultiPolygonDiffEnv	func	(same): environment-mapped strips, each vertex a pair of 32-byte blocks (uv from the normal, the colour times the material plus the offset)
+8C044764	njCnkSimpleMultiPolygonDiffEnvClip	func	(same): the environment strips with the near clip (the cut by the textured DiffEnv NearClip)
+8C044BB4	njCnkSimpleMultiPolygonEnv	func	(m0, o0, o1, o2, strips, vbuf, flags, out): environment-mapped strips with the uv scroll (nj_flags bit 17), the colour words times m0 and plus o0, o1, o2; without the bit, tail-jumps to the game's _njCnkSimpleMultiPolygonEnv
+8C045114	njCnkSimpleMultiPolygonEnvClip	func	(m0, o0, o1, o2, strips, vbuf, flags, out): njCnkSimpleMultiPolygonEnv with the near clip (cut by the textured Env NearClip), the uv scroll inline
+8C044EDC	njCnkSimpleMultiPolygonEnvNoScroll	func	(m0, o0, o1, o2, strips, vbuf, flags, out): njCnkSimpleMultiPolygonEnv's no-scroll form (nj_flags bit 17 clear), the game's _njCnkSimpleMultiPolygonEnv; no skip words after a strip's last vertex; returns the next block

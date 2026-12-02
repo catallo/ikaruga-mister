@@ -1,0 +1,7 @@
+8C09150C	wisp_update	func	a wisp's update: as a bolt's (ends past the field's edges, anim ended, or in an area or stage flag; else flies, counter up every other frame) (task wisp_create, work 0x68)
+8C091434	wisp_draw	func	a wisp's draw: its place (depth less the camera's distance), size flickering 5e-5 by the frame, sprite kind + counter, its anim (FUN_8c08a5e4)
+8C09161C	wisp_create	func	makes a wisp at a place flying at a speed (task wisp_update/wisp_draw, work 0x68, list 4): kind, anim from p2, size from pos z (1.0005 for 0)
+8C0916E4	wisp_aim	func	a wisp at a place flying at a speed at an angle (polar_point through the identity matrix): kind, p2
+8C091748	wisp_aim_a	func	wisp_aim of kind 0x10300
+8C091764	wisp_aim_b	func	wisp_aim of kind 0x10308
+8C091780	wisp_aim_c	func	wisp_aim of kind 0x1030C

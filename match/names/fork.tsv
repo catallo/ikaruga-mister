@@ -1,0 +1,4 @@
+8C0B37FC	fork_split	func	a fork's dying routine: its parent's count down; while its generation is under 2, two forks at x - 5 and x + 5 (fork_make), velocity 1.125 times its x, flipped outward
+8C0B3904	fork_make	func	(spec, parent): makes a fork (part_b_make, extra 0xC; step LAB_8c0b36c4, dying fork_split, flags 6); its velocity from the spec; its parent's count up by one
+8C0B398C	fork_ctl_update	func	the fork control's update (work 0x88, list 3): ends with stage section 2; each 24 frames sends a fork from the left or right arm and moves that arm 7.5 along x
+8C0B3A78	fork_ctl_make	func	makes the fork control (fork_ctl_update, list 3, work 0x88): the left arm at x -18.75 (velocity -0.275), the right at 18.75 (velocity 0.275), both at y 42.5

@@ -1,0 +1,10 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_nclip.c: the Simple chunk model's near clips of one strip triangle)
+8C04AE54	njCnkSimplePolygonD8NearClip	func	(sign, a, b, c, out): one triangle cut at the near plane, dropped when facing away; colour bytes interpolated; returns the next block
+8C04A1A0	njCnkSimplePolygonD8DbNearClip	func	(a, b, c, out): the same, double-sided (no culling); returns the next block
+8C04B888	njCnkSimplePolygonDbNearClip	func	(ambient, sign, a, b, c, out): double-sided: the intensity plus or minus the ambient by the facing, at least the ambient
+8C054844	njCnkSimpleTextureNearClip	func	(u0, v0, u1, v1, u2, v2, ambient, sign, a, b, c, out): textured, outcode and culling; intensity and specular; returns the next block
+8C0511CC	njCnkSimpleTextureD8NearClip	func	(u0, v0, u1, v1, u2, v2, sign, a, b, c, out): diffuse-coloured textured, culling; both colour words interpolated by bytes
+8C04F398	njCnkSimpleTextureD8DbNearClip	func	(u0, v0, u1, v1, u2, v2, a, b, c, out): the same, double-sided (no culling)
+8C051EC8	njCnkSimpleTextureDbNearClip	func	(u0, v0, u1, v1, u2, v2, ambient, sign, a, b, c, out): textured, double-sided: intensity and specular by the facing
+8C0542C8	njCnkSimpleTextureEnvNearClip	func	(ambient, sign, a, b, c, out): environment-mapped textured, outcode and culling; texture coordinates from the normals (scrolled by nj_flags bit 17)
+8C053E04	njCnkSimpleTextureEnvDbNearClip	func	(ambient, sign, a, b, c, out): environment-mapped, double-sided (no culling, no outcode test)

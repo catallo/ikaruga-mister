@@ -1,0 +1,5 @@
+8C09D954	bg_seq_update	func	the background sequence's update: states by the stage position (2300, 2700) and timers: tweens of the turns, the fade task (8C09DC38), the sweep bar and players_dec_26; each frame its strips scroll; ends at state 5
+8C09D8C0	bg_seq_draw	func	the background sequence's draw: two models at the camera's place (its x added to the height), turned about Y then X
+8C09DB4C	bg_seq_end	func	the background sequence's end: frees its two strip sets
+8C09DB68	bg_seq_create	func	makes the background sequence (task bg_seq_update, draw bg_seq_draw, work 0x20, list 0): state 0, speed 2, turns -6144 and 0, place -2000, the strips of two bank models
+8C09DCB4	bg_seq_start	func	makes the background sequence (bg_seq_create) and the task after it (FUN_8c09d4f4)

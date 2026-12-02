@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_pdb.c: the Simple double-sided polygon strips)
+8C04B2A8	njCnkSimplePolygonDb	func	(ambient, strips, vbuf, flags, out): double-sided lit strips: facing triangles lit, the others lit negated
+8C04B534	njCnkSimplePolygonDbClip	func	(ambient, strips, vbuf, flags, out): as Db, with the near clip

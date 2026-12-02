@@ -1,0 +1,2 @@
+8C08FC3C	bar_quad_set	func	(quad, colour, from, to): the stage bar's quad: x 612 and 608, y from+40 to to+40, one colour
+8C08FC9C	stage_bar_draw	func	the stage bar's draw (list 5, work 0xC8): draw_blend(0); states 0,1: the done part, the section's, the rest (if it ends before 400); state 2: the last quad; not in the attract

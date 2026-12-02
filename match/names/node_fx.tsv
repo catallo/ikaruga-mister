@@ -1,0 +1,6 @@
+8C095E8C	node_flash	func	the flash on a node: two crossed sprites at two places, a big one and a smaller one in front (chance scales, kind bit picks the colour)
+8C095FDC	node_model_draw	func	a model node's draw: model 0x30003, with bit 0x10000 when the work's byte 1 is set
+8C096000	node_fx_draw	func	the flash task's draw: its model (0x30002, motion 2) at its place, then the flash (node_flash) when the model gives 0
+8C096090	node_fx_update	func	the flash task's update: moves its z and the model's motion; ends when the stage has stopped and its byte 0 is set
+8C0960EC	node_fx_end	func	the flash task's end: closes its model nodes
+8C0960F8	node_fx_create	func	makes a flash task (work 0x18, list 0) at a place with a kind byte, opens the model nodes and sets their draw

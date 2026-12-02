@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C090BD8	absorb_puff_create	func	a puff for n bullets absorbed from a place (task absorb_puff_update, absorb_puff_draw, list 4, work 0x3C), and the power for them (power_add)
+8C090D34	absorb_puff_one	func	a puff of one bullet (absorb_puff_create with 1)
+8C090AE8	absorb_puff_update	func	a puff: its scale and alpha down (ended below 0x10), its timer drained, pulled toward its ship and moved on
+8C0909AC	absorb_puff_draw	func	a puff drawn: its sprite at its place, and a second one from the ship while its timer is above 0

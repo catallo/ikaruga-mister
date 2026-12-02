@@ -1,0 +1,5 @@
+8C0B0A28	zap_step_1	func	a zap's state routine, mode 1: waits for its height, lerps across with a sine ease, then fades its speed
+8C0B0B68	zap_step_2	func	a zap's state routine, mode 2: lerps across and back with a cosine ease
+8C0B0C94	zap_step_3	func	a zap's state routine, mode 3: a sine ease across from its lerp
+8C0B0D24	zap_update	func	the zap's update (list 1, work 0x4C): ends below -40; else its mode, up by the frame time, its motion
+8C0B0DC0	zap_make	func	makes a zap from a spec (task list 1, work 0x4C) and its five sparks

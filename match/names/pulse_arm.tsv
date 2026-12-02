@@ -1,0 +1,4 @@
+8C0BF070	pulse_arm_draw	func	an arm's draw: its model at its place (rot X 90, Y and Z), culled or in side 3's hit list, then two flash sprites at its matrices, sized by their size with a random 1/8 pulse
+8C0BF2C0	pulse_arm_update	func	an arm's update: stage event, bursts and ends at no hit points, else its step, four points turned at its place, then by hold: motions 0-2 (bolts and follows), 2 (spins at the flashes; motion 3 starts them, motion 4 fires seekers and pieces)
+8C0BF8D8	pulse_arm_make	func	makes an arm for a parent (task list 3, work 0x13C plus the room; update pulse_arm_update): its part, state 0, speed and sizes 0, extra at +0x13C
+8C0BF9A8	pulse_arm_step	func	an arm's step: state 0 waits (timer) then holds, 1 turns its angle (depth and Z swing), 2 slows or is pushed in x; moves by its speed; 1 when culled

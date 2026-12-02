@@ -1,0 +1,14 @@
+8C09E050	strips3_draw	func	the three-strip layer's draw: its four parts (obj_draw_parts)
+8C09E060	strips3_update	func	the three-strip layer's update: ends past stage position 2500; else on every other frame its three strip sets scroll by -1 (task work 0xC, list 0)
+8C09E0D8	strips3_end	func	the three-strip layer's end: its three strip sets are closed
+8C09E0FC	strips3_start	func	makes the three-strip layer (strips3_update, strips3_draw, work 0xC, list 0): the bank object's strips, its first key-sibling's, the next key group's
+8C09E178	strips3_start_thunk	func	a jump to strips3_start (not a routine of its own)
+8C09E184	strip_draw	func	the one-strip layer's draw: model 0x80000 and a part
+8C09E1B4	strip_update	func	the one-strip layer's update: ends past stage position 2950; else its strips scroll by -1 (task work 8, list 0)
+8C09E1F8	strip_end	func	the one-strip layer's end: its strips are closed (a jump to cnk_strips_close)
+8C09E204	strip_start	func	makes the one-strip layer (strip_update, strip_draw, work 8, list 0): its strips are the bank object's
+8C09E250	tiles_draw	func	the row of tiles: z from the stage's scroll in steps of 160; four tiles, seven past stage position 6750, each moved back by 160; one more past 6750
+8C09E378	tiles_update	func	the tiles' update: ends past stage position 7500
+8C09E3A0	tiles_start	func	makes the tiles (tiles_update, tiles_draw, work 4, list 0)
+8C09E7B8	layers_start	func	makes the one-strip layer and the tiles
+8C09E7D4	horizon_draw	func	the horizon's draw: a far model by the camera when the stage's turn is over 0x1800, and a ring of models turned by the sine of its angle

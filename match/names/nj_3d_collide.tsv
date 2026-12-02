@@ -1,0 +1,1 @@
+8C055338	njCollisionCheckSS	func	(a, b): two spheres (x, y, z, r): 0 when apart, 1 when they touch or overlap

@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C08C950	wave_update	func	a wave's update: ends past its radii or at 0, the alpha steps after its duration; the radii, scale and v move; vertices rebuilt
+8C08C7C4	wave_build	func	the wave's vertices: outer and inner corners round the angle, u going 4 round, the colour alpha << 24
+8C08C6C0	wave_draw	func	the wave's draw: its matrix (place, rotations, scale) and its 3D texture from its vertices
+8C08CA94	wave_end	func	the wave ends: its vertices are freed (syFree of its work +0x64)
+8C08CAA0	wave_create	func	a wave from a spec with count segments (task wave_update/wave_draw, list 4, work 0x68); its vertices syMalloc'd, 0 with no memory
+8C08CC78	wave_spawn	func	a wave from a few numbers (place, angles or 0, scale, factor, radius, count): flags 0x80 follows the place, 0x3F the sprite

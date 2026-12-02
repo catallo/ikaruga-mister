@@ -1,0 +1,3 @@
+8C0BE3AC	boss_ring_place	func	a ring of the big boss: its place on the circle of 42.5 about the centre at the core angle plus its offset; its heading 0x8000 less the angle
+8C0BE418	boss_ring_update	func	a ring of the big boss (task list 1): ends with the boss flag 0x3F0 clear; else its place, shots and follows every 8 frames while flag 0x47, its box probed
+8C0BE554	boss_ring_make	func	makes a ring for the big boss (task boss_ring_update, list 1, work 0x5C): its offset, flags, table of points, box and place

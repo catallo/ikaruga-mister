@@ -1,0 +1,4 @@
+8C0B1E40	timed_seq_fast_start	func	a stage event's routine (stage 3 table at 8C0F3090): scroll speed -1, timed sequences kinds 0 and 1 (records 8C0EEC58, 8C0EF58C)
+8C0B1E74	timed_seq_slow_start	func	a stage event's routine (stage 3 table at 8C0F2FF8): scroll speed -0.1, timed sequences kinds 0 to 3 (records 8C0F159C, 8C0F1718, 8C0F1978, 8C0F1AA8)
+8C0B3B40	stage3_events_a	func	stage_events_create on stage 3's first table of records (8C0F2FF8); the script calls it
+8C0B3B50	stage3_events_b	func	stage_events_create on stage 3's second table (8C0F3090); the script calls it

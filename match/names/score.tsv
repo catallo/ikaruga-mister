@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C085208	score_units_add	func	(a, b): a + b with the units kept to 9 (no carry into the tens)
+8C085250	score_record_stage	func	(pl): the player's record of the stage just played: score, chains, longest chain
+8C08531C	score_both	func	(): the two players' records added into group 2 (score_add, chains, longest chain)
+8C0853E8	rank_check	func	(pl): the score makes a board? ranks in DAT_8c1e7d40; 1 if any; joined: boards 6-11
+8C1E7D9C	score_recs	data	(ScoreRec[3][6]): the stage records: player 1, player 2, both (stage_state_q +0x78)
+8C1E7D8C	score_total	data	Uint32[2]: each player's score (stage_state_q +0x68)

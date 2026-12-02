@@ -1,0 +1,5 @@
+8C073F6A	jammaAccessWait	func	jammaAccessWait(): the wait between two JVS accesses (two vertical blanks)
+8C073F78	nlaCoinGetAll	func	nlaCoinGetAll(): at start, each board's coin counts read into the old counts (kept for the first credit)
+8C074098	nlaJAMMASearchNodes	func	nlaJAMMASearchNodes(): the boards reset and given their addresses 1 to 31 (the last with the SENSE line at 0 V): the number of boards; -1 or -2 when the acknowledge fails
+8C07416C	nlaJAMMAFunctionCheck	func	nlaJAMMAFunctionCheck(node): the board's ID, its versions and its functions read (the switches, coins, analog, rotary, screen, cards, hoppers, drivers, characters, backup), and its automatic commands made
+8C0744AC	nlaJAMMAInit	func	nlaJAMMAInit(): the JAMMA library's start: the tables cleared, the boards searched and checked, their automatic commands sent, the coins read, and the first reads of the boards

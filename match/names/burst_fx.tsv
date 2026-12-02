@@ -1,0 +1,6 @@
+8C091814	halo_update	func	a halo's update: alpha down by 20 a frame and size (both) up by 0.1; ends at alpha 20 or less (task halo_create, work 0x1C)
+8C09179C	halo_draw	func	a halo's draw: its place in front of the camera's distance, its alpha in draw_color_a, its sprite 0x10903 at its size
+8C091858	halo_create	func	makes a halo at a place (task halo_update/halo_draw, work 0x1C, list 4): alt 0 flags 0x870000, else 0x840000; alpha 0xFF, size 0.25
+8C091950	puff_update	func	a puff's update: alpha down by 8 a frame; ends at alpha 8 or less (task puff_create, work 0x20)
+8C0918E4	puff_draw	func	a puff's draw: its place in front of the camera's distance, its alpha in draw_color_a, its sprite (flags, id) at its size
+8C091978	puff_create	func	makes a puff at a place (task puff_update/puff_draw, work 0x20, list 4): life; alt 0 flags 0x8D0000 sprite 0x10904, else 0x810000 and 0x10A03; size 0.45

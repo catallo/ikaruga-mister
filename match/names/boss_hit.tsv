@@ -1,0 +1,3 @@
+8C0B935C	boss_hit_draw	func	the wheel's hit object's draw: at the wheel's place (less the camera's distance), put in side 3
+8C0B93B8	boss_hit_update	func	the wheel's hit object's update (list 3): ends when the wheel is dying, and when its hit flag is 0
+8C0B93EC	boss_hit_make	func	makes the wheel's hit object (task boss_hit_update, draw boss_hit_draw, list 3, work 4 bytes: the wheel)

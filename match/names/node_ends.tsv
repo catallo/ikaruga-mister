@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C0B91B4	boss_core_end	func	the boss core's task end: model_nodes_close of its node tree (nodes at +0x38)
+8C0BC654	stage4_gun_end	func	a stage 4 gun's task end: model_nodes_close of its node tree (+0x6C)
+8C0BCA68	stage4_pod_end	func	a stage 4 pod's task end: model_nodes_close of its node tree (+0x6C)
+8C0BCEEC	stage4_arm_end	func	a stage 4 arm's task end: model_nodes_close of its node tree (+0x6C)
+8C0BE038	big_boss_end	func	the big boss's task end: model_nodes_close of its node tree (+0x678)

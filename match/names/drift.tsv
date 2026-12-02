@@ -1,0 +1,6 @@
+# address	name	kind	comment   (match/src/drift.c: a drifting part)
+8C0C3F8C	drift_make	func	makes a drifting part (task 8C0C398C, draw drift_draw, list 3, work 0x13C + extra) with its part from the owner
+8C0C3738	drift_draw	func	a drift's draw: its model in place with its angles, its visible byte, two glows
+8C0C4200	drift_launch	func	launches a drift from a point along a curve to its place (its sound 0x101)
+8C0C405C	drift_launch_step	func	a drift's step: the curve, the wait, then drifting on; 1 when done
+8C0C398C	drift_update	func	a drift's update: its stage event, its burst when it is out of hit points, its step, its four points, its motions and shots

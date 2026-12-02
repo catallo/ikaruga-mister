@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C0C087C	spread_ship_part_draw	func	ship i's model at its place and angles (translated back by the camera's distance), when its part is on and the ship is in view (state below 3, flag 4)
+8C0C0964	spread_ship_draw	func	the spread's task draw: both ships' parts (spread_ship_part_draw 0 and 1)
+8C0C0984	spread_ship_blend	func	ship i's place and angles: blended from start to target over the time below 0x8000 (aim_lerp), else at the target
+8C0C0B04	spread_ship_step	func	the spread's step: both ships blended; returns whether the time is 0x8000 or more (the end)
+8C0C0CA8	spread_ship_setup	func	ship i's set-up when on: two flares (flare_create), its place and angles from the ship, its start and target from the tables by on; its flags0 bit 4 set

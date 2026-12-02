@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C08CDA0	wipe_mark_update	func	a wipe mark's update: alpha up to 200, waits for its holder's flag, fades (ends below 6)
+8C08CD68	wipe_mark_draw	func	a wipe mark's draw: draw_color_b alpha; its sprite (0x11000000, id) at the holder's place
+8C08CE08	wipe_mark_create	func	a wipe mark for holder (task wipe_mark_update/wipe_mark_draw, list 4, work 0xC): id
+8C08CE44	wipe_draw	func	the wipe bar's draw: its four corners as a polygon
+8C08CE7C	wipe_update	func	the wipe: rises, waits 0xB5 frames, falls; marks at frames 0x20, 0x28, 0x30, 0x38; top corners follow the height
+8C08CFA0	wipe_create	func	a screen wipe (task wipe_update/wipe_draw, list 4, work 0x5C): id

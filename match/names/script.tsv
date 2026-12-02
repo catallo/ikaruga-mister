@@ -1,0 +1,15 @@
+# address	name	kind	comment
+8C082690	chain_popup_draw	func	the chain popup's draw: first frame its place on the screen (kept inside it), then the "chain n" or "max" sprite with its glow and the bonus under it
+8C082A30	chain_popup_update	func	the chain popup's update: glow fades, drifts, max sprite shrinks; after 32 frames fades out and ends
+8C082AF8	chain_popup_create	func	a chain made (pl, pos): bonus 100 << (chain - 1) (9th on: 25600) to the score, the popup task (work 0x3C, list 5), the voice
+8C082CA0	chain_add	func	a kill of colour 1 or 2 for a player's chain (pl, colour, pos): three of one colour in a row make a chain; another colour starts again
+8C082D60	chain_reset	func	a player's chain back to none
+8C082D78	power_add	func	n bullets absorbed (pl, n): n * 100 points, sound, n more in the gauge (to 120); passing a ten gives a release stock (8C089C7C)
+8C082E28	power_sub	func	n taken from a player's power gauge (not below 0)
+8C0832BC	stage_brake_update	func	the brake task's update: from where it begins, speed_to = 0 at the brake's rate
+8C0832F0	stage_brake_create	func	a brake (to, accel): the scroll is to stop at to (script op 0x1A); task work 0xC, list 5
+8C0833DC	stage_join	func	a player joins with Start and a credit; returns 1 if so
+8C08348C	stage_join_both	func	stage_join for players 0 and 1
+8C0834A4	stage_continue_voice	func	the continue count's voice (MIDI 46-55 by the count)
+8C083500	stage_task_draw	func	the stage task's draw: scene 11's Start; the continue screen's count and text; players joining
+8C083970	stage_task_end	func	the stage task's end: its path freed

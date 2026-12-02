@@ -1,0 +1,1 @@
+8C0AA7D4	boss2_part_timed_make	func	makes a timed part (boss2_part_make, 12 extra): its mover boss2_part_track, its velocity across (spec +0x18) and its track block from the spec

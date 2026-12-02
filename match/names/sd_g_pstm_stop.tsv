@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C061958	sdPstmClose	func	a stream closed: stopped, parameters reset, its slots given back, its module closed
+8C061A54	sdPstmCloseAll	func	every open stream closed, in order, until one fails (the interrupts masked)
+8C061F2C	sdPstmOnMemStop	func	a stream's on-memory flag and positions cleared

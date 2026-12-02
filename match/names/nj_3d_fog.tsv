@@ -1,0 +1,4 @@
+8C057650	njGenerateFogTable3	func	(fog, n, f): the fog table of 128 floats for the near n and far f distances; the density to Kamui first
+8C0575D8	njSetFogColor	func	(c): the fog colour to Kamui
+8C0575BC	njFogEnable	func	(): the fog on (njFogMode 0)
+8C057632	njSetFogTable	func	(fog): the fog table to Kamui

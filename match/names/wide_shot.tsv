@@ -1,0 +1,4 @@
+8C0AE900	wide_shot_draw	func	a wide shot's draw: its model (flags 0x40000000) at (x, y, z - dist), turned a quarter about X
+8C0AE970	wide_shot_step	func	a wide shot's step: ends below -142.5; else rises by DAT_8c200df4 and its boxes (when on) are probed by area_add
+8C0AE9E4	wide_shot_make	func	(src): makes a wide shot (step wide_shot_step, draw wide_shot_draw, 0x5C bytes) with its model and boxes by its kind
+8C0AEB48	wide_shot_fire	func	(kind, a): builds the record (kind, height a) and makes a wide shot (wide_shot_make)

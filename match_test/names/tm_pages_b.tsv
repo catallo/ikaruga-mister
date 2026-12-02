@@ -1,0 +1,22 @@
+# address	name	kind	comment
+8C04F034	tm_call_then_zero	func	calls FUN_8c048d90 (not named yet) and returns 0
+8C04F048	tm_page_call	func	runs the current page's routine (the page table DAT_8c05e518) with the page state
+8C0BA6D8	tm_page_state	data	the test menu's page state: +0 the page number, +2 set to 4 at start
+8C05E518	DAT_8c05e518	data	the page routines' table, by page number
+8C04F294	tm_text_draw	func	draws a string of the 16-dot font: flags, the string, the position (3 floats), a mode
+8C04F594	tm_text_printf	func	printf on the test menu's screen at a line (x) and a column (y) of 16 dots
+8C0BA790	tm_text_buf	data	the string tm_text_printf prints (vsprintf's output)
+8C04F078	tm_fonts_load	func	the test menu's fonts: four palette files into one buffer and the palette banks, the font texture loaded
+8C05E854	tm_pal_init	data	the palette record the font palettes are read into (NJS_TEXPALETTE, zero in the image)
+8C05E860	tm_pal_names	data	the four palette files' names (pointers)
+8C05EA04	tm_file_names	data	the file names: pal_0.pvp at +0, FONT16.PVR at +0x28
+8C04EEA0	tm_menu_init	func	the test menu starts: two blocks, the flags cleared, the fonts loaded, the backup checked (a failure stops), the first page
+8C0BA6E0	tm_menu_blocks	data	two 52-byte blocks from syMalloc
+8C0BA6E8	tm_flags_a	data	four bytes, cleared at start
+8C0BA6EC	tm_flags_b	data	four bytes, cleared at start
+8C0BA990	tm_probe_buf	data	the buffer FUN_8c048adc is given with 0x3C84
+8C05E5BC	tm_msgs	data	the messages: Can't use Backup! at +0x269, Please check your system. at +0x27B
+8C05E870	tm_draw_fns	data	the two routines that make a line's directions (by flags & 2; entry 2 is not a routine: flags bit 1 is never set)
+8C05E878	tm_font_widths	data	the width of each character of the 16-dot font (characters 32 to 127)
+8C05E9F8	tm_font_scales	data	four scales of the line (0, -0.5, -1, and a fourth)
+8C0BA6F0	tm_line_widths	data	the width of each character of the string being drawn

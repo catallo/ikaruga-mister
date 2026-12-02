@@ -1,0 +1,5 @@
+8C0B5A90	ramp_draw	func	the ramp's draw (task list 0): a model at -119 along Z, then six at -80 each
+8C0B5B20	ramp_update	func	the ramp's update (list 0): ends when the stage is past 500
+8C0B5B48	ramp_bar_draw	func	the bar's draw (list 0, work 0x14): its models from its first to its last, each 160 further along Z
+8C0B5BE8	ramp_bar_update	func	the bar's update (list 0, work 0x14): speed up to 0.5; at stage 700 its models 4 to 7; its z scrolls, back by 160 past 160
+8C0B5C70	ramp_make	func	makes the ramp (update ramp_update, draw ramp_draw) and its bar (list 0, work 0x14) at z -120

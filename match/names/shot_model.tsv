@@ -1,0 +1,4 @@
+8C0A98B4	shot_model_end	func	a shot_model's end: stops its sounds (+0x68 one-shot, +0x69 MIDI) and closes its model nodes (+0x178)
+8C0A98F4	shot_model_make	func	makes a shot with a model (task shot_model_update, list 3, work 0x184 + extra) from a spec; returns it
+8C0A96F8	shot_model_update	func	a shot with a model: its update (its stage event, its burst or its places and motion)
+8C0A9510	shot_node_draw	func	a one-node shot's node draw (its node's +0x90): model_draw(1, or 0x10001 when the spec's byte at +0x78's pointer is not 0; bank 3 model 1)

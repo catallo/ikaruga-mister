@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/slot_spread.c: an object's twelve slots)
+8C0C5ACC	slot_spread_set	func	sets an object's twelve slots by FUN_8c0c93e8

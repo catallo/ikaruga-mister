@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0618B8	FUN_8c0618b8	func	a block of G2 memory copied into the sound memory as a DMA start (sd_dma_status), then the callback (kept its Ghidra name: no SDK name)

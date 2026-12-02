@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C063838	sdShotServer	func	the one-shot ports' server, each vertical blank: one step of each running port's fades (volume, pan, pitch)

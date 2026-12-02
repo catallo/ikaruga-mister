@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C13B248	nu_texbuf_base	data	Sint8 *: the texture buffer's start (nuInitTextureBuffer, nuGetTextureBuffer)
+8C13B24C	nu_texbuf_size	data	Sint32: the texture buffer's size in bytes, whole 2 KB sectors (nuInitTextureBuffer)

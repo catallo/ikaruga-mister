@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/nj_cnk_vlist.c: the Easy chunk model's vertex list walker)
+8C130C40	nj_cnk_near	data	Sint32: the model's vertices not in front of 1.0, summed over its vertex chunks (the near clip's candidates)
+8C130C44	nj_cnk_total	data	Sint32: the model's vertex count (the chunks' counts)
+8C02DCE4	njSqAddress	func	(addr): the store-queue address (E0/E1/E2 + low 24 bits) that writes to a main-RAM or texture-memory address; 0 outside; the address itself above the last
+8C041B7C	njCnkEasyVlist	func	(list, vbuf): the vertex chunks to the screen-vertex buffer by type (22 V, 23 VD8, 24 V1, 29 VN, 2A VND8, 2B VN1, 2C VNNF); returns the last head

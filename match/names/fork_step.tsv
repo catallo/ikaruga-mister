@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0B36C4	fork_step	func	a fork's step (family B part, its step; fork_make): leaves its control once that is dying; its flag on at stage section 2 or flag 4, then ends while out of view; into the hit list after 16 frames; falls, bounces off the floor at -37.5 and the walls at +-22.5; returns 1 to end

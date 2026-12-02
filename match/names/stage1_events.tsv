@@ -1,0 +1,5 @@
+8C099700	stage1_events_a	func	stage_events_create on stage 1's first table of records (8C0E1998); the script calls it
+8C099710	stage1_events_b	func	stage_events_create on stage 1's second table (8C0E2E14)
+8C099720	stage1_events_c	func	stage_events_create on stage 1's third table (8C0E4BC4)
+8C099730	stage1_events_d	func	stage_events_create on stage 1's fourth table (8C0E5590)
+8C099740	stage1_events_e	func	stage_events_create on stage 1's fifth table (8C0E64B4; the script calls it at stage place 3650)

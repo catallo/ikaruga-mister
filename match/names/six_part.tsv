@@ -1,0 +1,2 @@
+8C0CCF94	six_part_make	func	makes a six-part model's task (0x34 bytes, list 0, its update 8C0CCBA0): its work zeroed
+8C0CCA10	six_part_draw	func	the six-part model's draw: the body at its three turns, the side parts turned by its angle and placed at its side place, the top part

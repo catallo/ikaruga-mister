@@ -1,0 +1,2291 @@
+# the test program's routines by name (tools/crossmatch.py makes this file)
+8C03E124	njDrawTexture2DExStart	func	put right by hand (tools/crossmatch.py, FIX)
+8C049DA0	FUN_8c0744ac	func	put right by hand (tools/crossmatch.py, FIX)
+8C04A620	strcmp	func	put right by hand (tools/crossmatch.py, FIX)
+8C021000	start	func	the game's 8C021000
+8C021000	FUN_8c021000	func	the game's 8C021000, by its address
+8C0210E8	START_SYS	func	the game's 8C0210E8
+8C0210E8	FUN_8c0210e8	func	the game's 8C0210E8, by its address
+8C021188	FUN_8c021188	func	the game's 8C021188
+8C0211E2	FUN_8c0211e2	func	the game's 8C0211E2
+8C02129C	FUN_8c02129c	func	the game's 8C02129C
+8C0212D6	FUN_8c0212d6	func	the game's 8C0212D6
+8C021304	FUN_8c021304	func	the game's 8C021304
+8C02131E	FUN_8c02131e	func	the game's 8C02131E
+8C021354	gdDecSubcode	func	Sega's library (not the game's copy)
+8C021474	gdCiGetInterface	func	the game's 8C021474
+8C021474	FUN_8c021474	func	the game's 8C021474, by its address
+8C02147A	gdCiGetGdfsWork	func	the game's 8C02147A
+8C02147A	FUN_8c02147a	func	the game's 8C02147A, by its address
+8C02149A	gdCiExecServer	func	the game's 8C02149A
+8C02149A	FUN_8c02149a	func	the game's 8C02149A, by its address
+8C0214B4	gdCiEntryErrFunc	func	the game's 8C0214B4
+8C0214B4	FUN_8c0214b4	func	the game's 8C0214B4, by its address
+8C0214C8	gdCiGetFileSizeEx	func	the game's 8C0214C8
+8C0214C8	FUN_8c0214c8	func	the game's 8C0214C8, by its address
+8C021518	gdCiGetFileSize	func	the game's 8C021518
+8C021518	FUN_8c021518	func	the game's 8C021518, by its address
+8C021576	gdCiOpen	func	the game's 8C021576
+8C021576	FUN_8c021576	func	the game's 8C021576, by its address
+8C021602	gdCiClose	func	the game's 8C021602
+8C021602	FUN_8c021602	func	the game's 8C021602, by its address
+8C021620	gdCiSeek	func	the game's 8C021620
+8C021620	FUN_8c021620	func	the game's 8C021620, by its address
+8C021652	gdCiTell	func	the game's 8C021652
+8C021652	FUN_8c021652	func	the game's 8C021652, by its address
+8C0216AC	gdCiReqRd	func	the game's 8C0216AC
+8C0216AC	FUN_8c0216ac	func	the game's 8C0216AC, by its address
+8C0216E4	gdCiStopTr	func	the game's 8C0216E4
+8C0216E4	FUN_8c0216e4	func	the game's 8C0216E4, by its address
+8C0216FA	gdCiGetStat	func	the game's 8C0216FA
+8C0216FA	FUN_8c0216fa	func	the game's 8C0216FA, by its address
+8C02172E	gdCiGetSctLen	func	the game's 8C02172E
+8C02172E	FUN_8c02172e	func	the game's 8C02172E, by its address
+8C021734	gdCiGetNumTr	func	the game's 8C021734
+8C021734	FUN_8c021734	func	the game's 8C021734, by its address
+8C021740	gdCiChangeDir	func	the game's 8C021740
+8C021740	FUN_8c021740	func	the game's 8C021740, by its address
+8C021774	gdCiGetNumFiles	func	the game's 8C021774
+8C021774	FUN_8c021774	func	the game's 8C021774, by its address
+8C0217D8	gdCiIsExistFile	func	the game's 8C0217D8
+8C0217D8	FUN_8c0217d8	func	the game's 8C0217D8, by its address
+8C021836	gdCiLoadDirInfo	func	the game's 8C021836
+8C021836	FUN_8c021836	func	the game's 8C021836, by its address
+8C0218FC	gdCiGetMaxByteRate	func	the game's 8C0218FC
+8C0218FC	FUN_8c0218fc	func	the game's 8C0218FC, by its address
+8C021902	FUN_8c021902	func	the game's 8C021902
+8C021924	FUN_8c021924	func	the game's 8C021924
+8C02192E	FUN_8c02192e	func	the game's 8C02192E
+8C021984	FUN_8c021984	func	the game's 8C021984
+8C021C20	FUN_8c021c20	func	the game's 8C021C20
+8C021C3C	FUN_8c021c3c	func	the game's 8C021C3C
+8C021C4A	FUN_8c021c4a	func	the game's 8C021C4A
+8C021C7C	gdFsGetGdDcf	func	the game's 8C021C7C
+8C021C7C	FUN_8c021c7c	func	the game's 8C021C7C, by its address
+8C021C9C	njGetMotionEventFlag	func	Sega's library
+8C021CA8	FUN_8c021ca8	func	the game's 8C021CA8
+8C021CCE	FUN_8c021cce	func	the game's 8C021CCE
+8C021CF0	FUN_8c021cf0	func	the game's 8C021CF0
+8C021F2C	FUN_8c021f2c	func	the game's 8C021F2C
+8C0221B6	8C0221B6:gdFsInit2Ovl 8C02C7CA:syFsFinish 8C057632:njSetFogTable	func	Sega's library
+8C0221D4	FUN_8c0221d4	func	the game's 8C0221D4
+8C02262A	FUN_8c02262a	func	the game's 8C02262A
+8C022774	FUN_8c022774	func	the game's 8C022774
+8C0227BC	FUN_8c0227bc	func	the game's 8C0227BC
+8C02288C	FUN_8c02288c	func	the game's 8C02288C
+8C0228A0	gdFsMemcpy	func	the game's 8C0228A0
+8C0228A0	FUN_8c0228a0	func	the game's 8C0228A0, by its address
+8C0228B8	FUN_8c0228b8	func	the game's 8C0228B8
+8C022904	thunk_FUN_8c022910	func	the game's 8C022904
+8C022904	FUN_8c022904	func	the game's 8C022904, by its address
+8C022910	FUN_8c022910	func	the game's 8C022910
+8C022926	FUN_8c022926	func	the game's 8C022926
+8C022960	FUN_8c022960	func	the game's 8C022960
+8C022986	FUN_8c022986	func	the game's 8C022986
+8C0229AC	FUN_8c0229ac	func	the game's 8C0229AC
+8C022A42	gdFsGetDirEnt	func	the game's 8C022A42
+8C022A42	FUN_8c022a42	func	the game's 8C022A42, by its address
+8C022B12	gdFsSearchName	func	the game's 8C022B12
+8C022B12	FUN_8c022b12	func	the game's 8C022B12, by its address
+8C022B82	gdFsSearchPath	func	the game's 8C022B82
+8C022B82	FUN_8c022b82	func	the game's 8C022B82, by its address
+8C022C82	gdFsSearchPath_dds	func	Sega's library (not the game's copy)
+8C022DDC	gdFsWaitCompleteReq	func	the game's 8C022DDC
+8C022DDC	FUN_8c022ddc	func	the game's 8C022DDC, by its address
+8C022E6E	gdFsReopenHn	func	the game's 8C022E6E
+8C022E6E	FUN_8c022e6e	func	the game's 8C022E6E, by its address
+8C022EBC	gdFsCreateDirhn	func	the game's 8C022EBC
+8C022EBC	FUN_8c022ebc	func	the game's 8C022EBC, by its address
+8C022EC8	gdFsChangeDir	func	the game's 8C022EC8
+8C022EC8	FUN_8c022ec8	func	the game's 8C022EC8, by its address
+8C022EE0	gdFsClose	func	the game's 8C022EE0
+8C022EE0	FUN_8c022ee0	func	the game's 8C022EE0, by its address
+8C022F18	gdFsGetFileSize	func	the game's 8C022F18
+8C022F18	FUN_8c022f18	func	the game's 8C022F18, by its address
+8C022F32	gdFsGetFileSctSize	func	the game's 8C022F32
+8C022F32	FUN_8c022f32	func	the game's 8C022F32, by its address
+8C022F4C	gdFsGetFileFad	func	the game's 8C022F4C
+8C022F4C	FUN_8c022f4c	func	the game's 8C022F4C, by its address
+8C022F66	gdFsSeek	func	the game's 8C022F66
+8C022F66	FUN_8c022f66	func	the game's 8C022F66, by its address
+8C022FB2	gdFsTell	func	the game's 8C022FB2
+8C022FB2	FUN_8c022fb2	func	the game's 8C022FB2, by its address
+8C022FC8	gdFsCheckEof	func	the game's 8C022FC8
+8C022FC8	FUN_8c022fc8	func	the game's 8C022FC8, by its address
+8C022FF0	gdFsSetTmode	func	the game's 8C022FF0
+8C022FF0	FUN_8c022ff0	func	the game's 8C022FF0, by its address
+8C02300A	gdFsRead	func	the game's 8C02300A
+8C02300A	FUN_8c02300a	func	the game's 8C02300A, by its address
+8C023098	FUN_8c023098	func	the game's 8C023098
+8C023170	gdFsReqRd32	func	the game's 8C023170
+8C023170	FUN_8c023170	func	the game's 8C023170, by its address
+8C02325A	gdFsReqGdRd	func	the game's 8C02325A
+8C02325A	FUN_8c02325a	func	the game's 8C02325A, by its address
+8C023338	gdFsTrans32	func	the game's 8C023338
+8C023338	FUN_8c023338	func	the game's 8C023338, by its address
+8C0233E4	gdFsGetTransStat	func	the game's 8C0233E4
+8C0233E4	FUN_8c0233e4	func	the game's 8C0233E4, by its address
+8C0233FE	gdFsMovePickup	func	the game's 8C0233FE
+8C0233FE	FUN_8c0233fe	func	the game's 8C0233FE, by its address
+8C023490	gdFsGetStat	func	the game's 8C023490
+8C023490	FUN_8c023490	func	the game's 8C023490, by its address
+8C0234A8	gdFsGetNumRd	func	the game's 8C0234A8
+8C0234A8	FUN_8c0234a8	func	the game's 8C0234A8, by its address
+8C0234BE	gdFsStopRd	func	the game's 8C0234BE
+8C0234BE	FUN_8c0234be	func	the game's 8C0234BE, by its address
+8C0235EC	gdFsGetErrStat	func	the game's 8C0235EC
+8C0235EC	FUN_8c0235ec	func	the game's 8C0235EC, by its address
+8C023614	gdFsEntryRdEndFunc	func	the game's 8C023614
+8C023614	FUN_8c023614	func	the game's 8C023614, by its address
+8C02364C	gdFsEntryTrEndFunc	func	the game's 8C02364C
+8C02364C	FUN_8c02364c	func	the game's 8C02364C, by its address
+8C023684	gdFsEntryErrFunc	func	the game's 8C023684
+8C023684	FUN_8c023684	func	the game's 8C023684, by its address
+8C0236C0	gdFsReadW	func	the game's 8C0236C0
+8C0236C0	FUN_8c0236c0	func	the game's 8C0236C0, by its address
+8C0236D6	gdFsSetGlobalErr	func	the game's 8C0236D6
+8C0236D6	FUN_8c0236d6	func	the game's 8C0236D6, by its address
+8C0236EC	gdFsGetGlobalErr	func	the game's 8C0236EC
+8C0236EC	FUN_8c0236ec	func	the game's 8C0236EC, by its address
+8C023704	gdFsInit2Ovl	func	the game's 8C023704
+8C023704	FUN_8c023704	func	the game's 8C023704, by its address
+8C023720	gdFsMount	func	the game's 8C023720
+8C023720	FUN_8c023720	func	the game's 8C023720, by its address
+8C023736	gdFsReMount	func	the game's 8C023736
+8C023736	FUN_8c023736	func	the game's 8C023736, by its address
+8C02374C	gdFsFinish	func	the game's 8C02374C
+8C02374C	FUN_8c02374c	func	the game's 8C02374C, by its address
+8C02376A	gdFsCreateHn	func	the game's 8C02376A
+8C02376A	FUN_8c02376a	func	the game's 8C02376A, by its address
+8C023780	gdFsLoadDir	func	the game's 8C023780
+8C023780	FUN_8c023780	func	the game's 8C023780, by its address
+8C023796	gdFsLoadDirFast	func	the game's 8C023796
+8C023796	FUN_8c023796	func	the game's 8C023796, by its address
+8C0237AC	gdFsSetDir	func	the game's 8C0237AC
+8C0237AC	FUN_8c0237ac	func	the game's 8C0237AC, by its address
+8C0237C2	gdFsGetDirInfo	func	the game's 8C0237C2
+8C0237C2	FUN_8c0237c2	func	the game's 8C0237C2, by its address
+8C0237D8	gdFsOpen	func	the game's 8C0237D8
+8C0237D8	FUN_8c0237d8	func	the game's 8C0237D8, by its address
+8C0237F0	gdFsOpenFast	func	the game's 8C0237F0
+8C0237F0	FUN_8c0237f0	func	the game's 8C0237F0, by its address
+8C023808	gdFsOpenRange	func	the game's 8C023808
+8C023808	FUN_8c023808	func	the game's 8C023808, by its address
+8C023820	gdFsGetWorkHn	func	the game's 8C023820
+8C023820	FUN_8c023820	func	the game's 8C023820, by its address
+8C023836	gdFsGetSysHn	func	the game's 8C023836
+8C023836	FUN_8c023836	func	the game's 8C023836, by its address
+8C02384C	gdFsExecServer	func	the game's 8C02384C
+8C02384C	FUN_8c02384c	func	the game's 8C02384C, by its address
+8C023862	gdFsEntryErrFuncAll	func	the game's 8C023862
+8C023862	FUN_8c023862	func	the game's 8C023862, by its address
+8C023878	gdFsGetToc	func	the game's 8C023878
+8C023878	FUN_8c023878	func	the game's 8C023878, by its address
+8C023890	gdFsGetDrvStat	func	the game's 8C023890
+8C023890	FUN_8c023890	func	the game's 8C023890, by its address
+8C0238A8	gdFsReqDrvStat	func	the game's 8C0238A8
+8C0238A8	FUN_8c0238a8	func	the game's 8C0238A8, by its address
+8C0238C0	gdFsDaPlay	func	the game's 8C0238C0
+8C0238C0	FUN_8c0238c0	func	the game's 8C0238C0, by its address
+8C0238D8	gdFsDaPlaySct	func	the game's 8C0238D8
+8C0238D8	FUN_8c0238d8	func	the game's 8C0238D8, by its address
+8C0238F0	gdFsDaStop	func	the game's 8C0238F0
+8C0238F0	FUN_8c0238f0	func	the game's 8C0238F0, by its address
+8C023912	gdFsDaPause	func	the game's 8C023912
+8C023912	FUN_8c023912	func	the game's 8C023912, by its address
+8C02392A	gdFsDaRelease	func	the game's 8C02392A
+8C02392A	FUN_8c02392a	func	the game's 8C02392A, by its address
+8C023942	gdFsDaGetInfo	func	the game's 8C023942
+8C023942	FUN_8c023942	func	the game's 8C023942, by its address
+8C02395A	gdFsIsTrayOpen	func	the game's 8C02395A
+8C02395A	FUN_8c02395a	func	the game's 8C02395A, by its address
+8C023978	FUN_8c023978	func	the game's 8C023978
+8C0239B8	FUN_8c0239b8	func	the game's 8C0239B8
+8C023AA4	FUN_8c023aa4	func	the game's 8C023AA4
+8C023B38	FUN_8c023b38	func	the game's 8C023B38
+8C023BB4	FUN_8c023bb4	func	the game's 8C023BB4
+8C023C58	FUN_8c023c58	func	the game's 8C023C58
+8C023D40	FUN_8c023d40	func	the game's 8C023D40
+8C024068	FUN_8c024068	func	the game's 8C024068
+8C024222	FUN_8c024222	func	the game's 8C024222
+8C0242F8	FUN_8c0242f8	func	the game's 8C0242F8
+8C02430A	FUN_8c02430a	func	the game's 8C02430A
+8C024318	FUN_8c024318	func	the game's 8C024318
+8C024326	thunk_FUN_8c025a0c	func	the game's 8C024326
+8C024326	FUN_8c024326	func	the game's 8C024326, by its address
+8C024352	FUN_8c024352	func	the game's 8C024352
+8C024378	FUN_8c024378	func	the game's 8C024378
+8C02439E	FUN_8c02439e	func	the game's 8C02439E
+8C0243C4	FUN_8c0243c4	func	the game's 8C0243C4
+8C02443A	FUN_8c02443a	func	the game's 8C02443A
+8C024466	FUN_8c024466	func	the game's 8C024466
+8C02449A	FUN_8c02449a	func	the game's 8C02449A
+8C0244C6	FUN_8c0244c6	func	the game's 8C0244C6
+8C0244EC	FUN_8c0244ec	func	the game's 8C0244EC
+8C024556	FUN_8c024556	func	the game's 8C024556
+8C02457C	FUN_8c02457c	func	the game's 8C02457C
+8C0245B4	FUN_8c0245b4	func	the game's 8C0245B4
+8C0245E4	FUN_8c0245e4	func	the game's 8C0245E4
+8C0246B4	FUN_8c0246b4	func	the game's 8C0246B4
+8C0247A4	FUN_8c0247a4	func	the game's 8C0247A4
+8C0247EE	FUN_8c0247ee	func	the game's 8C0247EE
+8C024824	FUN_8c024824	func	the game's 8C024824
+8C0248F8	FUN_8c0248f8	func	the game's 8C0248F8
+8C02496C	FUN_8c02496c	func	the game's 8C02496C
+8C024978	FUN_8c024978	func	the game's 8C024978
+8C02497E	FUN_8c02497e	func	the game's 8C02497E
+8C024986	FUN_8c024986	func	the game's 8C024986
+8C02498C	FUN_8c02498c	func	the game's 8C02498C
+8C024EFC	FUN_8c0251b8	func	the game's 8C0251B8
+8C025018	FUN_8c0252d4	func	the game's 8C0252D4
+8C025506	FUN_8c0257c2	func	the game's 8C0257C2
+8C025548	FUN_8c025804	func	the game's 8C025804
+8C02555E	FUN_8c02581a	func	the game's 8C02581A
+8C025600	FUN_8c0258bc	func	the game's 8C0258BC
+8C0256A4	FUN_8c025960	func	the game's 8C025960
+8C0256EC	FUN_8c0259a8	func	the game's 8C0259A8
+8C0256FC	FUN_8c0259b8	func	the game's 8C0259B8
+8C02570E	FUN_8c0259ca	func	the game's 8C0259CA
+8C025750	FUN_8c025a0c	func	the game's 8C025A0C
+8C02576A	FUN_8c025a26	func	the game's 8C025A26
+8C02578A	FUN_8c025a46	func	the game's 8C025A46
+8C025796	FUN_8c025a52	func	the game's 8C025A52
+8C0257A6	FUN_8c025a62	func	the game's 8C025A62
+8C0257B4	FUN_8c025a70	func	the game's 8C025A70
+8C0257BE	FUN_8c025a7a	func	the game's 8C025A7A
+8C0257C8	FUN_8c025a84	func	the game's 8C025A84
+8C0257D2	FUN_8c025a8e	func	the game's 8C025A8E
+8C0257DC	FUN_8c025a98	func	the game's 8C025A98
+8C0257FE	FUN_8c025aba	func	the game's 8C025ABA
+8C025808	FUN_8c025ac4	func	the game's 8C025AC4
+8C025812	FUN_8c025ace	func	the game's 8C025ACE
+8C02581C	FUN_8c025ad8	func	the game's 8C025AD8
+8C025826	FUN_8c025ae2	func	the game's 8C025AE2
+8C025836	FUN_8c025af2	func	the game's 8C025AF2
+8C02584A	FUN_8c025b06	func	the game's 8C025B06
+8C025854	FUN_8c025b10	func	the game's 8C025B10
+8C02585E	FUN_8c025b1a	func	the game's 8C025B1A
+8C025868	FUN_8c025b24	func	the game's 8C025B24
+8C025898	FUN_8c025b54	func	the game's 8C025B54
+8C0258A2	FUN_8c025b5e	func	the game's 8C025B5E
+8C0258B4	mpdrv_swaplong	func	the game's 8C025B70
+8C0258B4	FUN_8c025b70	func	the game's 8C025B70, by its address
+8C0258C8	FUN_8c025b84	func	the game's 8C025B84
+8C025B34	FUN_8c025df0	func	the game's 8C025DF0
+8C025B78	FUN_8c025e34	func	the game's 8C025E34
+8C025DEC	FUN_8c0260a8	func	the game's 8C0260A8
+8C025FFA	FUN_8c0262b6	func	the game's 8C0262B6
+8C0260B6	FUN_8c026372	func	the game's 8C026372
+8C02617C	FUN_8c026438	func	the game's 8C026438
+8C02627A	FUN_8c026536	func	the game's 8C026536
+8C0262C2	FUN_8c02657e	func	the game's 8C02657E
+8C026320	FUN_8c0265dc	func	the game's 8C0265DC
+8C0263C4	FUN_8c026680	func	the game's 8C026680
+8C02663A	FUN_8c0268f6	func	the game's 8C0268F6
+8C02668A	FUN_8c026946	func	the game's 8C026946
+8C0266B6	FUN_8c026972	func	the game's 8C026972
+8C026718	FUN_8c0269d4	func	the game's 8C0269D4
+8C026730	FUN_8c0269ec	func	the game's 8C0269EC
+8C02675C	FUN_8c026a18	func	the game's 8C026A18
+8C026774	FUN_8c026a30	func	the game's 8C026A30
+8C0267A0	FUN_8c026a5c	func	the game's 8C026A5C
+8C0267B8	FUN_8c026a74	func	the game's 8C026A74
+8C0267E4	FUN_8c026aa0	func	the game's 8C026AA0
+8C02684E	FUN_8c026b0a	func	the game's 8C026B0A
+8C026880	FUN_8c026b3c	func	the game's 8C026B3C
+8C0268AE	FUN_8c026b6a	func	the game's 8C026B6A
+8C0268E8	FUN_8c026ba4	func	the game's 8C026BA4
+8C026918	FUN_8c026bd4	func	the game's 8C026BD4
+8C02694A	FUN_8c026c06	func	the game's 8C026C06
+8C026984	FUN_8c026c40	func	the game's 8C026C40
+8C0269B0	FUN_8c026c6c	func	the game's 8C026C6C
+8C0269C8	FUN_8c026c84	func	the game's 8C026C84
+8C0269F4	FUN_8c026cb0	func	the game's 8C026CB0
+8C026A18	FUN_8c026cd4	func	the game's 8C026CD4
+8C026A44	FUN_8c026d00	func	the game's 8C026D00
+8C026AC8	thunk_FUN_8c0262b6	func	the game's 8C026D84
+8C026AC8	FUN_8c026d84	func	the game's 8C026D84, by its address
+8C026AFC	FUN_8c026db8	func	the game's 8C026DB8
+8C026B10	FUN_8c026dcc	func	the game's 8C026DCC
+8C026B26	FUN_8c026de2	func	the game's 8C026DE2
+8C026B30	FUN_8c026dec	func	the game's 8C026DEC
+8C026B64	pdKbdInit	func	Sega's library (not the game's copy)
+8C026BE0	pdSetKbdData	func	Sega's library (not the game's copy)
+8C026C8A	pdSetKbdDataNull	func	Sega's library (not the game's copy)
+8C026CFC	pdKbdGetInfo	func	Sega's library (not the game's copy)
+8C026D1A	pdKbdGetData	func	Sega's library (not the game's copy)
+8C026D64	pdKbdExecServer	func	Sega's library (not the game's copy)
+8C026DF8	pdKbdExit	func	Sega's library (not the game's copy)
+8C026E74	pdInitPeripheral	func	the game's 8C026F8C
+8C026E74	FUN_8c026f8c	func	the game's 8C026F8C, by its address
+8C026F64	pdInitPeripheralEx	func	the game's 8C02707C
+8C026F64	FUN_8c02707c	func	the game's 8C02707C, by its address
+8C027058	FUN_8c027170	func	the game's 8C027170
+8C0270F0	FUN_8c027208	func	the game's 8C027208
+8C0272E0	FUN_8c0273f8	func	the game's 8C0273F8
+8C02732C	FUN_8c027444	func	the game's 8C027444
+8C0273B4	pdExecPeripheralServer	func	the game's 8C0274CC
+8C0273B4	FUN_8c0274cc	func	the game's 8C0274CC, by its address
+8C0273CC	pdExecPeripheralServerUser	func	the game's 8C0274E4
+8C0273CC	FUN_8c0274e4	func	the game's 8C0274E4, by its address
+8C027502	pdGetPeripheral	func	the game's 8C02761A
+8C027502	FUN_8c02761a	func	the game's 8C02761A, by its address
+8C027524	pdExitPeripheral	func	the game's 8C02763C
+8C027524	FUN_8c02763c	func	the game's 8C02763C, by its address
+8C027584	pdGetPeripheralInfo	func	Sega's library
+8C0275A8	pdSetOptimize	func	the game's 8C0276C0
+8C0275A8	FUN_8c0276c0	func	the game's 8C0276C0, by its address
+8C0275C0	pdGetOptimize	func	the game's 8C0276D8
+8C0275C0	FUN_8c0276d8	func	the game's 8C0276D8, by its address
+8C0275E0	pdSetThreshold	func	the game's 8C0276F8
+8C0275E0	FUN_8c0276f8	func	the game's 8C0276F8, by its address
+8C027600	pdGunEnter	func	Sega's library (not the game's copy)
+8C02763E	pdGunLeave	func	the game's 8C027756
+8C02763E	FUN_8c027756	func	the game's 8C027756, by its address
+8C02767C	pdGunCheck	func	the game's 8C027794
+8C02767C	FUN_8c027794	func	the game's 8C027794, by its address
+8C027698	pdGunGetPosition	func	the game's 8C0277B0
+8C027698	FUN_8c0277b0	func	the game's 8C0277B0, by its address
+8C0276B8	pdGunSetFlashColor	func	the game's 8C0277D0
+8C0276B8	FUN_8c0277d0	func	the game's 8C0277D0, by its address
+8C0276D0	pdGunGetFlashColor	func	the game's 8C0277E8
+8C0276D0	FUN_8c0277e8	func	the game's 8C0277E8, by its address
+8C0276F0	pdGunGetLatchedPort	func	the game's 8C027808
+8C0276F0	FUN_8c027808	func	the game's 8C027808, by its address
+8C027724	pdGunSetTrigger	func	the game's 8C02783C
+8C027724	FUN_8c02783c	func	the game's 8C02783C, by its address
+8C027780	pdGunSetCallback	func	the game's 8C027898
+8C027780	FUN_8c027898	func	the game's 8C027898, by its address
+8C02779C	pdIsPadReset	func	the game's 8C0278B4
+8C02779C	FUN_8c0278b4	func	the game's 8C0278B4, by its address
+8C0277EC	pdMouseInit	func	Sega's library (not the game's copy)
+8C027830	pdMouseExit	func	Sega's library (not the game's copy)
+8C027868	pdMouseGetButton	func	Sega's library (not the game's copy)
+8C02789C	pdMouseGetAxis	func	Sega's library (not the game's copy)
+8C0278B2	pdMouseGetInfo	func	Sega's library (not the game's copy)
+8C0278D0	pdMouseEnableAllCaps	func	Sega's library (not the game's copy)
+8C0278D6	pdMouseExecServer	func	Sega's library (not the game's copy)
+8C0278DC	pdMouseIntHandler	func	Sega's library (not the game's copy)
+8C0279C8	pdPntInit	func	Sega's library (not the game's copy)
+8C027A4E	pdPntExit	func	Sega's library (not the game's copy)
+8C027AD4	pdPntGetButton	func	Sega's library (not the game's copy)
+8C027B44	pdPntGetAxis	func	Sega's library (not the game's copy)
+8C027B78	pdPntGetInfo	func	Sega's library (not the game's copy)
+8C027B9C	pdPntEntryServerFunc	func	Sega's library (not the game's copy)
+8C027BA8	pdPntEntryIntFunc	func	Sega's library (not the game's copy)
+8C027CB4	pdPntExecServer	func	Sega's library (not the game's copy)
+8C027D50	pdPntIntHandler	func	Sega's library (not the game's copy)
+8C027E58	8C02793C:FUN_8c02793c 8C027942:FUN_8c027942	func	Sega's library
+8C027E64	FUN_8c027948	func	the game's 8C027948
+8C028076	FUN_8c027b5a	func	the game's 8C027B5A
+8C0280A6	FUN_8c027b8a	func	the game's 8C027B8A
+8C0280DC	FUN_8c027bc0	func	the game's 8C027BC0
+8C028180	FUN_8c027c64	func	the game's 8C027C64
+8C0281D8	FUN_8c027cbc	func	the game's 8C027CBC
+8C0282D8	FUN_8c027dbc	func	the game's 8C027DBC
+8C02869A	FUN_8c02817e	func	the game's 8C02817E
+8C0286C2	FUN_8c0281a6	func	the game's 8C0281A6
+8C028778	FUN_8c02825c	func	the game's 8C02825C
+8C0287A2	FUN_8c028286	func	the game's 8C028286
+8C028804	FUN_8c0282e8	func	the game's 8C0282E8
+8C02881E	FUN_8c028302	func	the game's 8C028302
+8C028898	FUN_8c02837c	func	the game's 8C02837C
+8C0288DE	FUN_8c0283c2	func	the game's 8C0283C2
+8C028928	FUN_8c02840c	func	the game's 8C02840C
+8C02896C	cvFsCallUsrErrFn	func	the game's 8C028450
+8C02896C	FUN_8c028450	func	the game's 8C028450, by its address
+8C028984	cvFsError	func	the game's 8C028468
+8C028984	FUN_8c028468	func	the game's 8C028468, by its address
+8C028992	cvFsInit	func	the game's 8C028476
+8C028992	FUN_8c028476	func	the game's 8C028476, by its address
+8C0289E2	cvFsFinish	func	the game's 8C0284C6
+8C0289E2	FUN_8c0284c6	func	the game's 8C0284C6, by its address
+8C028A56	cvFsAddDev	func	Sega's library (not the game's copy)
+8C028AB6	FUN_8c02859a	func	the game's 8C02859A
+8C028B20	FUN_8c028604	func	the game's 8C028604
+8C028B8C	FUN_8c028670	func	the game's 8C028670
+8C028BCE	cvFsDelDev	func	the game's 8C0286B2
+8C028BCE	FUN_8c0286b2	func	the game's 8C0286B2, by its address
+8C028C42	cvFsSetDefDev	func	Sega's library (not the game's copy)
+8C028CBE	FUN_8c0287a2	func	the game's 8C0287A2
+8C028D00	cvFsGetDefDev	func	the game's 8C0287E4
+8C028D00	FUN_8c0287e4	func	the game's 8C0287E4, by its address
+8C028D06	cvFsOpen	func	Sega's library (not the game's copy)
+8C028DDC	FUN_8c0288c0	func	the game's 8C0288C0
+8C028E0A	FUN_8c0288ee	func	the game's 8C0288EE
+8C028E12	FUN_8c0288f6	func	the game's 8C0288F6
+8C028EC0	FUN_8c0289a4	func	the game's 8C0289A4
+8C028F00	cvFsClose	func	the game's 8C0289E4
+8C028F00	FUN_8c0289e4	func	the game's 8C0289E4, by its address
+8C028F32	cvFsTell	func	the game's 8C028A16
+8C028F32	FUN_8c028a16	func	the game's 8C028A16, by its address
+8C028F6C	cvFsSeek	func	the game's 8C028A50
+8C028F6C	FUN_8c028a50	func	the game's 8C028A50, by its address
+8C028FA6	cvFsReqRd	func	the game's 8C028A8A
+8C028FA6	FUN_8c028a8a	func	the game's 8C028A8A, by its address
+8C028FE0	cvFsReqWr	func	the game's 8C028AC4
+8C028FE0	FUN_8c028ac4	func	the game's 8C028AC4, by its address
+8C02901A	cvFsStopTr	func	the game's 8C028AFE
+8C02901A	FUN_8c028afe	func	the game's 8C028AFE, by its address
+8C02907C	cvFsExecServer	func	the game's 8C028B60
+8C02907C	FUN_8c028b60	func	the game's 8C028B60, by its address
+8C0290AE	cvFsGetStat	func	the game's 8C028B92
+8C0290AE	FUN_8c028b92	func	the game's 8C028B92, by its address
+8C0290EA	cvFsGetFileSize	func	Sega's library (not the game's copy)
+8C029182	cvFsGetFileSizeEx	func	the game's 8C028C66
+8C029182	FUN_8c028c66	func	the game's 8C028C66, by its address
+8C029208	cvFsGetFreeSize	func	Sega's library (not the game's copy)
+8C0292DA	cvFsGetSctLen	func	the game's 8C028DBE
+8C0292DA	FUN_8c028dbe	func	the game's 8C028DBE, by its address
+8C029316	cvFsSetSctLen	func	the game's 8C028DFA
+8C029316	FUN_8c028dfa	func	the game's 8C028DFA, by its address
+8C02933C	cvFsGetNumTr	func	Sega's library (not the game's copy)
+8C02939C	cvFsChangeDir	func	the game's 8C028E80
+8C02939C	FUN_8c028e80	func	the game's 8C028E80, by its address
+8C02941A	cvFsIsExistFile	func	the game's 8C028EFE
+8C02941A	FUN_8c028efe	func	the game's 8C028EFE, by its address
+8C029496	cvFsGetNumFiles	func	the game's 8C028F7A
+8C029496	FUN_8c028f7a	func	the game's 8C028F7A, by its address
+8C0294E8	FUN_8c028fcc	func	the game's 8C028FCC
+8C029526	FUN_8c02900a	func	the game's 8C02900A
+8C029594	cvFsLoadDirInfo	func	Sega's library (not the game's copy)
+8C029602	FUN_8c0290e6	func	the game's 8C0290E6
+8C029670	FUN_8c029154	func	the game's 8C029154
+8C029714	FUN_8c0291f8	func	the game's 8C0291F8
+8C029772	cvFsGetMaxByteRate	func	the game's 8C029256
+8C029772	FUN_8c029256	func	the game's 8C029256, by its address
+8C0297B0	cvFsMakeDir	func	the game's 8C029294
+8C0297B0	FUN_8c029294	func	the game's 8C029294, by its address
+8C029830	cvFsRemoveDir	func	the game's 8C029314
+8C029830	FUN_8c029314	func	the game's 8C029314, by its address
+8C0298B0	cvFsDeleteFile	func	Sega's library (not the game's copy)
+8C029968	cvFsGetDevName	func	the game's 8C02944C
+8C029968	FUN_8c02944c	func	the game's 8C02944C, by its address
+8C0299A6	cvFsEntryErrFunc	func	the game's 8C02948A
+8C0299A6	FUN_8c02948a	func	the game's 8C02948A, by its address
+8C0299BE	cvFsOptFn1	func	the game's 8C0294A2
+8C0299BE	FUN_8c0294a2	func	the game's 8C0294A2, by its address
+8C029A00	cvFsOptFn2	func	the game's 8C0294E4
+8C029A00	FUN_8c0294e4	func	the game's 8C0294E4, by its address
+8C029A70	FUN_8c029554	func	the game's 8C029554
+8C029A86	FUN_8c02956a	func	the game's 8C02956A
+8C029B4C	FUN_8c029630	func	the game's 8C029630
+8C029B7C	FUN_8c029660	func	the game's 8C029660
+8C029BC0	FUN_8c0296a4	func	the game's 8C0296A4
+8C029C08	syFbrCreateFiberMain	func	the game's 8C0296EC
+8C029C08	FUN_8c0296ec	func	the game's 8C0296EC, by its address
+8C029C64	syFbrSwitchToFiber	func	the game's 8C029748
+8C029C64	FUN_8c029748	func	the game's 8C029748, by its address
+8C029C94	syFbrSwitchToFiber_ISR_START	func	the game's 8C029778
+8C029C94	FUN_8c029778	func	the game's 8C029778, by its address
+8C029CA4	FUN_8c029788	func	the game's 8C029788
+8C029E64	syFbrDelayedSwitchToFiber	func	the game's 8C029948
+8C029E64	FUN_8c029948	func	the game's 8C029948, by its address
+8C029EE4	syFbrInit	func	the game's 8C0299C8
+8C029EE4	FUN_8c0299c8	func	the game's 8C0299C8, by its address
+8C029F36	syFbrPreInit	func	the game's 8C029A1A
+8C029F36	FUN_8c029a1a	func	the game's 8C029A1A, by its address
+8C029F64	syFbrFinish	func	Sega's library
+8C029F68	syFbrCreateFiber	func	the game's 8C029A4C
+8C029F68	FUN_8c029a4c	func	the game's 8C029A4C, by its address
+8C029FD2	syFbrConvertThreadToFiber	func	the game's 8C029AB6
+8C029FD2	FUN_8c029ab6	func	the game's 8C029AB6, by its address
+8C02A028	FUN_8c029b0c	func	the game's 8C029B0C
+8C02A056	syFbrDeleteFiber	func	the game's 8C029B3A
+8C02A056	FUN_8c029b3a	func	the game's 8C029B3A, by its address
+8C02A092	syFbrGetCurrentFiber	func	the game's 8C029B76
+8C02A092	FUN_8c029b76	func	the game's 8C029B76, by its address
+8C02A098	syFbrGetFiberData	func	the game's 8C029B7C
+8C02A098	FUN_8c029b7c	func	the game's 8C029B7C, by its address
+8C02A09E	syFbrSetIntStack	func	the game's 8C029B82
+8C02A09E	FUN_8c029b82	func	the game's 8C029B82, by its address
+8C02A0B0	syFbrGetTblPtr	func	the game's 8C029B94
+8C02A0B0	FUN_8c029b94	func	the game's 8C029B94, by its address
+8C02A0BE	syFbrGetMaxFiber	func	the game's 8C029BA2
+8C02A0BE	FUN_8c029ba2	func	the game's 8C029BA2, by its address
+8C02A0C4	syFbrGetSp	func	the game's 8C029BA8
+8C02A0C4	FUN_8c029ba8	func	the game's 8C029BA8, by its address
+8C02A0C8	syFbrGetData	func	the game's 8C029BAC
+8C02A0C8	FUN_8c029bac	func	the game's 8C029BAC, by its address
+8C02A0CC	syFbrSetSp	func	the game's 8C029BB0
+8C02A0CC	FUN_8c029bb0	func	the game's 8C029BB0, by its address
+8C02A0D0	syFbrSetData	func	the game's 8C029BB4
+8C02A0D0	FUN_8c029bb4	func	the game's 8C029BB4, by its address
+8C02A0D4	syFbrGet_fib_sp	func	the game's 8C029BB8
+8C02A0D4	FUN_8c029bb8	func	the game's 8C029BB8, by its address
+8C02A110	FUN_8c029bf4	func	the game's 8C029BF4
+8C02A128	FUN_8c029c0c	func	the game's 8C029C0C
+8C02A13E	syFbrGetSysTblPtr	func	the game's 8C029C22
+8C02A13E	FUN_8c029c22	func	the game's 8C029C22, by its address
+8C02A156	syFbrInitSysTbl	func	the game's 8C029C3A
+8C02A156	FUN_8c029c3a	func	the game's 8C029C3A, by its address
+8C02A1A6	syFbrInitMainSysTbl	func	the game's 8C029C8A
+8C02A1A6	FUN_8c029c8a	func	the game's 8C029C8A, by its address
+8C02A1AC	syFbrGetMainFiber	func	the game's 8C029C90
+8C02A1AC	FUN_8c029c90	func	the game's 8C029C90, by its address
+8C02A1B2	syFbrInitEx	func	the game's 8C029C96
+8C02A1B2	FUN_8c029c96	func	the game's 8C029C96, by its address
+8C02A1E0	syFbrSetCallback	func	the game's 8C029CC4
+8C02A1E0	FUN_8c029cc4	func	the game's 8C029CC4, by its address
+8C02A1FC	syFbrExit	func	the game's 8C029CE0
+8C02A1FC	FUN_8c029ce0	func	the game's 8C029CE0, by its address
+8C02A21C	syMemCopySQ	func	the game's 8C029D00
+8C02A21C	FUN_8c029d00	func	the game's 8C029D00, by its address
+8C02A258	syMemCopy32	func	the game's 8C029D3C
+8C02A258	FUN_8c029d3c	func	the game's 8C029D3C, by its address
+8C02A27C	syMemCopy16	func	the game's 8C029D60
+8C02A27C	FUN_8c029d60	func	the game's 8C029D60, by its address
+8C02A294	syMemCopy8	func	the game's 8C029D78
+8C02A294	FUN_8c029d78	func	the game's 8C029D78, by its address
+8C02A2A8	syMemCopy4	func	the game's 8C029D8C
+8C02A2A8	FUN_8c029d8c	func	the game's 8C029D8C, by its address
+8C02A2B8	syMemCopy2	func	the game's 8C029D9C
+8C02A2B8	FUN_8c029d9c	func	the game's 8C029D9C, by its address
+8C02A2C8	syMemCopy	func	Sega's library
+8C02A2D6	syMemSetSQ	func	the game's 8C029DBA
+8C02A2D6	FUN_8c029dba	func	the game's 8C029DBA, by its address
+8C02A30C	syMemSet32	func	the game's 8C029DF0
+8C02A30C	FUN_8c029df0	func	the game's 8C029DF0, by its address
+8C02A330	syMemSet16	func	the game's 8C029E14
+8C02A330	FUN_8c029e14	func	the game's 8C029E14, by its address
+8C02A348	syMemSet8	func	the game's 8C029E2C
+8C02A348	FUN_8c029e2c	func	the game's 8C029E2C, by its address
+8C02A35C	syMemSet4	func	the game's 8C029E40
+8C02A35C	FUN_8c029e40	func	the game's 8C029E40, by its address
+8C02A368	syMemSet2	func	the game's 8C029E4C
+8C02A368	FUN_8c029e4c	func	the game's 8C029E4C, by its address
+8C02A374	syMemSet	func	the game's 8C029E58
+8C02A374	FUN_8c029e58	func	the game's 8C029E58, by its address
+8C02A380	syRtcInit	func	the game's 8C029E64
+8C02A380	FUN_8c029e64	func	the game's 8C029E64, by its address
+8C02A3AA	syRtcFinish	func	the game's 8C029E8E
+8C02A3AA	FUN_8c029e8e	func	the game's 8C029E8E, by its address
+8C02A3B8	syRtcExecServer	func	the game's 8C029E9C
+8C02A3B8	FUN_8c029e9c	func	the game's 8C029E9C, by its address
+8C02A4A6	syRtcCompareDate	func	the game's 8C029F8A
+8C02A4A6	FUN_8c029f8a	func	the game's 8C029F8A, by its address
+8C02A4D8	syRtcDateToCount	func	the game's 8C029FBC
+8C02A4D8	FUN_8c029fbc	func	the game's 8C029FBC, by its address
+8C02A6CE	FUN_8c02a1b2	func	the game's 8C02A1B2
+8C02A744	FUN_8c02a228	func	the game's 8C02A228
+8C02A7D0	FUN_8c02a2b4	func	the game's 8C02A2B4
+8C02A8A0	FUN_8c02a384	func	the game's 8C02A384
+8C02A958	FUN_8c02a43c	func	the game's 8C02A43C
+8C02A99C	FUN_8c02a480	func	the game's 8C02A480
+8C02A9E6	FUN_8c02a4ca	func	the game's 8C02A4CA
+8C02AA2E	nj_video_kind	func	the game's 8C02A512
+8C02AA2E	FUN_8c02a512	func	the game's 8C02A512, by its address
+8C02AA42	syWaitVBlankBorder	func	the game's 8C02A526
+8C02AA42	FUN_8c02a526	func	the game's 8C02A526, by its address
+8C02AA5C	FUN_8c02a540	func	the game's 8C02A540
+8C02AA94	syTmrInit	func	the game's 8C02A578
+8C02AA94	FUN_8c02a578	func	the game's 8C02A578, by its address
+8C02AABE	syTmrFinish	func	Sega's library
+8C02AAC2	syTmrGetCount	func	the game's 8C02A5A6
+8C02AAC2	FUN_8c02a5a6	func	the game's 8C02A5A6, by its address
+8C02AACC	syTmrDiffCount	func	the game's 8C02A5B0
+8C02AACC	FUN_8c02a5b0	func	the game's 8C02A5B0, by its address
+8C02AAD2	syTmrCountToMicro	func	the game's 8C02A5B6
+8C02AAD2	FUN_8c02a5b6	func	the game's 8C02A5B6, by its address
+8C02AB06	syTmrMicroToCount	func	the game's 8C02A5EA
+8C02AB06	FUN_8c02a5ea	func	the game's 8C02A5EA, by its address
+8C02AB20	syTmrInt1Set	func	the game's 8C02A604
+8C02AB20	FUN_8c02a604	func	the game's 8C02A604, by its address
+8C02AB24	syTmrInt1SetEx	func	the game's 8C02A608
+8C02AB24	FUN_8c02a608	func	the game's 8C02A608, by its address
+8C02ABA2	syTmrInt1Cancel	func	the game's 8C02A686
+8C02ABA2	FUN_8c02a686	func	the game's 8C02A686, by its address
+8C02AC5C	syTmrGenStart	func	the game's 8C02A740
+8C02AC5C	FUN_8c02a740	func	the game's 8C02A740, by its address
+8C02AC6C	syTmrGenStop	func	the game's 8C02A750
+8C02AC6C	FUN_8c02a750	func	the game's 8C02A750, by its address
+8C02AC76	syTmrGenSetInt	func	the game's 8C02A75A
+8C02AC76	FUN_8c02a75a	func	the game's 8C02A75A, by its address
+8C02ACE2	syTmrGenCancelInt	func	the game's 8C02A7C6
+8C02ACE2	FUN_8c02a7c6	func	the game's 8C02A7C6, by its address
+8C02AD2C	syTmrGenSetClock	func	the game's 8C02A810
+8C02AD2C	FUN_8c02a810	func	the game's 8C02A810, by its address
+8C02AD66	syTmrGenSetCount	func	the game's 8C02A84A
+8C02AD66	FUN_8c02a84a	func	the game's 8C02A84A, by its address
+8C02AD80	syTmrGenSetIntCount	func	the game's 8C02A864
+8C02AD80	FUN_8c02a864	func	the game's 8C02A864, by its address
+8C02AD98	syTmrGenGetCount	func	the game's 8C02A87C
+8C02AD98	FUN_8c02a87c	func	the game's 8C02A87C, by its address
+8C02ADA2	syTmrGenCountToMicro	func	the game's 8C02A886
+8C02ADA2	FUN_8c02a886	func	the game's 8C02A886, by its address
+8C02ADF8	syTmrGenMicroToCount	func	Sega's library (not the game's copy)
+8C02AE6E	syTmrGenDiffCount	func	the game's 8C02A952
+8C02AE6E	FUN_8c02a952	func	the game's 8C02A952, by its address
+8C02AE80	FUN_8c02a964	func	the game's 8C02A964
+8C02AE94	8C02A978:FUN_8c02a978 8C02B058:FUN_8c02b058	func	Sega's library
+8C02AED0	FUN_8c02a9b4	func	the game's 8C02A9B4
+8C02AF14	FUN_8c02a9f8	func	the game's 8C02A9F8
+8C02AFA0	FUN_8c02aa84	func	the game's 8C02AA84
+8C02AFF0	FUN_8c02aad4	func	the game's 8C02AAD4
+8C02B108	FUN_8c02abec	func	the game's 8C02ABEC
+8C02B200	FUN_8c02ace4	func	the game's 8C02ACE4
+8C02B220	FUN_8c02ad04	func	the game's 8C02AD04
+8C02B264	FUN_8c02ad48	func	the game's 8C02AD48
+8C02B2FC	FUN_8c02ade0	func	the game's 8C02ADE0
+8C02B360	FUN_8c02ae44	func	the game's 8C02AE44
+8C02B3C0	FUN_8c02aea4	func	the game's 8C02AEA4
+8C02B3F8	FUN_8c02aedc	func	the game's 8C02AEDC
+8C02B440	FUN_8c02af24	func	the game's 8C02AF24
+8C02B484	FUN_8c02af68	func	the game's 8C02AF68
+8C02B560	FUN_8c02b044	func	the game's 8C02B044
+8C02B5B0	FUN_8c02b094	func	the game's 8C02B094
+8C02B71C	FUN_8c02b200	func	the game's 8C02B200
+8C02B764	FUN_8c02b248	func	the game's 8C02B248
+8C02B96C	FUN_8c02b450	func	the game's 8C02B450
+8C02BB80	sy_hw_ff_and_stop	func	the game's 8C02B664
+8C02BB80	FUN_8c02b664	func	the game's 8C02B664, by its address
+8C02BBA0	syCachePREF_s	func	the game's 8C02B684
+8C02BBA0	FUN_8c02b684	func	the game's 8C02B684, by its address
+8C02BBB4	syCacheInit_P2_	func	the game's 8C02B698
+8C02BBB4	FUN_8c02b698	func	the game's 8C02B698, by its address
+8C02BC0A	syCacheFinish_P2_	func	the game's 8C02B6EE
+8C02BC0A	FUN_8c02b6ee	func	the game's 8C02B6EE, by its address
+8C02BC4C	syCacheGetForm_P2_	func	the game's 8C02B730
+8C02BC4C	FUN_8c02b730	func	the game's 8C02B730, by its address
+8C02BC52	syCacheSetForm_P2_	func	the game's 8C02B736
+8C02BC52	FUN_8c02b736	func	the game's 8C02B736, by its address
+8C02BCA8	syCacheICI_P2_	func	the game's 8C02B78C
+8C02BCA8	FUN_8c02b78c	func	the game's 8C02B78C, by its address
+8C02BCB4	syCacheOCI_P2_	func	the game's 8C02B798
+8C02BCB4	FUN_8c02b798	func	the game's 8C02B798, by its address
+8C02BCBE	syCacheOCBI	func	Sega's library (not the game's copy)
+8C02BF1A	syCacheOCBP	func	Sega's library
+8C02C16A	syCacheOCWB	func	Sega's library
+8C02C3BA	syCachePREF	func	the game's 8C02BE9E
+8C02C3BA	FUN_8c02be9e	func	the game's 8C02BE9E, by its address
+8C02C3EC	syCacheMOVCAL	func	the game's 8C02BED0
+8C02C3EC	FUN_8c02bed0	func	the game's 8C02BED0, by its address
+8C02C3F8	syCachePurgeAll	func	the game's 8C02BEDC
+8C02C3F8	FUN_8c02bedc	func	the game's 8C02BEDC, by its address
+8C02C4A8	syCacheAllocCacheRAM	func	the game's 8C02BF8C
+8C02C4A8	FUN_8c02bf8c	func	the game's 8C02BF8C, by its address
+8C02C4E8	syCacheFreeCacheRAM	func	the game's 8C02BFCC
+8C02C4E8	FUN_8c02bfcc	func	the game's 8C02BFCC, by its address
+8C02C528	syCallbackInit	func	the game's 8C02C00C
+8C02C528	FUN_8c02c00c	func	the game's 8C02C00C, by its address
+8C02C552	syCallbackAddHandler	func	the game's 8C02C036
+8C02C552	FUN_8c02c036	func	the game's 8C02C036, by its address
+8C02C5A8	syCallbackDeleteHandler	func	the game's 8C02C08C
+8C02C5A8	FUN_8c02c08c	func	the game's 8C02C08C, by its address
+8C02C5AE	syCallbackFinish	func	the game's 8C02C092
+8C02C5AE	FUN_8c02c092	func	the game's 8C02C092, by its address
+8C02C5EE	syCallbackGetNestCount	func	Sega's library
+8C02C610	syChainInit	func	the game's 8C02C0F4
+8C02C610	FUN_8c02c0f4	func	the game's 8C02C0F4, by its address
+8C02C668	syChainAddHandler	func	the game's 8C02C14C
+8C02C668	FUN_8c02c14c	func	the game's 8C02C14C, by its address
+8C02C888	syChainMasterHandler	func	the game's 8C02C36C
+8C02C888	FUN_8c02c36c	func	the game's 8C02C36C, by its address
+8C02C8AE	syChainClx1Handler	func	Sega's library (not the game's copy)
+8C02CA20	FUN_8c02c504	func	the game's 8C02C504
+8C02CC0C	FUN_8c02c6f0	func	the game's 8C02C6F0
+8C02CCCC	syFsInit	func	the game's 8C02C7B0
+8C02CCCC	FUN_8c02c7b0	func	the game's 8C02C7B0, by its address
+8C02CCE6	syFsFinish	func	Sega's library
+8C02CD04	syHwInit	func	the game's 8C02C7E8
+8C02CD04	FUN_8c02c7e8	func	the game's 8C02C7E8, by its address
+8C02CD84	syHwFinish	func	the game's 8C02C868
+8C02CD84	FUN_8c02c868	func	the game's 8C02C868, by its address
+8C02CDC4	FUN_8c02c8a8	func	the game's 8C02C8A8
+8C02CE98	FUN_8c02c97c	func	the game's 8C02C97C
+8C02CF0C	FUN_8c02c9f0	func	the game's 8C02C9F0
+8C02CF74	syIntChkDump	func	the game's 8C02CA58
+8C02CF74	FUN_8c02ca58	func	the game's 8C02CA58, by its address
+8C02D1AC	syIntAdrChk_dumpline	func	the game's 8C02CC90
+8C02D1AC	FUN_8c02cc90	func	the game's 8C02CC90, by its address
+8C02D238	syIntBrkRteRte	func	the game's 8C02CD1C
+8C02D238	FUN_8c02cd1c	func	the game's 8C02CD1C, by its address
+8C02D334	FUN_8c02ce18	func	the game's 8C02CE18
+8C02D49E	syIntAdrChk_getchar	func	the game's 8C02CF82
+8C02D49E	FUN_8c02cf82	func	the game's 8C02CF82, by its address
+8C02D4D8	syIntAdrChk_finish	func	the game's 8C02CFBC
+8C02D4D8	FUN_8c02cfbc	func	the game's 8C02CFBC, by its address
+8C02D564	FUN_8c02d048	func	the game's 8C02D048
+8C02D5A0	syIntEnableInt	func	the game's 8C02D084
+8C02D5A0	FUN_8c02d084	func	the game's 8C02D084, by its address
+8C02D5C0	syIntInit	func	Sega's library (not the game's copy)
+8C02D798	syIntExpISRTop	func	the game's 8C02D27C
+8C02D798	FUN_8c02d27c	func	the game's 8C02D27C, by its address
+8C02D7CC	syIntExpMastISR	func	Sega's library (not the game's copy)
+8C02D7D0	syIntISRTop	func	the game's 8C02D2B4
+8C02D7D0	FUN_8c02d2b4	func	the game's 8C02D2B4, by its address
+8C02D7F6	FUN_8c02d2da	func	the game's 8C02D2DA
+8C02D828	syIntMastISR	func	Sega's library (not the game's copy)
+8C02D82C	syIntISRRTE	func	the game's 8C02D310
+8C02D82C	FUN_8c02d310	func	the game's 8C02D310, by its address
+8C02D85C	syIntMasterISR	func	the game's 8C02D340
+8C02D85C	FUN_8c02d340	func	the game's 8C02D340, by its address
+8C02D994	syIntMasterISR_2	func	the game's 8C02D478
+8C02D994	FUN_8c02d478	func	the game's 8C02D478, by its address
+8C02DB14	syMallocInit	func	the game's 8C02D5F8
+8C02DB14	FUN_8c02d5f8	func	the game's 8C02D5F8, by its address
+8C02DB5A	syMallocChangeIF	func	the game's 8C02D63E
+8C02DB5A	FUN_8c02d63e	func	the game's 8C02D63E, by its address
+8C02DB6E	syMallocFinish	func	Sega's library
+8C02DB72	syMallocStat	func	the game's 8C02D656
+8C02DB72	FUN_8c02d656	func	the game's 8C02D656, by its address
+8C02DBE2	syMalloc	func	the game's 8C02D6C6
+8C02DBE2	FUN_8c02d6c6	func	the game's 8C02D6C6, by its address
+8C02DBEC	malloc	func	the game's 8C02D6D0
+8C02DBEC	FUN_8c02d6d0	func	the game's 8C02D6D0, by its address
+8C02DBF6	syMalloc_default_malloc	func	Sega's library (not the game's copy)
+8C02DCB0	syFree	func	the game's 8C02D794
+8C02DCB0	FUN_8c02d794	func	the game's 8C02D794, by its address
+8C02DCBA	free	func	the game's 8C02D79E
+8C02DCBA	FUN_8c02d79e	func	the game's 8C02D79E, by its address
+8C02DCC4	syMalloc_default_free	func	the game's 8C02D7A8
+8C02DCC4	FUN_8c02d7a8	func	the game's 8C02D7A8, by its address
+8C02DD5E	syRealloc	func	the game's 8C02D842
+8C02DD5E	FUN_8c02d842	func	the game's 8C02D842, by its address
+8C02DD68	realloc	func	the game's 8C02D84C
+8C02DD68	FUN_8c02d84c	func	the game's 8C02D84C, by its address
+8C02DD7C	syMalloc_default_realloc	func	the game's 8C02D860
+8C02DD7C	FUN_8c02d860	func	the game's 8C02D860, by its address
+8C02DF04	syCalloc	func	the game's 8C02D9E8
+8C02DF04	FUN_8c02d9e8	func	the game's 8C02D9E8, by its address
+8C02DF0E	calloc	func	the game's 8C02D9F2
+8C02DF0E	FUN_8c02d9f2	func	the game's 8C02D9F2, by its address
+8C02DF24	syMalloc_default_calloc	func	the game's 8C02DA08
+8C02DF24	FUN_8c02da08	func	the game's 8C02DA08, by its address
+8C02DFB8	syMmuInit	func	the game's 8C02DA9C
+8C02DFB8	FUN_8c02da9c	func	the game's 8C02DA9C, by its address
+8C02DFC0	syMmuAddEntry	func	the game's 8C02DAA4
+8C02DFC0	FUN_8c02daa4	func	the game's 8C02DAA4, by its address
+8C02E052	syMmuDeleteEntry	func	the game's 8C02DB36
+8C02E052	FUN_8c02db36	func	the game's 8C02DB36, by its address
+8C02E078	syMmuCacheCtrl	func	the game's 8C02DB5C
+8C02E078	FUN_8c02db5c	func	the game's 8C02DB5C, by its address
+8C02E09A	syMmuFinish	func	the game's 8C02DB7E
+8C02E09A	FUN_8c02db7e	func	the game's 8C02DB7E, by its address
+8C02E0D0	mwRnv2LockCs	func	Sega's library (not the game's copy)
+8C02E0F0	mwRnv2UnlockCs	func	Sega's library (not the game's copy)
+8C02E110	syMngSetCh2DmaMwFlag	func	Sega's library (not the game's copy)
+8C02E120	syMngSetEotYuvMwFlag	func	Sega's library (not the game's copy)
+8C02E138	syMngGetFbr	func	Sega's library (not the game's copy)
+8C02E154	syMngEntryErrFn	func	Sega's library (not the game's copy)
+8C02E188	mwMngError	func	Sega's library (not the game's copy)
+8C02E1F8	syMngEntryWaitVsyncCallback	func	Sega's library (not the game's copy)
+8C02E210	syMngEntrySfbrFunc	func	Sega's library (not the game's copy)
+8C02E29C	syMngDeleteSfbrFunc	func	Sega's library (not the game's copy)
+8C02E306	syMngExecSfbrFunc	func	Sega's library (not the game's copy)
+8C02E370	syMngExecSfbrFuncMw	func	Sega's library (not the game's copy)
+8C02E3CC	syMngExecSfbrFuncUidl	func	Sega's library (not the game's copy)
+8C02E42A	syMngCleanUpSfbrFunc	func	Sega's library (not the game's copy)
+8C02E48A	syMngConfigUsingKmWaitVsyncCb	func	Sega's library (not the game's copy)
+8C02E4B0	syMngSetTmrDur	func	Sega's library (not the game's copy)
+8C02E500	syMngSetSfbrTopLvl	func	Sega's library (not the game's copy)
+8C02E510	syMngGetCurFlvl	func	Sega's library (not the game's copy)
+8C02E524	syMngSwitch	func	Sega's library (not the game's copy)
+8C02E598	syMngDelayedSwitch	func	Sega's library (not the game's copy)
+8C02E60C	syMngSleep	func	Sega's library (not the game's copy)
+8C02E640	syMngWaitVsync	func	Sega's library (not the game's copy)
+8C02E668	syMngEotYuv	func	Sega's library (not the game's copy)
+8C02E698	syMngEndOfCh2Dma	func	Sega's library (not the game's copy)
+8C02E6C8	syMngVsync	func	Sega's library (not the game's copy)
+8C02E6E4	syMngTimer	func	Sega's library (not the game's copy)
+8C02E724	syMngSubFbrProc	func	Sega's library (not the game's copy)
+8C02E7C4	syMngSetWaiyVsync	func	Sega's library (not the game's copy)
+8C02E7EC	syMngInit	func	Sega's library (not the game's copy)
+8C02EA68	FUN_8c02dbb4	func	the game's 8C02DBB4
+8C02EB16	FUN_8c02dc62	func	the game's 8C02DC62
+8C02EB98	njSqAddress	func	the game's 8C02DCE4
+8C02EB98	FUN_8c02dce4	func	the game's 8C02DCE4, by its address
+8C02EBDE	FUN_8c02dd2a	func	the game's 8C02DD2A
+8C02EC40	kmySetTextureDMA	func	the game's 8C02DDC0
+8C02EC40	FUN_8c02ddc0	func	the game's 8C02DDC0, by its address
+8C02EC80	kmSetSystemConfiguration	func	the game's 8C02DE00
+8C02EC80	FUN_8c02de00	func	the game's 8C02DE00, by its address
+8C02EEA0	kmSetWaitVsyncCount	func	the game's 8C02E020
+8C02EEA0	FUN_8c02e020	func	the game's 8C02E020, by its address
+8C02EEE0	kmAdjustDisplayCenter	func	the game's 8C02E060
+8C02EEE0	FUN_8c02e060	func	the game's 8C02E060, by its address
+8C02EF20	kmBeginPass	func	the game's 8C02E0A0
+8C02EF20	FUN_8c02e0a0	func	the game's 8C02E0A0, by its address
+8C02F060	kmBeginScene	func	the game's 8C02E1E0
+8C02F060	FUN_8c02e1e0	func	the game's 8C02E1E0, by its address
+8C02F280	kmBlankScreen	func	the game's 8C02E400
+8C02F280	FUN_8c02e400	func	the game's 8C02E400, by its address
+8C02F2C0	kmChangeDisplayDitherMode	func	the game's 8C02E440
+8C02F2C0	FUN_8c02e440	func	the game's 8C02E440, by its address
+8C02F300	kmContinuePass	func	the game's 8C02E480
+8C02F300	FUN_8c02e480	func	the game's 8C02E480, by its address
+8C02F340	kmEndPass	func	the game's 8C02E4C0
+8C02F340	FUN_8c02e4c0	func	the game's 8C02E4C0, by its address
+8C02F520	kmEndScene	func	the game's 8C02E6A0
+8C02F520	FUN_8c02e6a0	func	the game's 8C02E6A0, by its address
+8C02F580	kmiFLWCTRLOBJOverflowCallback	func	the game's 8C02E700
+8C02F580	FUN_8c02e700	func	the game's 8C02E700, by its address
+8C02F5C0	kmiFLWCTRLITPOverflowCallback	func	Sega's library (not the game's copy)
+8C02F644	kmiQueryFinishAllPacket	func	the game's 8C02E7C4
+8C02F644	FUN_8c02e7c4	func	the game's 8C02E7C4, by its address
+8C02F6A0	kmiFLWCTRLInitFLWControl	func	the game's 8C02E820
+8C02F6A0	FUN_8c02e820	func	the game's 8C02E820, by its address
+8C02F8A0	kmiFLWCTRLFindVacantQueue	func	the game's 8C02EA20
+8C02F8A0	FUN_8c02ea20	func	the game's 8C02EA20, by its address
+8C02F8C2	kmiFLWCTRLFindTopQueue	func	the game's 8C02EA42
+8C02F8C2	FUN_8c02ea42	func	the game's 8C02EA42, by its address
+8C02F920	kmiFLWCTRLFindTailQueue	func	the game's 8C02EAA0
+8C02F920	FUN_8c02eaa0	func	the game's 8C02EAA0, by its address
+8C02F94C	kmiFLWCTRLGetVBufLockStatus	func	the game's 8C02EACC
+8C02F94C	FUN_8c02eacc	func	the game's 8C02EACC, by its address
+8C02F97A	kmiFLWCTRLGetNBufLockStatus	func	the game's 8C02EAFA
+8C02F97A	FUN_8c02eafa	func	the game's 8C02EAFA, by its address
+8C02FA00	kmiFLWCTRLGetFBLockStatus	func	the game's 8C02EB80
+8C02FA00	FUN_8c02eb80	func	the game's 8C02EB80, by its address
+8C02FA2E	kmiFLWCTRLLockVBuf	func	the game's 8C02EBAE
+8C02FA2E	FUN_8c02ebae	func	the game's 8C02EBAE, by its address
+8C02FA46	kmiFLWCTRLLockFB	func	the game's 8C02EBC6
+8C02FA46	FUN_8c02ebc6	func	the game's 8C02EBC6, by its address
+8C02FA5E	kmiFLWCTRLLockNBuf	func	the game's 8C02EBDE
+8C02FA5E	FUN_8c02ebde	func	the game's 8C02EBDE, by its address
+8C02FA8C	kmiFLWCTRLUnLockVBuf	func	the game's 8C02EC0C
+8C02FA8C	FUN_8c02ec0c	func	the game's 8C02EC0C, by its address
+8C02FABA	kmiFLWCTRLUnLockNBuf	func	the game's 8C02EC3A
+8C02FABA	FUN_8c02ec3a	func	the game's 8C02EC3A, by its address
+8C02FB40	kmiFLWCTRLUnLockFB	func	the game's 8C02ECC0
+8C02FB40	FUN_8c02ecc0	func	the game's 8C02ECC0, by its address
+8C02FB6E	kmiFLWCTRLFindFreeNBuf	func	the game's 8C02ECEE
+8C02FB6E	FUN_8c02ecee	func	the game's 8C02ECEE, by its address
+8C02FC20	kmiFLWCTRLCheckTimeOut	func	the game's 8C02EDA0
+8C02FC20	FUN_8c02eda0	func	the game's 8C02EDA0, by its address
+8C02FC86	kmiFLWCTRLVsyncCallBackFunc	func	Sega's library (not the game's copy)
+8C02FD56	kmiFLWCTRLEORCallBackFunc	func	Sega's library (not the game's copy)
+8C02FE4E	kmiFLWCTRLEOVCallBackFunc	func	the game's 8C02EFCE
+8C02FE4E	FUN_8c02efce	func	the game's 8C02EFCE, by its address
+8C02FF3E	kmiFLWCTRLGetRenderPacket	func	Sega's library (not the game's copy)
+8C03014C	kmiFLWCTRLStartPass	func	Sega's library (not the game's copy)
+8C030220	kmiFLWCTRLCheckVBufOverflow	func	the game's 8C02F3A0
+8C030220	FUN_8c02f3a0	func	the game's 8C02F3A0, by its address
+8C0302E0	kmiFLWCTRLEoDMACallBackFunc	func	the game's 8C02F460
+8C0302E0	FUN_8c02f460	func	the game's 8C02F460, by its address
+8C03030A	kmiFLWCTRLFinalizePass	func	Sega's library (not the game's copy)
+8C0305D4	kmiFLWCTRLCheckFreeNBuf	func	the game's 8C02F754
+8C0305D4	FUN_8c02f754	func	the game's 8C02F754, by its address
+8C030648	kmiFLWCTRLLaunchPacket	func	the game's 8C02F7C8
+8C030648	FUN_8c02f7c8	func	the game's 8C02F7C8, by its address
+8C030940	kmiFLWCTRLCheckFinishPacket	func	the game's 8C02FAC0
+8C030940	FUN_8c02fac0	func	the game's 8C02FAC0, by its address
+8C030A60	kmiFLWCTRLStartDMAEntry	func	the game's 8C02FBE0
+8C030A60	FUN_8c02fbe0	func	the game's 8C02FBE0, by its address
+8C030D20	kmiFLWCTRLStartRenderEntry	func	the game's 8C02FEA0
+8C030D20	FUN_8c02fea0	func	the game's 8C02FEA0, by its address
+8C031060	kmiFLWCTRLStartDisplayEntry	func	the game's 8C0301E0
+8C031060	FUN_8c0301e0	func	the game's 8C0301E0, by its address
+8C031100	kmiGuaranteeFFModeProcessOver	func	the game's 8C030280
+8C031100	FUN_8c030280	func	the game's 8C030280, by its address
+8C031260	kmiFLWCTRLRotateReadyQueue	func	the game's 8C0303E0
+8C031260	FUN_8c0303e0	func	the game's 8C0303E0, by its address
+8C031360	kmFreeTexture	func	the game's 8C0304E0
+8C031360	FUN_8c0304e0	func	the game's 8C0304E0, by its address
+8C0313C0	8C030540:FUN_8c030540 8C030580:FUN_8c030580	func	Sega's library
+8C031440	kmGetRenderStatus	func	the game's 8C0305C0
+8C031440	FUN_8c0305c0	func	the game's 8C0305C0, by its address
+8C0314E0	kmGetSystemMetrics	func	the game's 8C030660
+8C0314E0	FUN_8c030660	func	the game's 8C030660, by its address
+8C031640	kmiSetupRender	func	the game's 8C0307C0
+8C031640	FUN_8c0307c0	func	the game's 8C0307C0, by its address
+8C031760	kmiSetNativeBufferInfo	func	the game's 8C0308E0
+8C031760	FUN_8c0308e0	func	the game's 8C0308E0, by its address
+8C031AC0	kmiSetVertexBufferBase	func	Sega's library (not the game's copy)
+8C032050	kmiSetDisplayClipSize	func	the game's 8C0311D0
+8C032050	FUN_8c0311d0	func	the game's 8C0311D0, by its address
+8C0320C0	kmiCalculateWorkSize	func	the game's 8C031240
+8C0320C0	FUN_8c031240	func	the game's 8C031240, by its address
+8C032180	kmiAllocateFB	func	the game's 8C031300
+8C032180	FUN_8c031300	func	the game's 8C031300, by its address
+8C032280	kmiInitVertexBufferDesc	func	the game's 8C031400
+8C032280	FUN_8c031400	func	the game's 8C031400, by its address
+8C0322CC	kmiSetFBSurfaceDesc	func	Sega's library (not the game's copy)
+8C0323AC	kmiCheckSysConfigSetting	func	the game's 8C03152C
+8C0323AC	FUN_8c03152c	func	the game's 8C03152C, by its address
+8C032400	kmiGetITPCurrent	func	the game's 8C031580
+8C032400	FUN_8c031580	func	the game's 8C031580, by its address
+8C032460	kmyMemCopy	func	the game's 8C0315E0
+8C032460	FUN_8c0315e0	func	the game's 8C0315E0, by its address
+8C03246A	kmiMemCopy8	func	the game's 8C0315EA
+8C03246A	FUN_8c0315ea	func	the game's 8C0315EA, by its address
+8C032482	kmiMemCopy4	func	the game's 8C031602
+8C032482	FUN_8c031602	func	the game's 8C031602, by its address
+8C032496	kmiMemCopy2	func	the game's 8C031616
+8C032496	FUN_8c031616	func	the game's 8C031616, by its address
+8C0324A6	kmiMemCopy1	func	Sega's library
+8C0324B4	kmyZeroMemory	func	the game's 8C031634
+8C0324B4	FUN_8c031634	func	the game's 8C031634, by its address
+8C0324BC	kmiZeroMemory8	func	the game's 8C03163C
+8C0324BC	FUN_8c03163c	func	the game's 8C03163C, by its address
+8C0324D6	kmiZeroMemory4	func	the game's 8C031656
+8C0324D6	FUN_8c031656	func	the game's 8C031656, by its address
+8C0324F0	kmiZeroMemory2	func	the game's 8C031670
+8C0324F0	FUN_8c031670	func	the game's 8C031670, by its address
+8C032504	kmiZeroMemory1	func	the game's 8C031684
+8C032504	FUN_8c031684	func	the game's 8C031684, by its address
+8C032518	kmyPurgeCache	func	the game's 8C031698
+8C032518	FUN_8c031698	func	the game's 8C031698, by its address
+8C03254E	kmInitDevice	func	Sega's library (not the game's copy)
+8C0326A0	kmiWriteRegister	func	the game's 8C031820
+8C0326A0	FUN_8c031820	func	the game's 8C031820, by its address
+8C0326AA	kmiReadRegister	func	the game's 8C03182A
+8C0326AA	FUN_8c03182a	func	the game's 8C03182A, by its address
+8C0326E0	kmiSetDMAControl	func	the game's 8C031860
+8C0326E0	FUN_8c031860	func	the game's 8C031860, by its address
+8C032740	kmLoadRectangleTexturePart	func	the game's 8C0318C0
+8C032740	FUN_8c0318c0	func	the game's 8C0318C0, by its address
+8C032820	kmLoadVQCodebook	func	the game's 8C0319A0
+8C032820	FUN_8c0319a0	func	the game's 8C0319A0, by its address
+8C0328C0	kmRender	func	the game's 8C032020
+8C0328C0	FUN_8c032020	func	the game's 8C032020, by its address
+8C032960	kmResetRenderer	func	the game's 8C0320C0
+8C032960	FUN_8c0320c0	func	the game's 8C0320C0, by its address
+8C0329C0	kmSetBackGround	func	the game's 8C032120
+8C0329C0	FUN_8c032120	func	the game's 8C032120, by its address
+8C032C20	kmSetBackGroundRenderState	func	the game's 8C032380
+8C032C20	FUN_8c032380	func	the game's 8C032380, by its address
+8C032D60	kmSetBackGroundPlane	func	the game's 8C0324C0
+8C032D60	FUN_8c0324c0	func	the game's 8C0324C0, by its address
+8C033E40	kmSetBorderColor	func	the game's 8C0335A0
+8C033E40	FUN_8c0335a0	func	the game's 8C0335A0, by its address
+8C033E80	kmSetCheapShadowMode	func	the game's 8C0335E0
+8C033E80	FUN_8c0335e0	func	the game's 8C0335E0, by its address
+8C033F00	kmSetColorClampValue	func	the game's 8C033660
+8C033F00	FUN_8c033660	func	the game's 8C033660, by its address
+8C033FA0	kmSetCullingRegister	func	the game's 8C033700
+8C033FA0	FUN_8c033700	func	the game's 8C033700, by its address
+8C034000	kmSetDisplayMode	func	the game's 8C033760
+8C034000	FUN_8c033760	func	the game's 8C033760, by its address
+8C034180	kmSetEndOfVertexCallback	func	the game's 8C0338E0
+8C034180	FUN_8c0338e0	func	the game's 8C0338E0, by its address
+8C0341C0	kmSetEORCallback	func	the game's 8C033920
+8C0341C0	FUN_8c033920	func	the game's 8C033920, by its address
+8C034200	kmSetHSyncCallback	func	the game's 8C033A60
+8C034200	FUN_8c033a60	func	the game's 8C033A60, by its address
+8C034240	kmSetPALEXTCallback	func	the game's 8C033AA0
+8C034240	FUN_8c033aa0	func	the game's 8C033AA0, by its address
+8C034280	kmSetPunchThroughThreshold	func	the game's 8C033AE0
+8C034280	FUN_8c033ae0	func	the game's 8C033AE0, by its address
+8C0342E0	kmSetUserClipping	func	the game's 8C033B40
+8C0342E0	FUN_8c033b40	func	the game's 8C033B40, by its address
+8C034480	kmSetVirticalFilterMode	func	the game's 8C033CE0
+8C034480	FUN_8c033ce0	func	the game's 8C033CE0, by its address
+8C034540	kmSetWaitVblankCallback	func	Sega's library (not the game's copy)
+8C034580	kmSetYCoefficient	func	the game's 8C033DA0
+8C034580	FUN_8c033da0	func	the game's 8C033DA0, by its address
+8C0345E0	kmtex_CheckTextureFormat	func	the game's 8C033E00
+8C0345E0	FUN_8c033e00	func	the game's 8C033E00, by its address
+8C0348E8	kmtex_GetTextureLevel	func	the game's 8C034108
+8C0348E8	FUN_8c034108	func	the game's 8C034108, by its address
+8C03498E	kmtex_ConfirmSmallVQ	func	the game's 8C0341AE
+8C03498E	FUN_8c0341ae	func	the game's 8C0341AE, by its address
+8C034A10	FUN_8c034230	func	the game's 8C034230
+8C034A80	FUN_8c0342a0	func	the game's 8C0342A0
+8C034AD2	FUN_8c0342f2	func	the game's 8C0342F2
+8C034B56	FUN_8c034376	func	the game's 8C034376
+8C034BFC	FUN_8c03441c	func	the game's 8C03441C
+8C034CC0	kmUnloadDevice	func	the game's 8C0344E0
+8C034CC0	FUN_8c0344e0	func	the game's 8C0344E0, by its address
+8C034D20	kmWaitVBlank	func	the game's 8C034540
+8C034D20	FUN_8c034540	func	the game's 8C034540, by its address
+8C034DC0	kmyAdjustDisplayCenter	func	the game's 8C0345E0
+8C034DC0	FUN_8c0345e0	func	the game's 8C0345E0, by its address
+8C034FE0	kmyAllocateArea	func	the game's 8C034800
+8C034FE0	FUN_8c034800	func	the game's 8C034800, by its address
+8C0350C0	kmyAllocateAreaWithAddress	func	the game's 8C0348E0
+8C0350C0	FUN_8c0348e0	func	the game's 8C0348E0, by its address
+8C035100	kmyAllocateFixedArea	func	the game's 8C034920
+8C035100	FUN_8c034920	func	the game's 8C034920, by its address
+8C035160	kmyAllocateFrameBuffer	func	the game's 8C034980
+8C035160	FUN_8c034980	func	the game's 8C034980, by its address
+8C0351E0	kmyAllocateNativeCommandBuffer	func	the game's 8C034A00
+8C0351E0	FUN_8c034a00	func	the game's 8C034A00, by its address
+8C035260	kmyAllocateSmallVQArea	func	the game's 8C034A80
+8C035260	FUN_8c034a80	func	the game's 8C034A80, by its address
+8C03546A	FUN_8c034c8a	func	the game's 8C034C8A
+8C0354AC	FUN_8c034ccc	func	the game's 8C034CCC
+8C0354E0	kmyBlankScreen	func	the game's 8C034D00
+8C0354E0	FUN_8c034d00	func	the game's 8C034D00, by its address
+8C035560	kmiCallbackEndOf	func	the game's 8C034D80
+8C035560	FUN_8c034d80	func	the game's 8C034D80, by its address
+8C035808	kmiCallbackError	func	the game's 8C035028
+8C035808	FUN_8c035028	func	the game's 8C035028, by its address
+8C035880	kmySetColorClampMAX	func	the game's 8C0350A0
+8C035880	FUN_8c0350a0	func	the game's 8C0350A0, by its address
+8C035898	kmySetColorClampMIN	func	the game's 8C0350B8
+8C035898	FUN_8c0350b8	func	the game's 8C0350B8, by its address
+8C0358E0	kmySetPixelClippingX	func	the game's 8C035100
+8C0358E0	FUN_8c035100	func	the game's 8C035100, by its address
+8C03591E	kmySetPixelClippingY	func	the game's 8C03513E
+8C03591E	FUN_8c03513e	func	the game's 8C03513E, by its address
+8C035980	kmyConnectInterrupt	func	the game's 8C0351A0
+8C035980	FUN_8c0351a0	func	the game's 8C0351A0, by its address
+8C035A00	kmyContinueTA	func	the game's 8C035220
+8C035A00	FUN_8c035220	func	the game's 8C035220, by its address
+8C035AA0	kmyConvertAddress64to32	func	the game's 8C0352C0
+8C035AA0	FUN_8c0352c0	func	the game's 8C0352C0, by its address
+8C035B00	kmyCopyFromTexture	func	the game's 8C035320
+8C035B00	FUN_8c035320	func	the game's 8C035320, by its address
+8C035B60	kmyCopyToFrameBuffer	func	the game's 8C035380
+8C035B60	FUN_8c035380	func	the game's 8C035380, by its address
+8C035BC0	kmyCopyToTexture	func	the game's 8C0353E0
+8C035BC0	FUN_8c0353e0	func	the game's 8C0353E0, by its address
+8C035D60	FUN_8c035580	func	the game's 8C035580
+8C035D8A	kmyGenerateRegionArray	func	Sega's library (not the game's copy)
+8C036160	kmyCreateRegionArray	func	the game's 8C035980
+8C036160	FUN_8c035980	func	the game's 8C035980, by its address
+8C036320	kmyDisablePassInfoPreSort	func	Sega's library
+8C036360	kmyDisablePassInfoZClear	func	Sega's library
+8C0363A0	_kmyiDefaultPALEXTCallbackFunc	func	the game's 8C035BC0
+8C0363A0	FUN_8c035bc0	func	the game's 8C035BC0, by its address
+8C0363A6	kmiInitializeDisplayModule	func	the game's 8C035BC6
+8C0363A6	FUN_8c035bc6	func	the game's 8C035BC6, by its address
+8C0363BC	FUN_8c035bdc	func	the game's 8C035BDC
+8C036460	FUN_8c035c80	func	the game's 8C035C80
+8C036600	FUN_8c035e20	func	the game's 8C035E20
+8C036E78	kmyiSetScreenSize	func	Sega's library (not the game's copy)
+8C036F0C	kmySetDisplayBpp	func	the game's 8C03672C
+8C036F0C	FUN_8c03672c	func	the game's 8C03672C, by its address
+8C036F40	kmyEnableASyncCopy	func	the game's 8C036760
+8C036F40	FUN_8c036760	func	the game's 8C036760, by its address
+8C036FA0	kmyEnableHolizontalScaler	func	the game's 8C0367C0
+8C036FA0	FUN_8c0367c0	func	the game's 8C0367C0, by its address
+8C037020	kmyEnableInterrupt	func	the game's 8C036840
+8C037020	FUN_8c036840	func	the game's 8C036840, by its address
+8C037080	kmyEnablePassInfoPreSort	func	Sega's library
+8C0370C0	kmyEnablePassInfoZClear	func	Sega's library
+8C037100	kmyInitializeFogTable	func	the game's 8C036920
+8C037100	FUN_8c036920	func	the game's 8C036920, by its address
+8C037138	kmyInitializeFog	func	the game's 8C036958
+8C037138	FUN_8c036958	func	the game's 8C036958, by its address
+8C03714E	kmyWriteFogTable	func	the game's 8C03696E
+8C03714E	FUN_8c03696e	func	the game's 8C03696E, by its address
+8C0371C0	kmyUpdateFogParameter	func	the game's 8C0369E0
+8C0371C0	FUN_8c0369e0	func	the game's 8C0369E0, by its address
+8C037220	kmyWriteFogDMA	func	the game's 8C036A40
+8C037220	FUN_8c036a40	func	the game's 8C036A40, by its address
+8C0372C0	kmiInitFBControl	func	the game's 8C036AE0
+8C0372C0	FUN_8c036ae0	func	the game's 8C036AE0, by its address
+8C0372D6	kmyGetFrameBufferHandle	func	the game's 8C036AF6
+8C0372D6	FUN_8c036af6	func	the game's 8C036AF6, by its address
+8C0373A6	kmyGetFrameBufferAddress	func	the game's 8C036BC6
+8C0373A6	FUN_8c036bc6	func	the game's 8C036BC6, by its address
+8C037420	kmyReleaseFrameBufferHandle	func	the game's 8C036C40
+8C037420	FUN_8c036c40	func	the game's 8C036C40, by its address
+8C037456	kmySetDisplayFrameBuffer	func	Sega's library (not the game's copy)
+8C037528	kmyGetFrameBufferSize	func	the game's 8C036D48
+8C037528	FUN_8c036d48	func	the game's 8C036D48, by its address
+8C0375C0	kmyFreeArea	func	the game's 8C036DE0
+8C0375C0	FUN_8c036de0	func	the game's 8C036DE0, by its address
+8C0375E4	FUN_8c036e04	func	the game's 8C036E04
+8C037760	kmyFreeFixedArea	func	the game's 8C036F80
+8C037760	FUN_8c036f80	func	the game's 8C036F80, by its address
+8C0377A0	kmyFreeSmallVQArea	func	the game's 8C036FC0
+8C0377A0	FUN_8c036fc0	func	the game's 8C036FC0, by its address
+8C0377DA	FUN_8c036ffa	func	the game's 8C036FFA
+8C0378B0	FUN_8c0370d0	func	the game's 8C0370D0
+8C037920	kmyGarbageCollection	func	the game's 8C037140
+8C037920	FUN_8c037140	func	the game's 8C037140, by its address
+8C037AA0	FUN_8c0372c0	func	the game's 8C0372C0
+8C037B54	FUN_8c037374	func	the game's 8C037374
+8C037D80	kmyGeneratePassInfo	func	the game's 8C0375A0
+8C037D80	FUN_8c0375a0	func	the game's 8C0375A0, by its address
+8C037DE0	kmySetSkipCount	func	the game's 8C037600
+8C037DE0	FUN_8c037600	func	the game's 8C037600, by its address
+8C037E38	kmyGetBGPlaneBase	func	the game's 8C037658
+8C037E38	FUN_8c037658	func	the game's 8C037658, by its address
+8C037EA0	kmyGetDefaultFilterMode	func	the game's 8C0376C0
+8C037EA0	FUN_8c0376c0	func	the game's 8C0376C0, by its address
+8C038000	kmyGetDisplayParametersInfo	func	the game's 8C037820
+8C038000	FUN_8c037820	func	the game's 8C037820, by its address
+8C0381E0	kmyGetDisplayRegionSize	func	the game's 8C037A00
+8C0381E0	FUN_8c037a00	func	the game's 8C037A00, by its address
+8C038220	kmyGetDMAHANDLE	func	the game's 8C037A40
+8C038220	FUN_8c037a40	func	the game's 8C037A40, by its address
+8C0383E0	FUN_8c037c00	func	the game's 8C037C00
+8C038400	kmyGetFreeSize	func	the game's 8C037C20
+8C038400	FUN_8c037c20	func	the game's 8C037C20, by its address
+8C0385C0	kmyGetInterruptLevel	func	the game's 8C037DE0
+8C0385C0	FUN_8c037de0	func	the game's 8C037DE0, by its address
+8C038600	8C02C0D2:syCallbackGetNestCount 8C037E20:FUN_8c037e20 8C038400:kmyGetDeviceType 8C039740:FUN_8c039740 8C05C186:njGetPunchThroughMode	func	Sega's library
+8C038640	kmyGetNativeBufferStatus	func	the game's 8C037E60
+8C038640	FUN_8c037e60	func	the game's 8C037E60, by its address
+8C0386C0	kmyGetPassInfo	func	the game's 8C037EE0
+8C0386C0	FUN_8c037ee0	func	the game's 8C037EE0, by its address
+8C038740	kmyiCheckNativeHandle	func	the game's 8C037F60
+8C038740	FUN_8c037f60	func	the game's 8C037F60, by its address
+8C0387A0	kmyiUnloadPVR2Hardware	func	Sega's library
+8C0387B2	kmyiInitializePVR2Hardware	func	Sega's library
+8C0387C4	kmyInitializeDriver	func	the game's 8C037FE4
+8C0387C4	FUN_8c037fe4	func	the game's 8C037FE4, by its address
+8C0387FE	kmyUnloadDevice	func	the game's 8C03801E
+8C0387FE	FUN_8c03801e	func	the game's 8C03801E, by its address
+8C038880	FUN_8c0380a0	func	the game's 8C0380A0
+8C038920	kmyInitializeHardware	func	the game's 8C038140
+8C038920	FUN_8c038140	func	the game's 8C038140, by its address
+8C038BE0	kmyGetDeviceType	func	Sega's library
+8C038BE6	kmyGetPVRCoreType	func	the game's 8C038406
+8C038BE6	FUN_8c038406	func	the game's 8C038406, by its address
+8C038BEC	kmyGetPVRCoreRevision	func	the game's 8C03840C
+8C038BEC	FUN_8c03840c	func	the game's 8C03840C, by its address
+8C038C20	kmyInitAllocator	func	the game's 8C038440
+8C038C20	FUN_8c038440	func	the game's 8C038440, by its address
+8C038D72	FUN_8c038592	func	the game's 8C038592
+8C038E00	kmyInitDMADevice	func	the game's 8C038620
+8C038E00	FUN_8c038620	func	the game's 8C038620, by its address
+8C038F00	kmyInitializeBGPlane	func	the game's 8C038720
+8C038F00	FUN_8c038720	func	the game's 8C038720, by its address
+8C038FC0	kmyiDefaultCallback	func	Sega's library
+8C038FC4	kmyiUnloadCallback	func	the game's 8C0387E4
+8C038FC4	FUN_8c0387e4	func	the game's 8C0387E4, by its address
+8C038FE8	kmyiInitializeCallback	func	the game's 8C038808
+8C038FE8	FUN_8c038808	func	the game's 8C038808, by its address
+8C039018	kmyInitializeCallback	func	the game's 8C038838
+8C039018	FUN_8c038838	func	the game's 8C038838, by its address
+8C0390F8	kmyiUnloadInterrupt	func	the game's 8C038918
+8C0390F8	FUN_8c038918	func	the game's 8C038918, by its address
+8C039180	kmyiInitializeInterrupt	func	the game's 8C0389A0
+8C039180	FUN_8c0389a0	func	the game's 8C0389A0, by its address
+8C039388	kmyInitializeInterrupt	func	the game's 8C038BA8
+8C039388	FUN_8c038ba8	func	the game's 8C038BA8, by its address
+8C0393E0	kmyInitializeJAMMA15KHz	func	the game's 8C038C00
+8C0393E0	FUN_8c038c00	func	the game's 8C038C00, by its address
+8C039680	kmyInitializeJAMMA31KHz	func	the game's 8C038EA0
+8C039680	FUN_8c038ea0	func	the game's 8C038EA0, by its address
+8C0397C0	kmyInitializeNTSC	func	the game's 8C038FE0
+8C0397C0	FUN_8c038fe0	func	the game's 8C038FE0, by its address
+8C039A00	kmyInitializePAL	func	the game's 8C039220
+8C039A00	FUN_8c039220	func	the game's 8C039220, by its address
+8C039D38	kmyRegisterPALEXTCallback	func	the game's 8C039558
+8C039D38	FUN_8c039558	func	the game's 8C039558, by its address
+8C039DA0	kmyiGetPALExtRatio	func	the game's 8C0395C0
+8C039DA0	FUN_8c0395c0	func	the game's 8C0395C0, by its address
+8C039E00	kmyInitializeVGA	func	the game's 8C039620
+8C039E00	FUN_8c039620	func	the game's 8C039620, by its address
+8C039F60	kmyMoveParameterBoundary	func	the game's 8C039780
+8C039F60	FUN_8c039780	func	the game's 8C039780, by its address
+8C03A058	FUN_8c039878	func	the game's 8C039878
+8C03A0BE	kmyiInitializeDriverObject	func	the game's 8C0398DE
+8C03A0BE	FUN_8c0398de	func	the game's 8C0398DE, by its address
+8C03A100	kmySetPaletteMode	func	the game's 8C039920
+8C03A100	FUN_8c039920	func	the game's 8C039920, by its address
+8C03A118	kmyUpdatePalette	func	the game's 8C039938
+8C03A118	FUN_8c039938	func	the game's 8C039938, by its address
+8C03A2A0	kmyCopyPaletteData	func	the game's 8C039AC0
+8C03A2A0	FUN_8c039ac0	func	the game's 8C039AC0, by its address
+8C03A300	kmyWritePaletteDMA	func	the game's 8C039B20
+8C03A300	FUN_8c039b20	func	the game's 8C039B20, by its address
+8C03A340	kmyQueryFinishDMA	func	the game's 8C039B60
+8C03A340	FUN_8c039b60	func	the game's 8C039B60, by its address
+8C03A4C0	kmyRegisterBGPlane	func	the game's 8C039CE0
+8C03A4C0	FUN_8c039ce0	func	the game's 8C039CE0, by its address
+8C03A720	kmyRegisterCallback	func	the game's 8C039F40
+8C03A720	FUN_8c039f40	func	the game's 8C039F40, by its address
+8C03A760	kmySetRenderBpp	func	the game's 8C039F80
+8C03A760	FUN_8c039f80	func	the game's 8C039F80, by its address
+8C03A806	kmySetDitherMode	func	the game's 8C03A026
+8C03A806	FUN_8c03a026	func	the game's 8C03A026, by its address
+8C03A8C0	FUN_8c03a0e0	func	the game's 8C03A0E0
+8C03A8E2	kmyGetRenderPacket	func	the game's 8C03A102
+8C03A8E2	FUN_8c03a102	func	the game's 8C03A102, by its address
+8C03A960	kmyInitializeAllRenderPackets	func	the game's 8C03A180
+8C03A960	FUN_8c03a180	func	the game's 8C03A180, by its address
+8C03A978	kmyInitializeRenderPacket	func	Sega's library
+8C03A97C	kmyReleaseRenderPacket	func	the game's 8C03A19C
+8C03A97C	FUN_8c03a19c	func	the game's 8C03A19C, by its address
+8C03A9B8	kmyConnectRenderPacket	func	Sega's library
+8C03A9E0	kmyDisnnectRenderPacket	func	Sega's library
+8C03AA00	kmyRequestCallback	func	the game's 8C03A220
+8C03AA00	FUN_8c03a220	func	the game's 8C03A220, by its address
+8C03AA60	kmiLaunchQ	func	the game's 8C03A280
+8C03AA60	FUN_8c03a280	func	the game's 8C03A280, by its address
+8C03AD00	kmiStartupDMA	func	the game's 8C03A520
+8C03AD00	FUN_8c03a520	func	the game's 8C03A520, by its address
+8C03AE40	kmyRequestDMA	func	the game's 8C03A660
+8C03AE40	FUN_8c03a660	func	the game's 8C03A660, by its address
+8C03AEA0	kmyResetTA	func	the game's 8C03A6C0
+8C03AEA0	FUN_8c03a6c0	func	the game's 8C03A6C0, by its address
+8C03AEB4	kmyResetRenderer	func	the game's 8C03A6D4
+8C03AEB4	FUN_8c03a6d4	func	the game's 8C03A6D4, by its address
+8C03AEC8	kmyResetFatalError	func	the game's 8C03A6E8
+8C03AEC8	FUN_8c03a6e8	func	the game's 8C03A6E8, by its address
+8C03AF00	kmyIsDisplayOddField	func	the game's 8C03A720
+8C03AF00	FUN_8c03a720	func	the game's 8C03A720, by its address
+8C03AF16	kmySetHSyncInterruptLine	func	Sega's library (not the game's copy)
+8C03AFEC	kmSetHSyncLine	func	Sega's library (not the game's copy)
+8C03B0E0	kmGetCurrentScanline	func	the game's 8C03A900
+8C03B0E0	FUN_8c03a900	func	the game's 8C03A900, by its address
+8C03B200	kmySeparatePassInfo	func	the game's 8C03AA20
+8C03B200	FUN_8c03aa20	func	the game's 8C03AA20, by its address
+8C03B240	kmySetBackGroundDepth	func	the game's 8C03AA60
+8C03B240	FUN_8c03aa60	func	the game's 8C03AA60, by its address
+8C03B2A0	kmySetBGPlane	func	the game's 8C03AAC0
+8C03B2A0	FUN_8c03aac0	func	the game's 8C03AAC0, by its address
+8C03B300	kmySetBorderColor	func	the game's 8C03AB20
+8C03B300	FUN_8c03ab20	func	the game's 8C03AB20, by its address
+8C03B340	kmySetCheapShadowMode	func	the game's 8C03AB60
+8C03B340	FUN_8c03ab60	func	the game's 8C03AB60, by its address
+8C03B380	kmySetCullingValue	func	the game's 8C03ABA0
+8C03B380	FUN_8c03aba0	func	the game's 8C03ABA0, by its address
+8C03B3C0	FUN_8c03abe0	func	the game's 8C03ABE0
+8C03B3E0	kmySetDMAErrorCallback	func	the game's 8C03AC00
+8C03B3E0	FUN_8c03ac00	func	the game's 8C03AC00, by its address
+8C03B440	FUN_8c03ac60	func	the game's 8C03AC60
+8C03B444	FUN_8c03ac64	func	the game's 8C03AC64
+8C03B460	kmySetFlickerFilterMode	func	the game's 8C03AC80
+8C03B460	FUN_8c03ac80	func	the game's 8C03AC80, by its address
+8C03B4E0	kmiSetFogDMA	func	the game's 8C03AD00
+8C03B4E0	FUN_8c03ad00	func	the game's 8C03AD00, by its address
+8C03B540	kmySetLocal32DMA	func	the game's 8C03AD60
+8C03B540	FUN_8c03ad60	func	the game's 8C03AD60, by its address
+8C03B5A0	kmySetPassDepth	func	the game's 8C03ADC0
+8C03B5A0	FUN_8c03adc0	func	the game's 8C03ADC0, by its address
+8C03B6A0	kmySetPassInfo	func	the game's 8C03AEC0
+8C03B6A0	FUN_8c03aec0	func	the game's 8C03AEC0, by its address
+8C03B720	kmySetPunchThroughThreshold	func	the game's 8C03AF40
+8C03B720	FUN_8c03af40	func	the game's 8C03AF40, by its address
+8C03B760	kmySetRegionArrayCallback	func	the game's 8C03AF80
+8C03B760	FUN_8c03af80	func	the game's 8C03AF80, by its address
+8C03B7C0	kmySetStrideWidth	func	the game's 8C03AFE0
+8C03B7C0	FUN_8c03afe0	func	the game's 8C03AFE0, by its address
+8C03B800	kmySetStripBuffer	func	the game's 8C03B020
+8C03B800	FUN_8c03b020	func	the game's 8C03B020, by its address
+8C03B860	kmySetTADMA	func	the game's 8C03B080
+8C03B860	FUN_8c03b080	func	the game's 8C03B080, by its address
+8C03B8C0	kmStartVertexStripDirect	func	Sega's library
+8C03B8C4	kmSetVertexDirect	func	Sega's library
+8C03B8C8	kmSetEndOfListDirect	func	Sega's library
+8C03B8CC	kmSetUserClippingDirect	func	Sega's library
+8C03B8D0	kmQueryFinishLastTextureDMA	func	the game's 8C03B0F0
+8C03B8D0	FUN_8c03b0f0	func	the game's 8C03B0F0, by its address
+8C03B920	kmySetupTA	func	the game's 8C03B140
+8C03B920	FUN_8c03b140	func	the game's 8C03B140, by its address
+8C03B9E0	kmySetVirticalFilterMode	func	the game's 8C03B200
+8C03B9E0	FUN_8c03b200	func	the game's 8C03B200, by its address
+8C03BBA0	kmySetYCoefficient	func	the game's 8C03B3C0
+8C03BBA0	FUN_8c03b3c0	func	the game's 8C03B3C0, by its address
+8C03BC20	kmyStartRender	func	the game's 8C03B440
+8C03BC20	FUN_8c03b440	func	the game's 8C03B440, by its address
+8C03BD20	kmyStartRenderTexture	func	the game's 8C03B540
+8C03BD20	FUN_8c03b540	func	the game's 8C03B540, by its address
+8C03BE20	FUN_8c03b640	func	the game's 8C03B640
+8C03BEFE	kmyInitializeTA	func	the game's 8C03B71E
+8C03BEFE	FUN_8c03b71e	func	the game's 8C03B71E, by its address
+8C03BF18	kmyiInitializeNativeBuffer	func	the game's 8C03B738
+8C03BF18	FUN_8c03b738	func	the game's 8C03B738, by its address
+8C03BFA0	kmyRegisterNativeBuffer	func	the game's 8C03B7C0
+8C03BFA0	FUN_8c03b7c0	func	the game's 8C03B7C0, by its address
+8C03C060	kmyDeleteNativeBuffer	func	the game's 8C03B880
+8C03C060	FUN_8c03b880	func	the game's 8C03B880, by its address
+8C03C0E0	kmyUnregisterCallback	func	the game's 8C03B900
+8C03C0E0	FUN_8c03b900	func	the game's 8C03B900, by its address
+8C03C120	kmyUseAnotherList	func	the game's 8C03B940
+8C03C120	FUN_8c03b940	func	the game's 8C03B940, by its address
+8C03C200	kmyWaitVBlank	func	the game's 8C03BA20
+8C03C200	FUN_8c03ba20	func	the game's 8C03BA20, by its address
+8C03C2A0	kmiHolizontalStripBufferArray	func	the game's 8C03BAC0
+8C03C2A0	FUN_8c03bac0	func	the game's 8C03BAC0, by its address
+8C03C320	kmiVRightArray	func	the game's 8C03BB40
+8C03C320	FUN_8c03bb40	func	the game's 8C03BB40, by its address
+8C03C3A0	kmytex_ABSalloc	func	the game's 8C03BBC0
+8C03C3A0	FUN_8c03bbc0	func	the game's 8C03BBC0, by its address
+8C03C5EE	kmytex_TXalloc	func	the game's 8C03BE0E
+8C03C5EE	FUN_8c03be0e	func	the game's 8C03BE0E, by its address
+8C03C71E	kmytex_TXalloc2	func	the game's 8C03BF3E
+8C03C71E	FUN_8c03bf3e	func	the game's 8C03BF3E, by its address
+8C03C8E4	kmytex_FBAllocEntry	func	the game's 8C03C104
+8C03C8E4	FUN_8c03c104	func	the game's 8C03C104, by its address
+8C03C96C	kmytex_FBFreeEntry	func	the game's 8C03C18C
+8C03C96C	FUN_8c03c18c	func	the game's 8C03C18C, by its address
+8C03C9B0	kmytex_FBEnQueueTop	func	the game's 8C03C1D0
+8C03C9B0	FUN_8c03c1d0	func	the game's 8C03C1D0, by its address
+8C03C9D4	kmytex_FBEnQueueEntry	func	the game's 8C03C1F4
+8C03C9D4	FUN_8c03c1f4	func	the game's 8C03C1F4, by its address
+8C03C9F0	kmytex_FBDeQueueEntry	func	the game's 8C03C210
+8C03C9F0	FUN_8c03c210	func	the game's 8C03C210, by its address
+8C03CA40	kmytex_GetSmallVQprofile	func	the game's 8C03C260
+8C03CA40	FUN_8c03c260	func	the game's 8C03C260, by its address
+8C03CB68	kmytex_VQFreeEntry	func	the game's 8C03C388
+8C03CB68	FUN_8c03c388	func	the game's 8C03C388, by its address
+8C03CBE0	kmytex_GetfreememEx	func	the game's 8C03C400
+8C03CBE0	FUN_8c03c400	func	the game's 8C03C400, by its address
+8C03CC40	kmuCalculateKamuiWorkareaSize	func	the game's 8C03C460
+8C03CC40	FUN_8c03c460	func	the game's 8C03C460, by its address
+8C03CD68	njCheckAttrGlobalIndex	func	the game's 8C03CD00
+8C03CD68	FUN_8c03cd00	func	the game's 8C03CD00, by its address
+8C03CE98	njCheckTextureFormatLow	func	the game's 8C03CE30
+8C03CE98	FUN_8c03ce30	func	the game's 8C03CE30, by its address
+8C03D166	njGetTextureLevel	func	the game's 8C03D0FE
+8C03D166	FUN_8c03d0fe	func	the game's 8C03D0FE, by its address
+8C03D1F4	njTextureSizeAddDummy	func	the game's 8C03D18C
+8C03D1F4	FUN_8c03d18c	func	the game's 8C03D18C, by its address
+8C03D248	njCalcTextureSize	func	the game's 8C03D1E0
+8C03D248	FUN_8c03d1e0	func	the game's 8C03D1E0, by its address
+8C03D3E0	njCalcTextureSize2	func	the game's 8C03D378
+8C03D3E0	FUN_8c03d378	func	the game's 8C03D378, by its address
+8C03D560	njCalcTextureSize32	func	the game's 8C03D4F8
+8C03D560	FUN_8c03d4f8	func	the game's 8C03D4F8, by its address
+8C03D644	njTextureSize_Normal	func	the game's 8C03D5DC
+8C03D644	FUN_8c03d5dc	func	the game's 8C03D5DC, by its address
+8C03D676	njTextureSize_VQ	func	the game's 8C03D60E
+8C03D676	FUN_8c03d60e	func	the game's 8C03D60E, by its address
+8C03D6C4	njTextureSize_Palettized	func	the game's 8C03D65C
+8C03D6C4	FUN_8c03d65c	func	the game's 8C03D65C, by its address
+8C03D70E	njTextureSize_SVQ	func	the game's 8C03D6A6
+8C03D70E	FUN_8c03d6a6	func	the game's 8C03D6A6, by its address
+8C03D76C	njTextureSize_VQPalette	func	the game's 8C03D704
+8C03D76C	FUN_8c03d704	func	the game's 8C03D704, by its address
+8C03D808	njSetCurrentContext	func	the game's 8C055374
+8C03D808	FUN_8c055374	func	the game's 8C055374, by its address
+8C03D81C	njInitContext	func	the game's 8C055388
+8C03D81C	FUN_8c055388	func	the game's 8C055388, by its address
+8C03D842	njZBufferMode	func	the game's 8C0553AE
+8C03D842	FUN_8c0553ae	func	the game's 8C0553AE, by its address
+8C03D86E	njMipmapAdjust	func	the game's 8C0553DA
+8C03D86E	FUN_8c0553da	func	the game's 8C0553DA, by its address
+8C03D882	njTextureFilterMode	func	the game's 8C0553EE
+8C03D882	FUN_8c0553ee	func	the game's 8C0553EE, by its address
+8C03D894	njSuperSampleMode	func	the game's 8C055400
+8C03D894	FUN_8c055400	func	the game's 8C055400, by its address
+8C03D8BC	njTextureClampMode	func	the game's 8C055428
+8C03D8BC	FUN_8c055428	func	the game's 8C055428, by its address
+8C03D8CE	njTextureFlipMode	func	the game's 8C05543A
+8C03D8CE	FUN_8c05543a	func	the game's 8C05543A, by its address
+8C03D8E0	njPolygonCullingMode	func	the game's 8C05544C
+8C03D8E0	FUN_8c05544c	func	the game's 8C05544C, by its address
+8C03D8F2	njColorBlendingMode	func	Sega's library (not the game's copy)
+8C03D998	njSpecularMode	func	the game's 8C055504
+8C03D998	FUN_8c055504	func	the game's 8C055504, by its address
+8C03D9BE	njAlphaMode	func	the game's 8C05552A
+8C03D9BE	FUN_8c05552a	func	the game's 8C05552A, by its address
+8C03D9E6	njIgnoreTextureAlphaMode	func	the game's 8C055552
+8C03D9E6	FUN_8c055552	func	the game's 8C055552, by its address
+8C03DA0E	njTextureShadingMode	func	the game's 8C05557A
+8C03DA0E	FUN_8c05557a	func	the game's 8C05557A, by its address
+8C03DA20	njColorClampMode	func	the game's 8C05558C
+8C03DA20	FUN_8c05558c	func	the game's 8C05558C, by its address
+8C03DA70	njFogMode	func	the game's 8C0555DC
+8C03DA70	FUN_8c0555dc	func	the game's 8C0555DC, by its address
+8C03DA82	njAccumlationBufferMode	func	the game's 8C0555EE
+8C03DA82	FUN_8c0555ee	func	the game's 8C0555EE, by its address
+8C03DAB2	njModifierMode	func	the game's 8C05561E
+8C03DAB2	FUN_8c05561e	func	the game's 8C05561E, by its address
+8C03DAC4	njUserClipping	func	the game's 8C055630
+8C03DAC4	FUN_8c055630	func	the game's 8C055630, by its address
+8C03DC78	njGetSystemAttr	func	the game's 8C0557E4
+8C03DC78	FUN_8c0557e4	func	the game's 8C0557E4, by its address
+8C03DC82	njSetSystemAttr	func	the game's 8C0557EE
+8C03DC82	FUN_8c0557ee	func	the game's 8C0557EE, by its address
+8C03DCE4	njSetBackColor	func	the game's 8C055850
+8C03DCE4	FUN_8c055850	func	the game's 8C055850, by its address
+8C03DDA4	njSetBackTexture	func	the game's 8C055910
+8C03DDA4	FUN_8c055910	func	the game's 8C055910, by its address
+8C03DE84	njSetColorMode	func	the game's 8C0559F0
+8C03DE84	FUN_8c0559f0	func	the game's 8C0559F0, by its address
+8C03DEB4	njGetColorMode	func	the game's 8C055A20
+8C03DEB4	FUN_8c055a20	func	the game's 8C055A20, by its address
+8C03DEBC	njPolygonCullingSize	func	Sega's library
+8C03DEC2	njSetCheapShadowMode	func	Sega's library
+8C03DEC8	njSetBorderColor	func	the game's 8C055A34
+8C03DEC8	FUN_8c055a34	func	the game's 8C055A34, by its address
+8C03DEE0	njSetPunchThroughThreshold	func	the game's 8C055A4C
+8C03DEE0	FUN_8c055a4c	func	the game's 8C055A4C, by its address
+8C03DF40	njSetColorClamp	func	the game's 8C055AAC
+8C03DF40	FUN_8c055aac	func	the game's 8C055AAC, by its address
+8C03DF5C	njChangeDisplayDitherMode	func	Sega's library
+8C03DF62	njSetVirticalFilterMode	func	Sega's library
+8C03DF68	njSetYCoefficient	func	the game's 8C055AD4
+8C03DF68	FUN_8c055ad4	func	the game's 8C055AD4, by its address
+8C03DF6E	njSetYCoefficientEx	func	the game's 8C055ADA
+8C03DF6E	FUN_8c055ada	func	the game's 8C055ADA, by its address
+8C03DFC8	njInit3D	func	the game's 8C055B34
+8C03DFC8	FUN_8c055b34	func	the game's 8C055B34, by its address
+8C03DFF4	njControl3D	func	the game's 8C055B60
+8C03DFF4	FUN_8c055b60	func	the game's 8C055B60, by its address
+8C03DFFA	njSetConstantAttr	func	the game's 8C055B66
+8C03DFFA	FUN_8c055b66	func	the game's 8C055B66, by its address
+8C03E004	njSetConstantMaterial	func	the game's 8C055B70
+8C03E004	FUN_8c055b70	func	the game's 8C055B70, by its address
+8C03E01E	njSetDepthQueue	func	the game's 8C055B8A
+8C03E01E	FUN_8c055b8a	func	the game's 8C055B8A, by its address
+8C03E03A	njSetEnvelopeWeightValue	func	the game's 8C055BA6
+8C03E03A	FUN_8c055ba6	func	the game's 8C055BA6, by its address
+8C03E068	njCos	func	the game's 8C055BD4
+8C03E068	FUN_8c055bd4	func	the game's 8C055BD4, by its address
+8C03E078	njCreateTextureSurface	func	the game's 8C055BE4
+8C03E078	FUN_8c055be4	func	the game's 8C055BE4, by its address
+8C03E152	njDrawTexture2DExEnd	func	Sega's library
+8C03E178	njDrawTexture2DExSetData	func	the game's 8C056C98
+8C03E178	FUN_8c056c98	func	the game's 8C056C98, by its address
+8C03E1E0	njInitMatrix	func	the game's 8C0577CC
+8C03E1E0	FUN_8c0577cc	func	the game's 8C0577CC, by its address
+8C03E244	njStartVertexNonTexOpaque	func	the game's 8C058124
+8C03E244	FUN_8c058124	func	the game's 8C058124, by its address
+8C03E276	njStartVertexNonTexTrans	func	the game's 8C058156
+8C03E276	FUN_8c058156	func	the game's 8C058156, by its address
+8C03E2A2	njStartVertexTexOpaque	func	the game's 8C058182
+8C03E2A2	FUN_8c058182	func	the game's 8C058182, by its address
+8C03E2DA	njStartVertexTexTrans	func	the game's 8C0581BA
+8C03E2DA	FUN_8c0581ba	func	the game's 8C0581BA, by its address
+8C03E30C	njStartVertexTexPunch	func	the game's 8C0581EC
+8C03E30C	FUN_8c0581ec	func	the game's 8C0581EC, by its address
+8C03E34E	njStartVertexTexPunchIntens	func	the game's 8C05822E
+8C03E34E	FUN_8c05822e	func	the game's 8C05822E, by its address
+8C03E3A8	njStartVertexTexPunchIntensH	func	the game's 8C058288
+8C03E3A8	FUN_8c058288	func	the game's 8C058288, by its address
+8C03E420	njStartVertexNonTexOpaqueIntens	func	the game's 8C058300
+8C03E420	FUN_8c058300	func	the game's 8C058300, by its address
+8C03E46C	njStartVertexNonTexTransIntens	func	the game's 8C05834C
+8C03E46C	FUN_8c05834c	func	the game's 8C05834C, by its address
+8C03E4B2	njStartVertexTexOpaqueIntens	func	the game's 8C058392
+8C03E4B2	FUN_8c058392	func	the game's 8C058392, by its address
+8C03E524	njStartVertexTexTransIntens	func	the game's 8C058404
+8C03E524	FUN_8c058404	func	the game's 8C058404, by its address
+8C03E56E	njStartVertexTexOpaqueIntensH	func	the game's 8C05844E
+8C03E56E	FUN_8c05844e	func	the game's 8C05844E, by its address
+8C03E5DC	njStartVertexTexTransIntensH	func	the game's 8C0584BC
+8C03E5DC	FUN_8c0584bc	func	the game's 8C0584BC, by its address
+8C03E644	njStartVertexNonTexSpriteOpaque	func	Sega's library (not the game's copy)
+8C03E6B4	njStartVertexNonTexSpriteTrans	func	the game's 8C058594
+8C03E6B4	FUN_8c058594	func	the game's 8C058594, by its address
+8C03E704	njStartVertexTexSpriteOpaque	func	the game's 8C0585E4
+8C03E704	FUN_8c0585e4	func	the game's 8C0585E4, by its address
+8C03E756	njStartVertexTexSpriteTrans	func	the game's 8C058636
+8C03E756	FUN_8c058636	func	the game's 8C058636, by its address
+8C03E7AA	njEndVertex	func	the game's 8C05868A
+8C03E7AA	FUN_8c05868a	func	the game's 8C05868A, by its address
+8C03E7F4	njSetkmColorMode	func	the game's 8C0586D4
+8C03E7F4	FUN_8c0586d4	func	the game's 8C0586D4, by its address
+8C03E844	njSetkmTextureNum	func	the game's 8C058724
+8C03E844	FUN_8c058724	func	the game's 8C058724, by its address
+8C03E874	njSetkmTextureMemList	func	the game's 8C058754
+8C03E874	FUN_8c058754	func	the game's 8C058754, by its address
+8C03E8A8	njSetkmTextureNumG	func	the game's 8C058788
+8C03E8A8	FUN_8c058788	func	the game's 8C058788, by its address
+8C03E914	njSetkmCnkTextureNum	func	the game's 8C0587F4
+8C03E914	FUN_8c0587f4	func	the game's 8C0587F4, by its address
+8C03E97C	njSetkmCnkBlendMode	func	the game's 8C05885C
+8C03E97C	FUN_8c05885c	func	the game's 8C05885C, by its address
+8C03E9B0	njSetCnkBlendMode	func	the game's 8C058890
+8C03E9B0	FUN_8c058890	func	the game's 8C058890, by its address
+8C03E9B6	njSetkmCellBlendMode	func	the game's 8C058896
+8C03E9B6	FUN_8c058896	func	the game's 8C058896, by its address
+8C03EA04	njSetPaletteBank	func	the game's 8C05A05C
+8C03EA04	FUN_8c05a05c	func	the game's 8C05A05C, by its address
+8C03EA1E	njSetPaletteBankLN	func	the game's 8C05A076
+8C03EA1E	FUN_8c05a076	func	the game's 8C05A076, by its address
+8C03EA66	njSetPaletteBankNum	func	the game's 8C05A0BE
+8C03EA66	FUN_8c05a0be	func	the game's 8C05A0BE, by its address
+8C03EA84	njSetPaletteBankNumG	func	the game's 8C05A0DC
+8C03EA84	FUN_8c05a0dc	func	the game's 8C05A0DC, by its address
+8C03EAD4	njSetPaletteMode	func	Sega's library (not the game's copy)
+8C03EB40	njGetPaletteMode	func	the game's 8C05A198
+8C03EB40	FUN_8c05a198	func	the game's 8C05A198, by its address
+8C03EB46	njSetPaletteData	func	the game's 8C05A19E
+8C03EB46	FUN_8c05a19e	func	the game's 8C05A19E, by its address
+8C03EBA6	njGetPaletteData	func	the game's 8C05A1FE
+8C03EBA6	FUN_8c05a1fe	func	the game's 8C05A1FE, by its address
+8C03EC06	njLoadPaletteData	func	the game's 8C05A25E
+8C03EC06	FUN_8c05a25e	func	the game's 8C05A25E, by its address
+8C03EC84	njReleaseTextureAll	func	the game's 8C05A668
+8C03EC84	FUN_8c05a668	func	the game's 8C05A668, by its address
+8C03ED20	njReleaseTextureLN	func	the game's 8C05A704
+8C03ED20	FUN_8c05a704	func	the game's 8C05A704, by its address
+8C03ED76	njReleaseTextureNum	func	the game's 8C05A75A
+8C03ED76	FUN_8c05a75a	func	the game's 8C05A75A, by its address
+8C03EDF8	njSetTextureInfo	func	the game's 8C05AD24
+8C03EDF8	FUN_8c05ad24	func	the game's 8C05AD24, by its address
+8C03EE04	njSetTextureName	func	the game's 8C05AD30
+8C03EE04	FUN_8c05ad30	func	the game's 8C05AD30, by its address
+8C03EE0C	njSetTextureNumG	func	Sega's library (not the game's copy)
+8C03EE60	ConvertUVnum	func	the game's 8C05AD38
+8C03EE60	FUN_8c05ad38	func	the game's 8C05AD38, by its address
+8C03EEB6	njSetTextureParamEx	func	the game's 8C05AD8E
+8C03EEB6	FUN_8c05ad8e	func	the game's 8C05AD8E, by its address
+8C03EF74	njSin	func	the game's 8C05B408
+8C03EF74	FUN_8c05b408	func	the game's 8C05B408, by its address
+8C03EF80	njSetEORCallback	func	the game's 8C05B444
+8C03EF80	FUN_8c05b444	func	the game's 8C05B444, by its address
+8C03EF86	njSetEOVCallback	func	the game's 8C05B44A
+8C03EF86	FUN_8c05b44a	func	the game's 8C05B44A, by its address
+8C03EF8C	njSetStartCallback	func	the game's 8C05B450
+8C03EF8C	FUN_8c05b450	func	the game's 8C05B450, by its address
+8C03EF92	njSetRenderCallback	func	the game's 8C05B456
+8C03EF92	FUN_8c05b456	func	the game's 8C05B456, by its address
+8C03EF98	njEORCallback	func	the game's 8C05B45C
+8C03EF98	FUN_8c05b45c	func	the game's 8C05B45C, by its address
+8C03EFAE	njEOVCallback	func	the game's 8C05B472
+8C03EFAE	FUN_8c05b472	func	the game's 8C05B472, by its address
+8C03EFC4	njHSyncCallback	func	the game's 8C05B488
+8C03EFC4	FUN_8c05b488	func	the game's 8C05B488, by its address
+8C03EFDA	njSetHSyncCallback	func	the game's 8C05B49E
+8C03EFDA	FUN_8c05b49e	func	the game's 8C05B49E, by its address
+8C03EFE0	njChangeTextureMemorySize	func	the game's 8C05B4A4
+8C03EFE0	FUN_8c05b4a4	func	the game's 8C05B4A4, by its address
+8C03F00A	njPalExtCallbackFunc	func	the game's 8C05B4CE
+8C03F00A	FUN_8c05b4ce	func	the game's 8C05B4CE, by its address
+8C03F012	njInitDevice	func	the game's 8C05B4D6
+8C03F012	FUN_8c05b4d6	func	the game's 8C05B4D6, by its address
+8C03F04A	njInitSystem	func	Sega's library (not the game's copy)
+8C03F3C8	njInitGlobal	func	the game's 8C05B88C
+8C03F3C8	FUN_8c05b88c	func	the game's 8C05B88C, by its address
+8C03F4F8	njInitGlobal2	func	the game's 8C05B9BC
+8C03F4F8	FUN_8c05b9bc	func	the game's 8C05B9BC, by its address
+8C03F590	njInitVertexBufferEx	func	Sega's library (not the game's copy)
+8C03F79A	njCalcVertexBufferSize	func	Sega's library (not the game's copy)
+8C03F840	njGetDirectTransferListType	func	the game's 8C05BD04
+8C03F840	FUN_8c05bd04	func	the game's 8C05BD04, by its address
+8C03F84C	njGetVertexBuffDesc	func	Sega's library
+8C03F852	njGetSystemConfigStruct	func	Sega's library
+8C03F858	njSetHSyncLine	func	the game's 8C05BD1C
+8C03F858	FUN_8c05bd1c	func	the game's 8C05BD1C, by its address
+8C03F872	njGetHSyncLine	func	the game's 8C05BD36
+8C03F872	FUN_8c05bd36	func	the game's 8C05BD36, by its address
+8C03F878	njVersion	func	the game's 8C05BD3C
+8C03F878	FUN_8c05bd3c	func	the game's 8C05BD3C, by its address
+8C03F87E	njExitSystem	func	the game's 8C05BD42
+8C03F87E	FUN_8c05bd42	func	the game's 8C05BD42, by its address
+8C03F8B4	njStopDisplay	func	the game's 8C05BD78
+8C03F8B4	FUN_8c05bd78	func	the game's 8C05BD78, by its address
+8C03F8BA	njStartDisplay	func	the game's 8C05BD7E
+8C03F8BA	FUN_8c05bd7e	func	the game's 8C05BD7E, by its address
+8C03F8C0	njAdjustDisplay	func	Sega's library
+8C03F8C6	njGetSystemMetrics	func	Sega's library
+8C03F8CC	njGetDisplayMode	func	the game's 8C05BD90
+8C03F8CC	FUN_8c05bd90	func	the game's 8C05BD90, by its address
+8C03F8D2	njSetWaitVsyncCount	func	the game's 8C05BD96
+8C03F8D2	FUN_8c05bd96	func	the game's 8C05BD96, by its address
+8C03F8DA	njWaitVBlank	func	the game's 8C05BD9E
+8C03F8DA	FUN_8c05bd9e	func	the game's 8C05BD9E, by its address
+8C03F8E0	njStartCheck	func	the game's 8C05BDA4
+8C03F8E0	FUN_8c05bda4	func	the game's 8C05BDA4, by its address
+8C03F930	nj_dma_done	func	the game's 8C05BDF4
+8C03F930	FUN_8c05bdf4	func	the game's 8C05BDF4, by its address
+8C03F9AC	njStartDraw	func	the game's 8C05BE70
+8C03F9AC	FUN_8c05be70	func	the game's 8C05BE70, by its address
+8C03FAEC	njRender	func	the game's 8C05BFB0
+8C03FAEC	FUN_8c05bfb0	func	the game's 8C05BFB0, by its address
+8C03FB8C	njGetRenderStatus	func	the game's 8C05C050
+8C03FB8C	FUN_8c05c050	func	the game's 8C05C050, by its address
+8C03FB92	njContinue	func	the game's 8C05C056
+8C03FB92	FUN_8c05c056	func	the game's 8C05C056, by its address
+8C03FBCE	njBeginPass	func	the game's 8C05C092
+8C03FBCE	FUN_8c05c092	func	the game's 8C05C092, by its address
+8C03FC38	njEndPass	func	the game's 8C05C0FC
+8C03FC38	FUN_8c05c0fc	func	the game's 8C05C0FC, by its address
+8C03FC6A	njSetCH0DMAMode	func	the game's 8C05C12E
+8C03FC6A	FUN_8c05c12e	func	the game's 8C05C12E, by its address
+8C03FC9C	njFrameBufferTextureTurboMode	func	the game's 8C05C160
+8C03FC9C	FUN_8c05c160	func	the game's 8C05C160, by its address
+8C03FCA2	njSetPunchThroughMode	func	the game's 8C05C166
+8C03FCA2	FUN_8c05c166	func	the game's 8C05C166, by its address
+8C03FCC2	njGetPunchThroughMode	func	Sega's library
+8C03FCE4	nj_upper_str	func	the game's 8C05C1B8
+8C03FCE4	FUN_8c05c1b8	func	the game's 8C05C1B8, by its address
+8C03FD0C	njCheckFileName	func	the game's 8C05C1E0
+8C03FD0C	FUN_8c05c1e0	func	the game's 8C05C1E0, by its address
+8C03FD72	njCheckPaletteType	func	the game's 8C05C246
+8C03FD72	FUN_8c05c246	func	the game's 8C05C246, by its address
+8C03FDDC	njInitTexManage	func	the game's 8C05C2B0
+8C03FDDC	FUN_8c05c2b0	func	the game's 8C05C2B0, by its address
+8C03FE06	njInitTexSystem	func	the game's 8C05C2DA
+8C03FE06	FUN_8c05c2da	func	the game's 8C05C2DA, by its address
+8C03FE38	njSearchTexManage	func	the game's 8C05C30C
+8C03FE38	FUN_8c05c30c	func	the game's 8C05C30C, by its address
+8C03FE70	njGetTexManageNum	func	the game's 8C05C344
+8C03FE70	FUN_8c05c344	func	the game's 8C05C344, by its address
+8C03FED8	njSearchTexManageBank	func	the game's 8C05C3AC
+8C03FED8	FUN_8c05c3ac	func	the game's 8C05C3AC, by its address
+8C03FF0A	njFreeTexManage	func	the game's 8C05C3DE
+8C03FF0A	FUN_8c05c3de	func	the game's 8C05C3DE, by its address
+8C03FF44	njCalcUseLastTexManage	func	the game's 8C05C418
+8C03FF44	FUN_8c05c418	func	the game's 8C05C418, by its address
+8C03FF98	njConvertSmallVQToMem	func	the game's 8C05C46C
+8C03FF98	FUN_8c05c46c	func	the game's 8C05C46C, by its address
+8C040052	njConvertSmallVQToMemAll	func	Sega's library (not the game's copy)
+8C0400DE	njLoadTexturePart	func	the game's 8C05C5B2
+8C0400DE	FUN_8c05c5b2	func	the game's 8C05C5B2, by its address
+8C040152	njLoadTextureLow	func	the game's 8C05C626
+8C040152	FUN_8c05c626	func	the game's 8C05C626, by its address
+8C0401D4	njLoadPvrHeader	func	the game's 8C05C6A8
+8C0401D4	FUN_8c05c6a8	func	the game's 8C05C6A8, by its address
+8C040250	njGetTexSurfaceEx	func	the game's 8C05C724
+8C040250	FUN_8c05c724	func	the game's 8C05C724, by its address
+8C04028E	njLoadTexturePartLowEx	func	the game's 8C05C762
+8C04028E	FUN_8c05c762	func	the game's 8C05C762, by its address
+8C0402B8	njLoadRectangleTexturePartLowEx	func	Sega's library (not the game's copy)
+8C040342	njLoadVQCodebookLowEx	func	the game's 8C05C816
+8C040342	FUN_8c05c816	func	the game's 8C05C816, by its address
+8C04036C	njReadTexturePartLowEx	func	the game's 8C05C840
+8C04036C	FUN_8c05c840	func	the game's 8C05C840, by its address
+8C04039C	njReleaseTextureLowEx	func	the game's 8C05C870
+8C04039C	FUN_8c05c870	func	the game's 8C05C870, by its address
+8C0403C0	njLoadTextureFinishDMA	func	the game's 8C05C894
+8C0403C0	FUN_8c05c894	func	the game's 8C05C894, by its address
+8C0403DA	njTexMallocFixedArea	func	the game's 8C05C8AE
+8C0403DA	FUN_8c05c8ae	func	the game's 8C05C8AE, by its address
+8C0403F4	njTexFreeFixedArea	func	the game's 8C05C8C8
+8C0403F4	FUN_8c05c8c8	func	the game's 8C05C8C8, by its address
+8C04040E	njTexMalloc	func	Sega's library (not the game's copy)
+8C040474	njTexFree	func	the game's 8C05C948
+8C040474	FUN_8c05c948	func	the game's 8C05C948, by its address
+8C04048E	njCopyToTexture	func	the game's 8C05C962
+8C04048E	FUN_8c05c962	func	the game's 8C05C962, by its address
+8C0404A8	njTexMemCopy	func	the game's 8C05C97C
+8C0404A8	FUN_8c05c97c	func	the game's 8C05C97C, by its address
+8C04054C	njCheckTextureFormatManageNum	func	the game's 8C05CA20
+8C04054C	FUN_8c05ca20	func	the game's 8C05CA20, by its address
+8C040842	njSearchTextureManageNum	func	Sega's library (not the game's copy)
+8C040960	njSetTextureManageNum	func	the game's 8C05CE34
+8C040960	FUN_8c05ce34	func	the game's 8C05CE34, by its address
+8C0409EE	njLinkTexlist	func	the game's 8C05CEC2
+8C0409EE	FUN_8c05cec2	func	the game's 8C05CEC2, by its address
+8C040A1C	njLoadTexturePartManageNum	func	the game's 8C05CEF0
+8C040A1C	FUN_8c05cef0	func	the game's 8C05CEF0, by its address
+8C040A62	njLoadTextureManageNum	func	the game's 8C05CF36
+8C040A62	FUN_8c05cf36	func	the game's 8C05CF36, by its address
+8C040AB8	njReleaseTextureManageNum	func	the game's 8C05CF8C
+8C040AB8	FUN_8c05cf8c	func	the game's 8C05CF8C, by its address
+8C040AD2	njEntryTextureManageNum	func	the game's 8C05CFA6
+8C040AD2	FUN_8c05cfa6	func	the game's 8C05CFA6, by its address
+8C040B68	njInitTextureGlobalIndex	func	the game's 8C05D03C
+8C040B68	FUN_8c05d03c	func	the game's 8C05D03C, by its address
+8C040B7C	njInitTextureEx	func	the game's 8C05D050
+8C040B7C	FUN_8c05d050	func	the game's 8C05D050, by its address
+8C040B94	njExitTexture	func	the game's 8C05D068
+8C040B94	FUN_8c05d068	func	the game's 8C05D068, by its address
+8C040B9A	njSetTexture	func	the game's 8C05D06E
+8C040B9A	FUN_8c05d06e	func	the game's 8C05D06E, by its address
+8C040BA4	njGetCurrentTexList	func	the game's 8C05D078
+8C040BA4	FUN_8c05d078	func	the game's 8C05D078, by its address
+8C040BAC	njSetTextureNum	func	the game's 8C05D080
+8C040BAC	FUN_8c05d080	func	the game's 8C05D080, by its address
+8C040BDC	njCalcTexture	func	the game's 8C05D0B0
+8C040BDC	FUN_8c05d0b0	func	the game's 8C05D0B0, by its address
+8C040C18	njGarbageTextureEx	func	the game's 8C05D0EC
+8C040C18	FUN_8c05d0ec	func	the game's 8C05D0EC, by its address
+8C040C6E	njGetTextureErrStat	func	the game's 8C05D142
+8C040C6E	FUN_8c05d142	func	the game's 8C05D142, by its address
+8C040C74	njInitTextureErrStat	func	the game's 8C05D148
+8C040C74	FUN_8c05d148	func	the game's 8C05D148, by its address
+8C040CB8	sdArm7ResetKeep	func	the game's 8C05D390
+8C040CB8	FUN_8c05d390	func	the game's 8C05D390, by its address
+8C040D28	sdArm7ResetRel	func	the game's 8C05D400
+8C040D28	FUN_8c05d400	func	the game's 8C05D400, by its address
+8C040DA0	sdDrvCheckExecute	func	the game's 8C05DBFC
+8C040DA0	FUN_8c05dbfc	func	the game's 8C05DBFC, by its address
+8C040E28	sdDrvFinish	func	the game's 8C05DC84
+8C040E28	FUN_8c05dc84	func	the game's 8C05DC84, by its address
+8C040FC0	sdDrvGetExecCounter	func	the game's 8C05DE1C
+8C040FC0	FUN_8c05de1c	func	the game's 8C05DE1C, by its address
+8C041034	sdDrvGetInfo	func	the game's 8C05DE90
+8C041034	FUN_8c05de90	func	the game's 8C05DE90, by its address
+8C041130	sdDrvInit	func	the game's 8C05DF8C
+8C041130	FUN_8c05df8c	func	the game's 8C05DF8C, by its address
+8C0412E0	sdDrvMidiSeqSetSpeed	func	the game's 8C05E13C
+8C0412E0	FUN_8c05e13c	func	the game's 8C05E13C, by its address
+8C041368	sdDrvMidiSetPan	func	the game's 8C05E1C4
+8C041368	FUN_8c05e1c4	func	the game's 8C05E1C4, by its address
+8C0413E0	sdDrvMidiSetPitch	func	the game's 8C05E23C
+8C0413E0	FUN_8c05e23c	func	the game's 8C05E23C, by its address
+8C041464	sdDrvMidiSetVol	func	the game's 8C05E2C0
+8C041464	FUN_8c05e2c0	func	the game's 8C05E2C0, by its address
+8C0414DC	sdDrvPstmSetPan	func	the game's 8C05E338
+8C0414DC	FUN_8c05e338	func	the game's 8C05E338, by its address
+8C04159C	sdDrvPstmSetPitch	func	the game's 8C05E3F8
+8C04159C	FUN_8c05e3f8	func	the game's 8C05E3F8, by its address
+8C04168C	sdDrvPstmSetVol	func	the game's 8C05E4E8
+8C04168C	FUN_8c05e4e8	func	the game's 8C05E4E8, by its address
+8C04174C	sdDrvShotSetPan	func	the game's 8C05E5A8
+8C04174C	FUN_8c05e5a8	func	the game's 8C05E5A8, by its address
+8C0417C4	sdDrvShotSetPitch	func	the game's 8C05E620
+8C0417C4	FUN_8c05e620	func	the game's 8C05E620, by its address
+8C041848	sdDrvShotSetVol	func	the game's 8C05E6A4
+8C041848	FUN_8c05e6a4	func	the game's 8C05E6A4, by its address
+8C0418C0	sdHostCmd2ndBufInit	func	the game's 8C05E71C
+8C0418C0	FUN_8c05e71c	func	the game's 8C05E71C, by its address
+8C04196C	sdHostCmd2ndBufSend	func	the game's 8C05E7C8
+8C04196C	FUN_8c05e7c8	func	the game's 8C05E7C8, by its address
+8C041A7C	sdHostCmdPrimBufFlush	func	the game's 8C05E8D8
+8C041A7C	FUN_8c05e8d8	func	the game's 8C05E8D8, by its address
+8C041AF0	sdHostCmdPrimBufFlushCallback	func	the game's 8C05E94C
+8C041AF0	FUN_8c05e94c	func	the game's 8C05E94C, by its address
+8C041B84	sdHostCmdPrimBufInit	func	the game's 8C05E9E0
+8C041B84	FUN_8c05e9e0	func	the game's 8C05E9E0, by its address
+8C041C38	sdHostCmdPrimBufSet	func	the game's 8C05EA94
+8C041C38	FUN_8c05ea94	func	the game's 8C05EA94, by its address
+8C041CB4	sdHostCmdServer	func	the game's 8C05EB10
+8C041CB4	FUN_8c05eb10	func	the game's 8C05EB10, by its address
+8C041D10	FUN_8c05eb6c	func	the game's 8C05EB6C
+8C041DD8	FUN_8c05ec34	func	the game's 8C05EC34
+8C041E84	sdMemBlkCheck	func	the game's 8C05ECE0
+8C041E84	FUN_8c05ece0	func	the game's 8C05ECE0, by its address
+8C041EF4	sdMemBlkCpuTransfer	func	the game's 8C05ED50
+8C041EF4	FUN_8c05ed50	func	the game's 8C05ED50, by its address
+8C041F8C	sdMemBlkCreate	func	the game's 8C05EDE8
+8C041F8C	FUN_8c05ede8	func	the game's 8C05EDE8, by its address
+8C042050	sdMemBlkDestroy	func	the game's 8C05EEAC
+8C042050	FUN_8c05eeac	func	the game's 8C05EEAC, by its address
+8C042164	sdMemBlkDmaTransfer	func	the game's 8C05F084
+8C042164	FUN_8c05f084	func	the game's 8C05F084, by its address
+8C0422FA	sd_memblk_dma_fail	func	the game's 8C05F21A
+8C0422FA	FUN_8c05f21a	func	the game's 8C05F21A, by its address
+8C042314	sdMemBlkEndTransferHandller	func	the game's 8C05F234
+8C042314	FUN_8c05f234	func	the game's 8C05F234, by its address
+8C0423DC	8C05F2FC:sd_memblk_exec_real_trap 8C061180:sdMltDownloadEx 8C06461C:sdSysHostCmdOnce	func	Sega's library
+8C042408	sdMemBlkExecuteRealUseCallback	func	the game's 8C05F328
+8C042408	FUN_8c05f328	func	the game's 8C05F328, by its address
+8C042450	sdMemBlkGetRealUseSz	func	the game's 8C05F3B8
+8C042450	FUN_8c05f3b8	func	the game's 8C05F3B8, by its address
+8C0424C8	sdMemBlkGetStat	func	the game's 8C05F430
+8C0424C8	FUN_8c05f430	func	the game's 8C05F430, by its address
+8C042540	sdMemBlkGetUserSetCallback	func	the game's 8C05F4A8
+8C042540	FUN_8c05f4a8	func	the game's 8C05F4A8, by its address
+8C0425C8	sdMemBlkGetUserSetPtr	func	the game's 8C05F530
+8C0425C8	FUN_8c05f530	func	the game's 8C05F530, by its address
+8C042640	sdMemBlkGetUserSetSz	func	the game's 8C05F5A8
+8C042640	FUN_8c05f5a8	func	the game's 8C05F5A8, by its address
+8C0426B8	sdMemBlkInit	func	the game's 8C05F620
+8C0426B8	FUN_8c05f620	func	the game's 8C05F620, by its address
+8C042810	sdMemBlkQueueGetPushNum	func	the game's 8C05F778
+8C042810	FUN_8c05f778	func	the game's 8C05F778, by its address
+8C042850	sdMemBlkQueueInit	func	the game's 8C05F7B8
+8C042850	FUN_8c05f7b8	func	the game's 8C05F7B8, by its address
+8C042940	sdMemBlkQueuePop	func	the game's 8C05F8A8
+8C042940	FUN_8c05f8a8	func	the game's 8C05F8A8, by its address
+8C042A28	sdMemBlkQueuePush	func	the game's 8C05F990
+8C042A28	FUN_8c05f990	func	the game's 8C05F990, by its address
+8C042B00	sdMemBlkServer	func	the game's 8C05FA68
+8C042B00	FUN_8c05fa68	func	the game's 8C05FA68, by its address
+8C042B80	sdMemBlkSetPrm	func	the game's 8C05FAE8
+8C042B80	FUN_8c05fae8	func	the game's 8C05FAE8, by its address
+8C042C20	sdMemBlkSetRealUseCallback	func	the game's 8C05FB88
+8C042C20	FUN_8c05fb88	func	the game's 8C05FB88, by its address
+8C042C50	8C05FBB8:sdMemBlkSetRealUseAll 8C05FD80:sdMemBlkSetUserSetAll	func	Sega's library
+8C042CE0	sdMemBlkSetRealUsePtr	func	the game's 8C05FC48
+8C042CE0	FUN_8c05fc48	func	the game's 8C05FC48, by its address
+8C042D08	sdMemBlkSetRealUseSz	func	the game's 8C05FC70
+8C042D08	FUN_8c05fc70	func	the game's 8C05FC70, by its address
+8C042D30	sdMemBlkSetStat	func	the game's 8C05FC98
+8C042D30	FUN_8c05fc98	func	the game's 8C05FC98, by its address
+8C042D58	sdMemBlkSetTransferMode	func	the game's 8C05FCC0
+8C042D58	FUN_8c05fcc0	func	the game's 8C05FCC0, by its address
+8C042DE8	sdMemBlkSetUserSetCallback	func	the game's 8C05FD50
+8C042DE8	FUN_8c05fd50	func	the game's 8C05FD50, by its address
+8C042EA8	sdMemBlkSetUserSetPtr	func	the game's 8C05FE10
+8C042EA8	FUN_8c05fe10	func	the game's 8C05FE10, by its address
+8C042ED0	sdMemBlkSetUserSetSz	func	the game's 8C05FE38
+8C042ED0	FUN_8c05fe38	func	the game's 8C05FE38, by its address
+8C042EF8	sdMemBlkTransfer	func	the game's 8C05FE60
+8C042EF8	FUN_8c05fe60	func	the game's 8C05FE60, by its address
+8C043056	sdSysServer	func	the game's 8C05FFBE
+8C043056	FUN_8c05ffbe	func	the game's 8C05FFBE, by its address
+8C04307C	sdMidiServer	func	the game's 8C060D04
+8C04307C	FUN_8c060d04	func	the game's 8C060D04, by its address
+8C043298	sdModuleRefInit	func	the game's 8C0616F0
+8C043298	FUN_8c0616f0	func	the game's 8C0616F0, by its address
+8C043460	FUN_8c0618b8	func	the game's 8C0618B8
+8C043500	sdPstmGetCurAdr	func	the game's 8C061B0C
+8C043500	FUN_8c061b0c	func	the game's 8C061B0C, by its address
+8C043614	sdPstmIsTransferWaveData	func	Sega's library (not the game's copy)
+8C043750	sdPstmOnMemServer	func	the game's 8C061D5C
+8C043750	FUN_8c061d5c	func	the game's 8C061D5C, by its address
+8C043920	sdPstmOnMemStop	func	the game's 8C061F2C
+8C043920	FUN_8c061f2c	func	the game's 8C061F2C, by its address
+8C043998	sdPstmPlay	func	the game's 8C061FA4
+8C043998	FUN_8c061fa4	func	the game's 8C061FA4, by its address
+8C043B94	sdPstmCalcHzToBaseNote	func	the game's 8C0621A0
+8C043B94	FUN_8c0621a0	func	the game's 8C0621A0, by its address
+8C043C04	sdPstmServer	func	the game's 8C062398
+8C043C04	FUN_8c062398	func	the game's 8C062398, by its address
+8C043F3C	sdPstmSetPan	func	the game's 8C0626D0
+8C043F3C	FUN_8c0626d0	func	the game's 8C0626D0, by its address
+8C0440A8	sdPstmSetPitch	func	the game's 8C06283C
+8C0440A8	FUN_8c06283c	func	the game's 8C06283C, by its address
+8C044214	sdPstmSetVol	func	the game's 8C0629A8
+8C044214	FUN_8c0629a8	func	the game's 8C0629A8, by its address
+8C04437C	sdPstmStop	func	the game's 8C062B10
+8C04437C	FUN_8c062b10	func	the game's 8C062B10, by its address
+8C044430	sdPstmStopWrk	func	the game's 8C062BC4
+8C044430	FUN_8c062bc4	func	the game's 8C062BC4, by its address
+8C0444DC	sdPstmTransferWaveData	func	the game's 8C062C70
+8C0444DC	FUN_8c062c70	func	the game's 8C062C70, by its address
+8C0446F0	sdShotServer	func	the game's 8C063838
+8C0446F0	FUN_8c063838	func	the game's 8C063838, by its address
+8C04489C	sdSndClearFxPrg	func	the game's 8C063CF4
+8C04489C	FUN_8c063cf4	func	the game's 8C063CF4, by its address
+8C0448EC	sdSndMemBlockGetMap	func	the game's 8C063EE4
+8C0448EC	FUN_8c063ee4	func	the game's 8C063EE4, by its address
+8C044A64	sdSndMemClear	func	the game's 8C06405C
+8C044A64	FUN_8c06405c	func	the game's 8C06405C, by its address
+8C044AA4	8C06409C:sdSndMemRead32 8C064170:sdSndMemRead32Copy	func	Sega's library
+8C044B44	8C0640EC:sdSndMemRead8 8C0641C0:sdSndMemRead8Copy	func	Sega's library
+8C044B80	8C0641FC:sdSndMemWriteWord 8C064254:sdSndMemWrite32	func	Sega's library
+8C044BD8	sdSndMemWrite8	func	the game's 8C0642AC
+8C044BD8	FUN_8c0642ac	func	the game's 8C0642AC, by its address
+8C044C28	sdSndStopAll	func	the game's 8C064460
+8C044C28	FUN_8c064460	func	the game's 8C064460, by its address
+8C044CD8	sdSysErrTrap	func	the game's 8C064510
+8C044CD8	FUN_8c064510	func	the game's 8C064510, by its address
+8C044D10	sdSysFinish	func	the game's 8C064548
+8C044D10	FUN_8c064548	func	the game's 8C064548, by its address
+8C044E10	sdSysG2DmaGetSoftInterrupt	func	the game's 8C064648
+8C044E10	FUN_8c064648	func	the game's 8C064648, by its address
+8C044E88	sdSysG2DmaSetSoftInterrupt	func	the game's 8C0646C0
+8C044E88	FUN_8c0646c0	func	the game's 8C0646C0, by its address
+8C044F50	sdSysSetErrCallback	func	the game's 8C06480C
+8C044F50	FUN_8c06480c	func	the game's 8C06480C, by its address
+8C044F90	sdSysVsyncServer	func	the game's 8C064918
+8C044F90	FUN_8c064918	func	the game's 8C064918, by its address
+8C045004	sdSysInit	func	the game's 8C06498C
+8C045004	FUN_8c06498c	func	the game's 8C06498C, by its address
+8C04511C	sdUtilCalculationFade	func	the game's 8C064AA4
+8C04511C	FUN_8c064aa4	func	the game's 8C064AA4, by its address
+8C045174	FUN_8c065100	func	the game's 8C065100
+8C045254	FUN_8c0651e0	func	the game's 8C0651E0
+8C045284	FUN_8c065210	func	the game's 8C065210
+8C0452DC	FUN_8c065268	func	the game's 8C065268
+8C0452E6	FUN_8c065272	func	the game's 8C065272
+8C045334	FUN_8c0652c0	func	the game's 8C0652C0
+8C045342	FUN_8c0652ce	func	the game's 8C0652CE
+8C045490	nuInitTextureBuffer	func	the game's 8C06EC58
+8C045490	FUN_8c06ec58	func	the game's 8C06EC58, by its address
+8C0454AC	nuGetTextureBuffer	func	the game's 8C06EC74
+8C0454AC	FUN_8c06ec74	func	the game's 8C06EC74, by its address
+8C0454C4	nuLoadPaletteFile	func	the game's 8C06EC8C
+8C0454C4	FUN_8c06ec8c	func	the game's 8C06EC8C, by its address
+8C045508	nuLoadTextureLN	func	the game's 8C06ECD0
+8C045508	FUN_8c06ecd0	func	the game's 8C06ECD0, by its address
+8C045554	nuLoadFileTexture	func	Sega's library (not the game's copy)
+8C04576E	nuLoadMemoryTexture	func	the game's 8C06EF36
+8C04576E	FUN_8c06ef36	func	the game's 8C06EF36, by its address
+8C04585C	nuLoadSurfaceTexture	func	Sega's library (not the game's copy)
+8C04592C	nuLoadSysAreaTexture	func	the game's 8C06F0F4
+8C04592C	FUN_8c06f0f4	func	the game's 8C06F0F4, by its address
+8C0459CE	nuLoadTexture	func	the game's 8C06F196
+8C0459CE	FUN_8c06f196	func	the game's 8C06F196, by its address
+8C045A10	nuLoadTextureNum	func	the game's 8C06F1D8
+8C045A10	FUN_8c06f1d8	func	the game's 8C06F1D8, by its address
+8C045A50	nuTexFopen	func	the game's 8C07015C
+8C045A50	FUN_8c07015c	func	the game's 8C07015C, by its address
+8C045ACA	nuTexFclose	func	the game's 8C0701D6
+8C045ACA	FUN_8c0701d6	func	the game's 8C0701D6, by its address
+8C045AD2	nuFReadRequestBuffer	func	Sega's library (not the game's copy)
+8C045BD2	nuFReadRequest	func	the game's 8C0702DE
+8C045BD2	FUN_8c0702de	func	the game's 8C0702DE, by its address
+8C045C9C	nuFReadStatus	func	the game's 8C0703A8
+8C045C9C	FUN_8c0703a8	func	the game's 8C0703A8, by its address
+8C045D58	nuFReadCheckBuffer	func	the game's 8C070464
+8C045D58	FUN_8c070464	func	the game's 8C070464, by its address
+8C045D7A	nuTexFreadReq	func	Sega's library (not the game's copy)
+8C045F66	nuTexFread	func	the game's 8C070672
+8C045F66	FUN_8c070672	func	the game's 8C070672, by its address
+8C045F94	nuTexFseek	func	the game's 8C0706A0
+8C045F94	FUN_8c0706a0	func	the game's 8C0706A0, by its address
+8C045FC0	nuTexFreadAll	func	the game's 8C0706CC
+8C045FC0	FUN_8c0706cc	func	the game's 8C0706CC, by its address
+8C04605C	FUN_8c070768	func	the game's 8C070768
+8C0460B2	FUN_8c0707be	func	the game's 8C0707BE
+8C046110	FUN_8c07081c	func	the game's 8C07081C
+8C046190	FUN_8c07089c	func	the game's 8C07089C
+8C0461AE	FUN_8c0708ba	func	the game's 8C0708BA
+8C0461E8	FUN_8c0708f4	func	the game's 8C0708F4
+8C046224	FUN_8c070930	func	the game's 8C070930
+8C0462FC	FUN_8c070a08	func	the game's 8C070A08
+8C046322	FUN_8c070a2e	func	the game's 8C070A2E
+8C046334	FUN_8c070a40	func	the game's 8C070A40
+8C046362	FUN_8c070a6e	func	the game's 8C070A6E
+8C04637A	FUN_8c070a86	func	the game's 8C070A86
+8C046392	FUN_8c070a9e	func	the game's 8C070A9E
+8C0463B0	FUN_8c070abc	func	the game's 8C070ABC
+8C0463D2	FUN_8c070ade	func	the game's 8C070ADE
+8C0463F0	FUN_8c070afc	func	the game's 8C070AFC
+8C046414	FUN_8c070b20	func	the game's 8C070B20
+8C0464A6	FUN_8c070bb2	func	the game's 8C070BB2
+8C0464BC	FUN_8c070bc8	func	the game's 8C070BC8
+8C046502	FUN_8c070c0e	func	the game's 8C070C0E
+8C046624	FUN_8c070d30	func	the game's 8C070D30
+8C04663A	FUN_8c070d46	func	the game's 8C070D46
+8C046680	FUN_8c070d8c	func	the game's 8C070D8C
+8C0466A8	FUN_8c070db4	func	the game's 8C070DB4
+8C0466E0	FUN_8c070dec	func	the game's 8C070DEC
+8C046772	thunk_FUN_8c070d8c	func	the game's 8C070E7E
+8C046772	FUN_8c070e7e	func	the game's 8C070E7E, by its address
+8C0469F0	FUN_8c0710fc	func	the game's 8C0710FC
+8C046A44	FUN_8c071150	func	the game's 8C071150
+8C046A64	FUN_8c071170	func	the game's 8C071170
+8C046A72	FUN_8c07117e	func	the game's 8C07117E
+8C046A92	FUN_8c07119e	func	the game's 8C07119E
+8C046AA2	FUN_8c0711ae	func	the game's 8C0711AE
+8C046AB0	FUN_8c0711bc	func	the game's 8C0711BC
+8C046AD0	FUN_8c0711dc	func	the game's 8C0711DC
+8C046ADE	FUN_8c0711ea	func	the game's 8C0711EA
+8C046B46	FUN_8c071252	func	the game's 8C071252
+8C046BB2	FUN_8c0712be	func	the game's 8C0712BE
+8C046D24	FUN_8c071430	func	the game's 8C071430
+8C046FB2	FUN_8c0716be	func	the game's 8C0716BE
+8C046FCA	FUN_8c0716d6	func	the game's 8C0716D6
+8C047388	FUN_8c071a94	func	the game's 8C071A94
+8C047652	FUN_8c071d5e	func	the game's 8C071D5E
+8C047668	FUN_8c071d74	func	the game's 8C071D74
+8C0477F0	FUN_8c071efc	func	the game's 8C071EFC
+8C047E6A	nla_sysflag_check	func	the game's 8C072576
+8C047E6A	FUN_8c072576	func	the game's 8C072576, by its address
+8C047E94	nla_credit_conf_pack	func	the game's 8C0725A0
+8C047E94	FUN_8c0725a0	func	the game's 8C0725A0, by its address
+8C047EE2	nla_credit_conf_unpack	func	the game's 8C0725EE
+8C047EE2	FUN_8c0725ee	func	the game's 8C0725EE, by its address
+8C047F86	nla_sysflag_unpack	func	the game's 8C072692
+8C047F86	FUN_8c072692	func	the game's 8C072692, by its address
+8C047FE0	nla_sysflag_pack	func	the game's 8C0726EC
+8C047FE0	FUN_8c0726ec	func	the game's 8C0726EC, by its address
+8C0480F6	nlaSetSystemFlagForce	func	the game's 8C072802
+8C0480F6	FUN_8c072802	func	the game's 8C072802, by its address
+8C048142	nlaGetSystemFlag	func	the game's 8C07284E
+8C048142	FUN_8c07284e	func	the game's 8C07284E, by its address
+8C048148	FUN_8c072854	func	the game's 8C072854
+8C0481D0	nla_jvs_init_hooks	func	the game's 8C0728DC
+8C0481D0	FUN_8c0728dc	func	the game's 8C0728DC, by its address
+8C04820E	nlaJAMMAResetRequest	func	the game's 8C07291A
+8C04820E	FUN_8c07291a	func	the game's 8C07291A, by its address
+8C048340	nlaJAMMAAcknowledgeRequest	func	the game's 8C072A4C
+8C048340	FUN_8c072a4c	func	the game's 8C072A4C, by its address
+8C048376	nla_jvs_reply_data	func	the game's 8C072A82
+8C048376	FUN_8c072a82	func	the game's 8C072A82, by its address
+8C048464	nlaJAMMAAcknowledge2Double	func	the game's 8C072B70
+8C048464	FUN_8c072b70	func	the game's 8C072B70, by its address
+8C0485A4	nla_jvs_coin_read	func	the game's 8C072CB0
+8C0485A4	FUN_8c072cb0	func	the game's 8C072CB0, by its address
+8C048650	nla_jvs_payout_inc	func	the game's 8C072D5C
+8C048650	FUN_8c072d5c	func	the game's 8C072D5C, by its address
+8C0486C6	nla_jvs_poll	func	the game's 8C072DD2
+8C0486C6	FUN_8c072dd2	func	the game's 8C072DD2, by its address
+8C048774	nla_jvs_id_read	func	the game's 8C072E80
+8C048774	FUN_8c072e80	func	the game's 8C072E80, by its address
+8C0487EA	nla_jvs_state_out	func	the game's 8C072EF6
+8C0487EA	FUN_8c072ef6	func	the game's 8C072EF6, by its address
+8C048806	nla_jvs_state_in	func	the game's 8C072F12
+8C048806	FUN_8c072f12	func	the game's 8C072F12, by its address
+8C048822	nla_thunk_8c0710fc	func	the game's 8C072F2E
+8C048822	FUN_8c072f2e	func	the game's 8C072F2E, by its address
+8C048854	FUN_8c072f60	func	the game's 8C072F60
+8C048964	FUN_8c073070	func	the game's 8C073070
+8C0489AE	nla_board_setup	func	the game's 8C0730BA
+8C0489AE	FUN_8c0730ba	func	the game's 8C0730BA, by its address
+8C0489EA	FUN_8c0730f6	func	the game's 8C0730F6
+8C048ADC	FUN_8c0731e8	func	the game's 8C0731E8
+8C048AFA	FUN_8c073206	func	the game's 8C073206
+8C048D98	nlaGetCoinMeterCount	func	the game's 8C0734A4
+8C048D98	FUN_8c0734a4	func	the game's 8C0734A4, by its address
+8C048D9E	nlaCreditServiceRoutine	func	the game's 8C0734AA
+8C048D9E	FUN_8c0734aa	func	the game's 8C0734AA, by its address
+8C048F5C	FUN_8c073668	func	the game's 8C073668
+8C048FB4	nlaOldJAMMACoinCounter	func	the game's 8C0736C0
+8C048FB4	FUN_8c0736c0	func	the game's 8C0736C0, by its address
+8C049026	nlaVblankFunction	func	the game's 8C073732
+8C049026	FUN_8c073732	func	the game's 8C073732, by its address
+8C049218	nlaJAMMAMakeAcknowledgeIndex	func	the game's 8C073924
+8C049218	FUN_8c073924	func	the game's 8C073924, by its address
+8C0492DA	nlaJAMMAKeepCommandHead	func	the game's 8C0739E6
+8C0492DA	FUN_8c0739e6	func	the game's 8C0739E6, by its address
+8C04933C	nlaJAMMAAcknowledgeCheckSub	func	the game's 8C073A48
+8C04933C	FUN_8c073a48	func	the game's 8C073A48, by its address
+8C04960C	nlaJAMMACheckServiceButton	func	the game's 8C073D18
+8C04960C	FUN_8c073d18	func	the game's 8C073D18, by its address
+8C049684	nlaJAMMARead	func	the game's 8C073D90
+8C049684	FUN_8c073d90	func	the game's 8C073D90, by its address
+8C0496F8	nlaJAMMAMakeDoubleCommand	func	the game's 8C073E04
+8C0496F8	FUN_8c073e04	func	the game's 8C073E04, by its address
+8C0497B0	nlaJAMMAReadDouble	func	the game's 8C073EBC
+8C0497B0	FUN_8c073ebc	func	the game's 8C073EBC, by its address
+8C04985E	jammaAccessWait	func	the game's 8C073F6A
+8C04985E	FUN_8c073f6a	func	the game's 8C073F6A, by its address
+8C04998C	nlaJAMMASearchNodes	func	the game's 8C074098
+8C04998C	FUN_8c074098	func	the game's 8C074098, by its address
+8C049A60	nlaJAMMAFunctionCheck	func	the game's 8C07416C
+8C049A60	FUN_8c07416c	func	the game's 8C07416C, by its address
+8C04A344	nlaJAMMAOldRead	func	the game's 8C074A50
+8C04A344	FUN_8c074a50	func	the game's 8C074A50, by its address
+8C04A588	nlaJAMMANoNodeInfo	func	the game's 8C074C94
+8C04A588	FUN_8c074c94	func	the game's 8C074C94, by its address
+8C04A600	strcat	func	the game's 8C074D48
+8C04A600	FUN_8c074d48	func	the game's 8C074D48, by its address
+8C04A634	strcpy	func	the game's 8C074D68
+8C04A634	FUN_8c074d68	func	the game's 8C074D68, by its address
+8C04A648	strlen	func	the game's 8C074D7C
+8C04A648	FUN_8c074d7c	func	the game's 8C074D7C, by its address
+8C04A658	strncmp	func	the game's 8C074D8C
+8C04A658	FUN_8c074d8c	func	the game's 8C074D8C, by its address
+8C04A698	vsprintf	func	the game's 8C074DCC
+8C04A698	FUN_8c074dcc	func	the game's 8C074DCC, by its address
+8C04A6C0	tan	func	Sega's library
+8C04A710	8C074F2C:FUN_8c074f2c 8C077408:FUN_8c077408	func	Sega's library
+8C04A744	memcpy	func	the game's 8C074F60
+8C04A744	FUN_8c074f60	func	the game's 8C074F60, by its address
+8C04A804	memset	func	the game's 8C075020
+8C04A804	FUN_8c075020	func	the game's 8C075020, by its address
+8C04A81C	__dl__FPv	func	the game's 8C075038
+8C04A81C	FUN_8c075038	func	the game's 8C075038, by its address
+8C04A834	_divls	func	the game's 8C0750B8
+8C04A834	FUN_8c0750b8	func	the game's 8C0750B8, by its address
+8C04A8E8	_divlu	func	the game's 8C07516C
+8C04A8E8	FUN_8c07516c	func	the game's 8C07516C, by its address
+8C04A990	_divws	func	the game's 8C075214
+8C04A990	FUN_8c075214	func	the game's 8C075214, by its address
+8C04A9E0	_modls	func	the game's 8C075264
+8C04A9E0	FUN_8c075264	func	the game's 8C075264, by its address
+8C04AAA8	_modlu	func	the game's 8C07532C
+8C04AAA8	FUN_8c07532c	func	the game's 8C07532C, by its address
+8C04AB60	_quick_evn_mvn	func	the game's 8C0753E4
+8C04AB60	FUN_8c0753e4	func	the game's 8C0753E4, by its address
+8C04AB6C	_quick_odd_mvn	func	the game's 8C0753F0
+8C04AB6C	FUN_8c0753f0	func	the game's 8C0753F0, by its address
+8C04AC04	_quick_mvn	func	Sega's library (not the game's copy)
+8C04ACC4	_quick_strcpy	func	the game's 8C075548
+8C04ACC4	FUN_8c075548	func	the game's 8C075548, by its address
+8C04ACC8	quick_strcpy1	func	the game's 8C07554C
+8C04ACC8	FUN_8c07554c	func	the game's 8C07554C, by its address
+8C04AD2C	_slow_mvn	func	the game's 8C0755B0
+8C04AD2C	FUN_8c0755b0	func	the game's 8C0755B0, by its address
+8C04AD64	_slow_strcpy	func	the game's 8C0755E8
+8C04AD64	FUN_8c0755e8	func	the game's 8C0755E8, by its address
+8C04ADB4	_slow_strcmp1	func	the game's 8C075638
+8C04ADB4	FUN_8c075638	func	the game's 8C075638, by its address
+8C04ADBC	_quick_strcmp1	func	the game's 8C075640
+8C04ADBC	FUN_8c075640	func	the game's 8C075640, by its address
+8C04AE5C	_add	func	the game's 8C075704
+8C04AE5C	FUN_8c075704	func	the game's 8C075704, by its address
+8C04AEA4	_allzero	func	the game's 8C07574C
+8C04AEA4	FUN_8c07574c	func	the game's 8C07574C, by its address
+8C04AEC4	_calcnpw	func	the game's 8C07576C
+8C04AEC4	FUN_8c07576c	func	the game's 8C07576C, by its address
+8C04AFC4	_div64	func	the game's 8C07586C
+8C04AFC4	FUN_8c07586c	func	the game's 8C07586C, by its address
+8C04B158	_duchek	func	the game's 8C075A00
+8C04B158	FUN_8c075a00	func	the game's 8C075A00, by its address
+8C04B19C	_fmtout	func	the game's 8C075A44
+8C04B19C	FUN_8c075a44	func	the game's 8C075A44, by its address
+8C04B8DC	FUN_8c076184	func	the game's 8C076184
+8C04BAE6	FUN_8c07638e	func	the game's 8C07638E
+8C04BB3E	FUN_8c0763e6	func	the game's 8C0763E6
+8C04BB4E	FUN_8c0763f6	func	the game's 8C0763F6
+8C04BB68	_in_log10s	func	the game's 8C076800
+8C04BB68	FUN_8c076800	func	the game's 8C076800, by its address
+8C04BB84	_in_logs	func	the game's 8C07681C
+8C04BB84	FUN_8c07681c	func	the game's 8C07681C, by its address
+8C04BCB0	_its	func	the game's 8C076948
+8C04BCB0	FUN_8c076948	func	the game's 8C076948, by its address
+8C04BDE0	_log10	func	the game's 8C076A78
+8C04BDE0	FUN_8c076a78	func	the game's 8C076A78, by its address
+8C04BE2A	FUN_8c076ac2	func	the game's 8C076AC2
+8C04C0C8	_lsft	func	the game's 8C076D60
+8C04C0C8	FUN_8c076d60	func	the game's 8C076D60, by its address
+8C04C110	_lsfts	func	the game's 8C076DA8
+8C04C110	FUN_8c076da8	func	the game's 8C076DA8, by its address
+8C04C15C	_mult	func	the game's 8C076DF4
+8C04C15C	FUN_8c076df4	func	the game's 8C076DF4, by its address
+8C04C228	_mult64	func	the game's 8C076EC0
+8C04C228	FUN_8c076ec0	func	the game's 8C076EC0, by its address
+8C04C298	_mvito4b	func	the game's 8C076F30
+8C04C298	FUN_8c076f30	func	the game's 8C076F30, by its address
+8C04C2B4	_mvsto2b	func	the game's 8C076F4C
+8C04C2B4	FUN_8c076f4c	func	the game's 8C076F4C, by its address
+8C04C2D4	_pow10	func	the game's 8C076F6C
+8C04C2D4	FUN_8c076f6c	func	the game's 8C076F6C, by its address
+8C04C36C	_pow5	func	the game's 8C077004
+8C04C36C	FUN_8c077004	func	the game's 8C077004, by its address
+8C04C390	_power	func	the game's 8C077028
+8C04C390	FUN_8c077028	func	the game's 8C077028, by its address
+8C04C4E4	_rnd	func	the game's 8C07717C
+8C04C4E4	FUN_8c07717c	func	the game's 8C07717C, by its address
+8C04C5D0	_rsft	func	the game's 8C077268
+8C04C5D0	FUN_8c077268	func	the game's 8C077268, by its address
+8C04C61C	_rsfts	func	the game's 8C0772B4
+8C04C61C	FUN_8c0772b4	func	the game's 8C0772B4, by its address
+8C04C674	_setsbit	func	the game's 8C07730C
+8C04C674	FUN_8c07730c	func	the game's 8C07730C, by its address
+8C04C6F8	_sub	func	the game's 8C077390
+8C04C6F8	FUN_8c077390	func	the game's 8C077390, by its address
+8C04C7A4	_unpack	func	the game's 8C07743C
+8C04C7A4	FUN_8c07743c	func	the game's 8C07743C, by its address
+8C04C8AC	_xti	func	the game's 8C077544
+8C04C8AC	FUN_8c077544	func	the game's 8C077544, by its address
+8C04CBC0	_xtostr	func	the game's 8C077858
+8C04CBC0	FUN_8c077858	func	the game's 8C077858, by its address
+8C04D2BE	FUN_8c077f56	func	the game's 8C077F56
+8C04D328	sb_destroy_global_chain	func	the game's 8C078010
+8C04D328	FUN_8c078010	func	the game's 8C078010, by its address
+8C04D358	sb_static_initializers	func	the game's 8C078040
+8C04D358	FUN_8c078040	func	the game's 8C078040, by its address
+8C04D3F8	__l_divu	func	the game's 8C078190
+8C04D3F8	FUN_8c078190	func	the game's 8C078190, by its address
+8C04D490	__l_modu	func	the game's 8C0782DC
+8C04D490	FUN_8c0782dc	func	the game's 8C0782DC, by its address
+8C04FC60	crctbl	data	the game's variable of that name (the shared routines' constants)
+8C050390	_mp_Per2APTable	data	the game's variable of that name (the shared routines' constants)
+8C0503A8	_mp_RootDeviceNo	data	the game's variable of that name (the shared routines' constants)
+8C05041C	pdgGunHandlerNo	data	the game's variable of that name (the shared routines' constants)
+8C050420	pdgAutoServer	data	the game's variable of that name (the shared routines' constants)
+8C050ECC	rtc_days_before	data	the game's variable of that name (the shared routines' constants)
+8C0510E4	sy_fs_dev	data	the game's variable of that name (the shared routines' constants)
+8C05111C	sygCacheForm	data	the game's variable of that name (the shared routines' constants)
+8C051120	sygFpscrValue	data	the game's variable of that name (the shared routines' constants)
+8C051124	sygMmuMode	data	the game's variable of that name (the shared routines' constants)
+8C051128	sygHwRegs	data	the game's variable of that name (the shared routines' constants)
+8C0515E8	sygIntAdrChk_adress	data	the game's variable of that name (the shared routines' constants)
+8C0516B0	sygMallocIF	data	the game's variable of that name (the shared routines' constants)
+8C051894	kmtex_CodebookSize	data	the game's variable of that name (the shared routines' constants)
+8C0518B0	kmtex_CodebookSizeMM	data	the game's variable of that name (the shared routines' constants)
+8C051CBC	DAT_8c0d7a60	data	the game's variable of that name (the shared routines' constants)
+8C051CFC	DAT_8c0d7b50	data	the game's variable of that name (the shared routines' constants)
+8C051D80	_ctype	data	the game's variable of that name (the shared routines' constants)
+8C0520B4	_IFNANS	data	the game's variable of that name (the shared routines' constants)
+8C0520B8	_IFZEROS	data	the game's variable of that name (the shared routines' constants)
+8C0520BC	_IFINFS	data	the game's variable of that name (the shared routines' constants)
+8C0520C0	_IFONES	data	the game's variable of that name (the shared routines' constants)
+8C0520C4	_HALFS	data	the game's variable of that name (the shared routines' constants)
+8C0520E4	_LOGE2S	data	the game's variable of that name (the shared routines' constants)
+8C0520EC	_NIFINFS	data	the game's variable of that name (the shared routines' constants)
+8C05236C	sygExtChkInitFlg	data	the game's variable of that name (the shared routines' constants)
+8C052370	sygExtChkModemSpeed	data	the game's variable of that name (the shared routines' constants)
+8C052374	sygExtChkModemCountry	data	the game's variable of that name (the shared routines' constants)
+8C052378	sygExtChkConnectModem	data	the game's variable of that name (the shared routines' constants)
+8C05237C	sygExtChkConnectMMBZip	data	the game's variable of that name (the shared routines' constants)
+8C052380	sygExtChkConnectMMBUSB	data	the game's variable of that name (the shared routines' constants)
+8C052384	sygExtChkConnectLAN	data	the game's variable of that name (the shared routines' constants)
+8C0524E8	kmytex_TW	data	the game's variable of that name (the shared routines' constants)
+8C05254C	_nj_eor_function_	data	the game's variable of that name (the shared routines' constants)
+8C052550	_nj_eov_function_	data	the game's variable of that name (the shared routines' constants)
+8C052554	_nj_start_function_	data	the game's variable of that name (the shared routines' constants)
+8C052558	_nj_render_function_	data	the game's variable of that name (the shared routines' constants)
+8C05255C	_nj_hsync_function_	data	the game's variable of that name (the shared routines' constants)
+8C052570	_nj_user_globalIndex	data	the game's variable of that name (the shared routines' constants)
+8C052578	nj_unk_a6a8	data	the game's variable of that name (the shared routines' constants)
+8C052588	_nj_version	data	the game's variable of that name (the shared routines' constants)
+8C05258C	_NJ_GO_TO_LOOP	data	the game's variable of that name (the shared routines' constants)
+8C052590	nj_inited	data	the game's variable of that name (the shared routines' constants)
+8C052594	nj_in_frame	data	the game's variable of that name (the shared routines' constants)
+8C052598	nj_tex_dma_req	data	the game's variable of that name (the shared routines' constants)
+8C0525A0	_nj_SVQCodeBookSize	data	the game's variable of that name (the shared routines' constants)
+8C0525BC	_nj_SVQCodeBookSizeMM	data	the game's variable of that name (the shared routines' constants)
+8C0525D8	_nj_SVQIndexSize	data	the game's variable of that name (the shared routines' constants)
+8C0525F4	_nj_SVQIndexSizeMM	data	the game's variable of that name (the shared routines' constants)
+8C052610	_nj_ImageByteSize	data	the game's variable of that name (the shared routines' constants)
+8C052640	sdgHostCmd2ndDefault	data	the game's variable of that name (the shared routines' constants)
+8C052720	_nj_unit_matrix_	data	the game's variable of that name (the shared routines' constants)
+8C0551AC	nlaJAMMAAckFunctionTable	data	the game's variable of that name (the shared routines' constants)
+8C05EA48	sb_static_init_table	data	the game's variable of that name (the shared routines' constants)
+8C061810	rtc_dev	data	the game's variable of that name (the shared routines' constants)
+8C061814	rtc_status	data	the game's variable of that name (the shared routines' constants)
+8C061818	rtc_chain	data	the game's variable of that name (the shared routines' constants)
+8C061984	sy_cb_table	data	the game's variable of that name (the shared routines' constants)
+8C062CDC	sy_mall_if	data	the game's variable of that name (the shared routines' constants)
+8C062CE0	sy_heap_head	data	the game's variable of that name (the shared routines' constants)
+8C062D00	sy_rover	data	the game's variable of that name (the shared routines' constants)
+8C062D04	sy_heap_start	data	the game's variable of that name (the shared routines' constants)
+8C062D08	sy_heap_bytes	data	the game's variable of that name (the shared routines' constants)
+8C062D0C	sy_heap_base	data	the game's variable of that name (the shared routines' constants)
+8C06E9C8	_nj_screen_	data	the game's variable of that name (the shared routines' constants)
+8C06E9F0	nj_back_w	data	the game's variable of that name (the shared routines' constants)
+8C06E9F4	nj_back_h	data	the game's variable of that name (the shared routines' constants)
+8C06E9F8	_nj_clip_	data	the game's variable of that name (the shared routines' constants)
+8C06EA20	_nj_display_mode_	data	the game's variable of that name (the shared routines' constants)
+8C06EA28	_nj_waitvsync_count	data	the game's variable of that name (the shared routines' constants)
+8C06EA2C	nj_flags	data	the game's variable of that name (the shared routines' constants)
+8C06EA38	_nj_vertex_buf_	data	the game's variable of that name (the shared routines' constants)
+8C06EA3C	_nj_calc_vertex_	data	the game's variable of that name (the shared routines' constants)
+8C06EA40	_nj_calc_polygon_	data	the game's variable of that name (the shared routines' constants)
+8C06EA44	_nj_draw_polygon_	data	the game's variable of that name (the shared routines' constants)
+8C06EA48	_nj_constant_attr_and_	data	the game's variable of that name (the shared routines' constants)
+8C06EA4C	_nj_constant_attr_or_	data	the game's variable of that name (the shared routines' constants)
+8C06EA50	_nj_constant_material_	data	the game's variable of that name (the shared routines' constants)
+8C06EA60	nj_cnk_blend_override	data	the game's variable of that name (the shared routines' constants)
+8C06EA64	nj_pal_ext_mode	data	the game's variable of that name (the shared routines' constants)
+8C06EA68	nj_contexts	data	the game's variable of that name (the shared routines' constants)
+8C06EB88	nj_tex_state	data	the game's variable of that name (the shared routines' constants)
+8C06EB8C	nj_buf	data	the game's variable of that name (the shared routines' constants)
+8C06EBAC	nj_km_config	data	the game's variable of that name (the shared routines' constants)
+8C06EBB0	nj_tex_flags	data	the game's variable of that name (the shared routines' constants)
+8C06EDA4	nj_blk_pp	data	the game's variable of that name (the shared routines' constants)
+8C06EDEC	nj_tmr_render	data	the game's variable of that name (the shared routines' constants)
+8C06EDF0	nj_tmr_start	data	the game's variable of that name (the shared routines' constants)
+8C06EDF8	nj_end	data	the game's variable of that name (the shared routines' constants)
+8C06EDFC	nj_punch_mode	data	the game's variable of that name (the shared routines' constants)
+8C06EE00	nj_dma_req	data	the game's variable of that name (the shared routines' constants)
+8C06EE04	nj_tiny	data	the game's variable of that name (the shared routines' constants)
+8C06EE08	_nj_texmanage	data	the game's variable of that name (the shared routines' constants)
+8C06EE0C	_nj_texmanagesize	data	the game's variable of that name (the shared routines' constants)
+8C06EE10	_nj_texsys	data	the game's variable of that name (the shared routines' constants)
+8C06EE14	_nj_texsyssize	data	the game's variable of that name (the shared routines' constants)
+8C06EE18	_nj_tex_count	data	the game's variable of that name (the shared routines' constants)
+8C06EE20	_nj_texerr_	data	the game's variable of that name (the shared routines' constants)
+8C06EE40	nj_tex_calc	data	the game's variable of that name (the shared routines' constants)
+8C06EE44	_nj_palette_mode_	data	the game's variable of that name (the shared routines' constants)
+8C06EE48	_nj_palette_bpp_	data	the game's variable of that name (the shared routines' constants)
+8C06EE4C	nj_dma_val	data	the game's variable of that name (the shared routines' constants)
+8C06EE50	nj_dma_mode	data	the game's variable of that name (the shared routines' constants)
+8C06EE54	nj_dma_dst	data	the game's variable of that name (the shared routines' constants)
+8C06EE58	nj_dma_src	data	the game's variable of that name (the shared routines' constants)
+8C06EE5C	nj_dma_count	data	the game's variable of that name (the shared routines' constants)
+8C06EE60	nj_tex_dma_arg	data	the game's variable of that name (the shared routines' constants)
+8C06EE68	nj_cnk_dq	data	the game's variable of that name (the shared routines' constants)
+8C0720F8	sd_handles	data	the game's variable of that name (the shared routines' constants)
+8C074858	sd_port_recs	data	the game's variable of that name (the shared routines' constants)
+8C07E124	sd_fin_cmd	data	the game's variable of that name (the shared routines' constants)
+8C07E138	sd_b_cmd_buf	data	the game's variable of that name (the shared routines' constants)
+8C07E204	sd_state	data	the game's variable of that name (the shared routines' constants)
+8C07E208	sd_dma_status	data	the game's variable of that name (the shared routines' constants)
+8C07E20C	sd_b_host_2nd_buf	data	the game's variable of that name (the shared routines' constants)
+8C07E210	sd_b_host_prim_buf	data	the game's variable of that name (the shared routines' constants)
+8C07E214	sd_dma_fails	data	the game's variable of that name (the shared routines' constants)
+8C07E218	sd_dma_log_idx	data	the game's variable of that name (the shared routines' constants)
+8C07E21C	sd_memblk_ref	data	the game's variable of that name (the shared routines' constants)
+8C07E220	sd_queue_buf_ref	data	the game's variable of that name (the shared routines' constants)
+8C07E224	sd_queue_num_ref	data	the game's variable of that name (the shared routines' constants)
+8C07E228	sd_queue_ref	data	the game's variable of that name (the shared routines' constants)
+8C07E22C	sd_pstm_cmd_play	data	the game's variable of that name (the shared routines' constants)
+8C080680	nj_mat_a	data	the game's variable of that name (the shared routines' constants)
+8C0807A0	nj_mat_b	data	the game's variable of that name (the shared routines' constants)
+8C080B00	nj_npasses	data	the game's variable of that name (the shared routines' constants)
+8C080C00	nu_texbuf_base	data	the game's variable of that name (the shared routines' constants)
+8C080C04	nu_texbuf_size	data	the game's variable of that name (the shared routines' constants)
+8C08143C	nlaTestMode	data	the game's variable of that name (the shared routines' constants)
+8C081448	nlaInput6149	data	the game's variable of that name (the shared routines' constants)
+8C081458	nlaOutput6149PortD	data	the game's variable of that name (the shared routines' constants)
+8C08145B	DAT_8c13baeb	data	the game's variable of that name (the shared routines' constants)
+8C081460	DAT_8c13baf0	data	the game's variable of that name (the shared routines' constants)
+8C08146C	nla_time_ptr	data	the game's variable of that name (the shared routines' constants)
+8C0814A4	DAT_8c13bb34	data	the game's variable of that name (the shared routines' constants)
+8C0816E8	DAT_8c13bd78	data	the game's variable of that name (the shared routines' constants)
+8C0816EC	DAT_8c13bd7c	data	the game's variable of that name (the shared routines' constants)
+8C0816F0	DAT_8c13bd80	data	the game's variable of that name (the shared routines' constants)
+8C081704	nla_credit_conf	data	the game's variable of that name (the shared routines' constants)
+8C081748	nla_credit_state	data	the game's variable of that name (the shared routines' constants)
+8C081824	nla_credit_status	data	the game's variable of that name (the shared routines' constants)
+8C08183C	nla_credit_backup	data	the game's variable of that name (the shared routines' constants)
+8C081920	DAT_8c13bfb0	data	the game's variable of that name (the shared routines' constants)
+8C08234C	DAT_8c13c9dc	data	the game's variable of that name (the shared routines' constants)
+8C0823CC	nla_time_origin	data	the game's variable of that name (the shared routines' constants)
+8C0823D0	nla_meter_count	data	the game's variable of that name (the shared routines' constants)
+8C0823E0	nlaCoinSwitch1	data	the game's variable of that name (the shared routines' constants)
+8C0823E4	nlaCoinSwitch2	data	the game's variable of that name (the shared routines' constants)
+8C0823E8	nla_coin_count_buffer	data	the game's variable of that name (the shared routines' constants)
+8C0823FC	nlaJAMMANodes	data	the game's variable of that name (the shared routines' constants)
+8C082400	nlaJAMMAPrimaryNode	data	the game's variable of that name (the shared routines' constants)
+8C082404	nlaJAMMAInfo	data	the game's variable of that name (the shared routines' constants)
+8C0838D8	nlaJAMMAInput	data	the game's variable of that name (the shared routines' constants)
+8C0876D8	nlaJAMMAAcknowledgeIndex	data	the game's variable of that name (the shared routines' constants)
+8C08F2D8	nlaJAMMAAddCommandBytes	data	the game's variable of that name (the shared routines' constants)
+8C08F354	nlaJAMMAAddCommand	data	the game's variable of that name (the shared routines' constants)
+8C08F734	nlaJAMMAErrorAcknowledge	data	the game's variable of that name (the shared routines' constants)
+8C08F738	nlaJAMMAErrorReport	data	the game's variable of that name (the shared routines' constants)
+8C08F73C	nlaJAMMAAcknowError	data	the game's variable of that name (the shared routines' constants)
+8C08FB1C	nlaJAMMAStatusError	data	the game's variable of that name (the shared routines' constants)
+8C08FEFC	nlaJAMMAAutoCommandBytes	data	the game's variable of that name (the shared routines' constants)
+8C08FF78	nlaJAMMAAutoCommand	data	the game's variable of that name (the shared routines' constants)
+8C090358	nlaJAMMARecentAutoCommand	data	the game's variable of that name (the shared routines' constants)
+8C090EF8	nlaSystemBackupUpdateFlag	data	the game's variable of that name (the shared routines' constants)
+8C090EFC	nlaJAMMADoubleCommand	data	the game's variable of that name (the shared routines' constants)
+8C090F0C	c_errno	data	the game's variable of that name (the shared routines' constants)
+8C090F10	sb_dtor_chain	data	the game's variable of that name (the shared routines' constants)

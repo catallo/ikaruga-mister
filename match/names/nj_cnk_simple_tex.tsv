@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_tex.c: the Simple chunk model's textured strips, not clipped)
+8C04DA6C	njCnkSimpleTexture	func	(ambient, scale, strips, vbuf, flags, out): the facing triangles of a textured strip chunk, lit; returns the next block
+8C04EB20	njCnkSimpleTextureD8	func	(scale, strips, vbuf, flags, out): as Texture with the colour words as they are
+8C04EFC8	njCnkSimpleTextureD8Db	func	(scale, strips, vbuf, flags, out): every vertex of the strips, the colour words as they are
+8C05183C	njCnkSimpleTextureDb	func	(ambient, scale, strips, vbuf, flags, out): as Texture, two-sided (back faces with the lighting negated)

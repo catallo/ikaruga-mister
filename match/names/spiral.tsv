@@ -1,0 +1,3 @@
+8C0A9A24	spiral_point	func	places a work on its spiral path: x, y at the radius and angle about the centre; z the path's
+8C0A9A84	spiral_update	func	a spiral arm's update: its counter's wisps, its fall, its angle and its placing on its path
+8C0A9C1C	spiral_make	func	makes a spiral arm (task spiral_update, a part_b_make of 0x20) at the source's place, radius 12, from the angle and spin; returns nothing

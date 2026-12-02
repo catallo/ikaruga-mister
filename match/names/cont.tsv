@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C083B30	game_over_draw	func	GAME OVER's task (a draw, work 4 bytes, list 0): the fade to black over 180 frames, then the message 120 frames, then the scene (ranking 4, or title 2 from the practice)
+8C083C90	game_over_begin	func	the game over starts when no player is in: its task, the fade, the stop of the sounds; 1 while a player is still in
+8C083D94	continue_prompt	func	(work): a player's continue prompt drawn: 'Continue? n' or INSERT COIN / PRESS START; 0 running, 1 counted out, 2 Start with a credit
+8C083FA0	continue_player_draw	func	a player's continue prompt task (work 6, list 0): 1 ends the player's game (game_over_begin), 2 continues him
+8C0840B0	continue_player_end	func	a continue prompt's end: a player who was in it is counted out
+8C0840F4	continue_player_create	func	a player's continue prompt starts (pl): 9 continues, a timer of 127, its task (work 6, list 0)

@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C0639E4	sdShotSetFxInLev	func	sets a one-shot port's FX input level: the host command 0x1A (level plus 0x80)
+8C063B0C	sdShotSetReleaseMode	func	sets a one-shot port's release mode in its record (+0x68): enable or disable, else PRM_ILLEGAL_VALUE

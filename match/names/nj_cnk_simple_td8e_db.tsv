@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_td8e_db.c: the Simple textured D8 environment-mapped strips, double sided)
+8C0500A4	njCnkSimpleTextureD8EnvDb	func	(strips, vbuf, flags, out): every vertex of every strip as a block, uv from the normal (scrolled when nj_flags bit 17)

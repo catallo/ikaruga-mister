@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C08D09C	glide_update	func	a glide: its counter up 0x200; alpha up to 0x78, then down while the holder's alpha rises; its place and scale follow a sine from the start to the end
+8C08D06C	glide_draw	func	a glide's draw: its alpha in draw_color_a, its sprite (0x11901) at its place
+8C08D188	glide_create	func	a glide (task glide_update/glide_draw, list 5, work 0x48): holder_alpha, values (start x, y, scale)

@@ -1,0 +1,2 @@
+8C0B583C	chain_update	func	the ring's chain update (list 1, work 0x36C): ends when its owner is dying or off; else adds each segment's box and the outline at the owner's place, the outline turned by its turn
+8C0B58DC	chain_make	func	makes the ring's chain (task chain_update, list 1, work 0x36C): fourteen segment boxes of four points, each turned by i times 0x1249; the outline of eight points

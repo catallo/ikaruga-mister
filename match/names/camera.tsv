@@ -1,0 +1,10 @@
+# address	name	kind	comment
+8C089DFC	cam_place	func	the camera's place: the matrix from its offset and angles (parent vector, then Y, X, Y, Z), the place as (0, 0, unk_94) in it, the angles copied
+8C089F10	cam_view_matrix	func	the camera's view matrix from its place and angles (turned back), kept in matrix
+8C089FB4	cam_update	func	the camera's update: place, then toward the goal while frac is above 0 (its place and angles blended), then the view
+8C089EEC	cam_draw	func	the camera's draw: perspective fov and its view matrix
+8C08A0A8	cam_set_goal	func	the camera goes to a goal at once (frac 1.0)
+8C08A0C4	cam_move	func	the camera moves to its goal over frames: a tween of frac from 1.0 to 0 (lock on the camera's byte 1)
+8C08A0E4	cam_draw_view	func	the second camera task's draw: when the camera is on, the perspective and a matrix turned a quarter
+8C08A12C	cam_end	func	the camera's end: DAT_8c1e7e90 = 0
+8C08A138	stage_cam_create_q	func	the stage's camera: its task (cam_update, cam_draw, work 0xA8, list 0) and cam_draw_view's (list 1); parent vector or 0

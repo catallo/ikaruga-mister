@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C0B5DAC	lamp_update	func	a lamp's update (task list 4, work 0x7C): out of the field or past 30 it ends (absorbed when its hit points are gone); else it flies on, and a probe of the areas, the side byte or stage flag 2 bursts it; its index steps every other frame
+8C0B5F10	lamp_make	func	makes a lamp (task lamp_update, lamp_draw, list 4, work 0x7C) at a place, flying at a speed on an angle (polar_point); its hit object of the team; returns it, or 0

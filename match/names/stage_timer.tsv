@@ -1,0 +1,2 @@
+8C0CD190	timer_update	func	a stage timer's update: its frames go down by one; at 0 it ends and takes one from the stage count (players_dec_26)
+8C0CD1B8	timer_make	func	makes a stage timer: task timer_update, no draw, work 2, list 0, with the frames to count

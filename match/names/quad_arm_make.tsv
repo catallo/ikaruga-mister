@@ -1,0 +1,5 @@
+8C0C8868	quad_arm_make	func	makes a four-armed object: its task (update 8C0C838C, draw quad_arm_draw, 0xA8 bytes), its nodes of model 0x30000 with two before routines, at (0, -200, -16510)
+8C0C838C	quad_arm_update	func	a four-armed object's update: waits 400 frames, comes in (flashes leave it), opens, then switches the camera on, makes the figure-eight controller (fig8_make) and ends
+8C0C8840	quad_arm_node1_matrix	func	node 1's before routine: njGetMatrix into the work's +0x24
+8C0C884C	quad_arm_node20_matrix	func	node 20's before routine: njGetMatrix into the work's +0x64
+8C0C8858	quad_arm_end	func	the object's end: model_nodes_close of its nodes (+0xA4)

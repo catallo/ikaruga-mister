@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C080754	fatal_msg	func	(string): njStartDraw, text_printf at (1, 4), njRender, and stops for good (bank_load_task and the disc routines' errors)

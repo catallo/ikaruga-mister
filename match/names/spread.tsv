@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C0C05D8	spread_piece_make	func	a spread piece: part_c_make from the record (extra 8), step FUN_8c0c04a0, speed from the record, its extra short 0; 0 with no room
+8C0C0628	spread_piece_spawn	func	a piece at the record's angle (place: the polar of 50; speed: the polar of -1; y times 1.125); nothing when the setting is 0 and the flag is set
+8C0C06A8	spread_emit_update	func	an emitter's update: waits 200 frames, then a piece each time its counter runs out (side by index mod 6, base angle down 0x1200), ends after 63
+8C0C07F8	spread_emit_make	func	makes an emitter (task spread_emit_update, list 3, work 0x4C) from the spec; returns 0

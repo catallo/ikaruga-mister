@@ -1,0 +1,6 @@
+# address	name	kind	comment   (match/src/nj_cnk_mvertex.c: the multi-light Easy chunk model vertex lists)
+8C03ED0C	njCnkEasyMultiVertexVN	func	(list, screen): vertices x y z nx ny nz to 32-byte screen vertices lit by the multi-light set; returns the count nearer than 1.0
+8C03EE38	njCnkEasyMultiVertexVND8	func	(list, screen): with a diffuse colour word
+8C03EFA4	njCnkEasyMultiVertexVND8DepthQueue	func	(list, screen): VND8 with the depth queue fade on the alpha
+8C03F140	njCnkEasyMultiVertexVNDepthQueue	func	(list, screen): VN with the depth queue fade as the alpha
+8C11EFA8	nj_cnk_dq	data	the depth queue: near depth, far depth, 1 / the difference, and whether the model reaches into it

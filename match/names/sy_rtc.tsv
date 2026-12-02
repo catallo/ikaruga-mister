@@ -1,0 +1,8 @@
+8C029E64	syRtcInit	func	starts the clock: its unit, status 0, the server run once, chained as a handler (type 0x900)
+8C029E8E	syRtcFinish	func	forgets the unit, removes the chained handler (FUN_8c02c504)
+8C029EC6	syRtcGetDate	func	reads the clock into a date, sets the day of the week and the age of the moon; returns the status
+8C029FBC	syRtcDateToCount	func	a date as a count of seconds (from 1948)
+8C119CA0	rtc_dev	data	the clock's unit (bss)
+8C119CA4	rtc_status	data	the clock's status, bit 0 set: reopen the unit (bss)
+8C119CA8	rtc_chain	data	the chained handler of the clock (bss)
+8C0D6AE8	rtc_days_before	data	the days before each month in a year: 0, 31, 59 ...

@@ -1,0 +1,6 @@
+# address	name	kind	comment   (match/src/ring11_burst.c: a ring of eleven shots and its burst)
+8C0C4460	ring11_make	func	makes a ring of eleven shots round the owner's point, and its burst timer with the owner's record at +0xC4
+8C0C4394	burst_timer_update	func	a burst timer: after 60 frames makes its piece (8C0C4D6C) and ends; ends at once past stage position 13500
+8C0C43E0	burst_timer_make	func	makes a burst timer (work 0x44, list 3) with the record copied from the given 0x40 bytes
+8C0C42C4	burst_piece_draw	func	a burst piece's draw: its model in place, its visible byte, its hit list entry when hidden
+8C0C44F0	piece_end_burst	func	a piece's burst at a point: 21 bullets, a spray of pieces, the object's chain

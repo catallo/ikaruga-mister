@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0B05BC	zap_fade_step	func	a fade part's step (zap_fade_make, family B, counter at its extra): phase 0 counts up to past 80 frames, phase 1 speeds up to positive, phase 2 speeds up past 75 and ends when out of view; y by speed each frame; returns 1 to end

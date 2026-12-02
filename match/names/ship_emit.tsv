@@ -1,0 +1,11 @@
+8C0A2620	ship_emit_one	func	a spark from a ship's side at point n of its trail: an aimed bolt (speed in fr4, angle 0xB000 or 0x5000) and a piece there
+8C0A26CC	ship_seq_draw	func	a spark sequence's draw (task ship_seq_update, work 8): in its state 1, a sprite of random size at its trail point, nearer by the camera distance
+8C0A27C0	ship_seq_update	func	a spark sequence's update (task ship_seq_create, work 8): ends when its ship is dead or stage flag 2 is set; waits 65 steps, then throws sparks on every fourth step for 17
+8C0A288C	ship_seq_create	func	makes a spark sequence (task ship_seq_update, draw FUN_8c0a26cc, work 8, list 4) for a ship, its side and point n
+8C0A1EF4	ship_glow_draw	func	a ship's thrust glow at a side while its speed there is positive: a sprite by the speed, and a second by the speed times sin of the ship's angle (sets draw_color_a's alpha)
+8C0A23F0	ship_trail_calc	func	the ship's trail: 24 points on each side (+0x568, +0x688) from table DAT_8c0e8050, turned by the ship's angle and placed at its place
+8C0A2504	ship_debris_emit	func	a spark from a side of the ship (speed in fr4): a debris at the trail point its side byte names, a piece there, and the byte counts on to 0 past 5
+8C0A28D0	ship_flash_burst	func	a burst of 7 flashes (flash_create) at point n of table DAT_8c0e8110, with random sideways and downward velocities and spins
+8C0A2A14	ship_part_a_update	func	one of a ship's two spark parts at work+0x14 (part k): counts on, moves, throws bullets, and on a random count a burst of 8 and a sound 0x117
+8C0A2C18	ship_part_b_update	func	the other spark part at work+0x94: as ship_part_a_update with smaller steps, bullets of size 1.25 and sound 0x116
+8C0A2064	ship_draw	func	the ship task's draw: its model with a point light between the wings when they are on, the hit lists, the turn of +0x190, the glows, the extra models and the four spark parts' draws

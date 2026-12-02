@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/grow_bolt.c: a bolt that grows)
+8C0CA104	grow_bolt_make	func	makes a grow bolt (task 8C0C9F54, draw 8C0C9EAC, list 4, work 0x74): place, hit object of a team, counter, frame 0xFF, param6, kind

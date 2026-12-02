@@ -1,0 +1,1 @@
+8C0B97D0	boss_wheel_aim	func	the wheel's aimed shots every 36 frames (counter +0x28), by the core angle (under or over 0x9000): shots at radius 27.5, a second row at 50 when the setting is not 0, a ring of twelve at the 10th/24th (or 43rd/57th) shot

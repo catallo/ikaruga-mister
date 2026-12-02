@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/ring_bolts.c: a ring of bolts that turns)
+8C0CA678	ring_bolts_update	func	a ring of bolts' update: set up (spin, mul 0.025, add 0.425), then fires every 4 frames up to 1141: count bolts aimed round the ring, mirrored; phase, mul and add decay

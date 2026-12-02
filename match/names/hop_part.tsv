@@ -1,0 +1,3 @@
+8C0AF124	hop_place	func	an hop part's place: x swings by cos(angle), its height climbs by its climb; velocity = its last move; rot_y = its heading (atan2f)
+8C0AF1C0	hop_step	func	an hop part's step: at its top it slows (accel -climb / 32) while its swing turns to 0x8000; ends once culled
+8C0AF274	hop_make	func	(spec): makes an hop part (part_a_make, extra 0x24, step hop_step) from the spec, placed

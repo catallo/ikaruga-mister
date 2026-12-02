@@ -1,0 +1,11 @@
+# address	name	kind	comment
+8C05EB6C	FUN_8c05eb6c	func	queues one host command (20 bytes) on the ring (kept its Ghidra name: sd2_sys.h uses it)
+8C05E71C	sdHostCmd2ndBufInit	func	the second buffer: its entries set up, the ring's indices and busy flag 0
+8C05E7C8	sdHostCmd2ndBufSend	func	sends the queued entries from the second buffer to the primary buffer, then flushes
+8C05E8D8	sdHostCmdPrimBufFlush	func	flushes the primary buffer through its memory block to the sound driver
+8C05E94C	sdHostCmdPrimBufFlushCallback	func	the flush's callback: clears the primary buffer's count and busy flag
+8C05E9E0	sdHostCmdPrimBufInit	func	the primary buffer's start: memory set, its memory block created
+8C05EA94	sdHostCmdPrimBufSet	func	moves one queued entry into the primary buffer
+8C05EB10	sdHostCmdServer	func	serves the host command queue once (sends the second buffer when commands are queued)
+8C12E438	sd_b_host_2nd_buf	data	the second buffer (sdHostCmd2ndBufInit)
+8C12E43C	sd_b_host_prim_buf	data	the primary buffer (sdHostCmdPrimBufInit)

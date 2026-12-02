@@ -1,0 +1,3 @@
+8C08D908	flare_draw	func	the flare's draw: glow sprites at its place on the ship, a line pointing at the screen's middle, and (state 3 and up) two crossed sprites
+8C08DDC0	flare_update	func	the flare's update: spins thrown out in rising numbers, its glow, alphas and sizes by state (6 states); ends with its owner or at the end of the fade
+8C08E2E0	flare_create	func	a flare (task flare_update/flare_draw, work 0x9C, list 2) at a ship (flags 0x80: player 2; bit 0: the other side)

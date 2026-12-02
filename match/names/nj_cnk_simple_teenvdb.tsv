@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_teenvdb.c: the Simple double-sided environment-mapped texture strips)
+8C052D48	njCnkSimpleTextureEnvDb	func	(ambient, strips, vbuf, flags, out): the strips of an environment texture chunk on both sides; with the uv scroll on, scrolled coordinates
+8C0530DC	njCnkSimpleTextureEnvDbNoScroll	func	(ambient, strips, vbuf, flags, out): the same without the uv scroll (the game's name: _njCnkSimpleTextureEnvDb)

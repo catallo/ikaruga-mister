@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0633F0	sdShotGetStat	func	fills a one-shot port's status (SDS_SHOT_STAT) through the nine field readers

@@ -1,0 +1,5 @@
+8C0BE6B4	big_boss_near	func	whether a point is within 26 of the big boss centre (squared distance under 676)
+8C0BE6D8	boss_shot_place	func	a ring shot's place: its speed out along the ring heading from the ring place (njTranslateEx, njRotateZ, njCalcPointEx)
+8C0BE620	boss_shot_draw	func	a ring shot's draw: its sprite at its place less the camera distance, its id, scale and heading; its hit object on list 4
+8C0BE744	boss_shot_update	func	a ring shot's update (task list 4): ends on its puff, near the boss centre (a hit effect), or its ring ending (debris); else moves and animates
+8C0BE888	boss_shot_make	func	makes a ring shot (task boss_shot_update, boss_shot_draw, list 4, work 0x8C): place, depth, owner, heading, accel, hit object of the team

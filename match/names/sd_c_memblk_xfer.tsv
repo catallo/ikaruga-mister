@@ -1,0 +1,13 @@
+# address	name	kind	comment
+8C12E434	sd_dma_status	data	Sint32: the result of the last DMA start
+8C12E440	sd_dma_fails	data	Sint32: the DMA starts that failed
+8C12E444	sd_dma_log_idx	data	Sint32: the next DMA log record (wraps at 0xFF)
+8C12E448	sd_memblk_ref	data	void **: the address of the handle table's pointer (state +0x4C)
+8C05EFC0	sdMemBlkDestroyAll	func	destroys every handle in use, except the library's three kept
+8C05F620	sdMemBlkInit	func	the library's handles on a table, and the DMA log
+8C05FCC0	sdMemBlkSetTransferMode	func	the transfer mode (CPU or DMA), after the current transfer
+8C05FA68	sdMemBlkServer	func	serves the DMA channel when called with the interrupts masked
+8C05FE60	sdMemBlkTransfer	func	transfers a handle: CPU, or DMA through the queue
+8C05F084	sdMemBlkDmaTransfer	func	starts the DMA of a handle's buffer to AICA RAM
+8C05F234	sdMemBlkEndTransferHandller	func	the end of a transfer: its time, the callback, the next queued handle
+8C05F21A	sd_memblk_dma_fail	func	counts a DMA start that failed (no name in the game)

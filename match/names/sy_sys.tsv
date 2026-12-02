@@ -1,0 +1,4 @@
+8C02A526	syWaitVBlankBorder	func	waits for the vertical blank, then sets the border colour (Kamui: kmyWaitVBlank, kmSetBorderColor)
+8C02B664	sy_hw_ff_and_stop	func	sets the register at 0xA05F811C to 0xFF, then FUN_8c073668 and FUN_8c071252 (the last as a jump); the names of the last two are not known
+8C119E14	sy_cb_table	data	the callback table: 256 entries of 16 bytes (byte 12 priority, byte 13 in use); bss, zero in the image
+8C0D6D00	sy_fs_dev	data	the file system's default device block (syFsInit adds the disc's interface to it)

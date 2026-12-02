@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_nearclip.c: the Easy chunk model near clip of one triangle)
+8C03F8EC	njCnkEasyPolygonNearClip	func	(a, b, c, out): the triangle of screen entries cut at the near plane, as 3 or 4 blocks; returns the next block
+8C040C80	njCnkEasyTextureNearClip	func	(u0, v0, u1, v1, u2, v2, a, b, c, out): the textured one

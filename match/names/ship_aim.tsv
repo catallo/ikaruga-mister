@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/ship_aim.c: the angle from a place to the ships)
+8C0CA394	aim_at_players	func	the angle from a place to the ships' aim point (both: the average; one: its place; else the origin)

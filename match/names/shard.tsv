@@ -1,0 +1,3 @@
+8C0953CC	shard_update	func	a shard's update: flies on (speed, turns by -vx * 16384, its motion steps by 1) while it is hit, on the ground or its motion has not ended; else ends (task shard_create, work 0x28, list 4)
+8C095310	shard_draw	func	a shard's draw: its model at its place, turned, its motion drawn at its frame; the result kept as done (side: the other way)
+8C095454	shard_create	func	makes a shard (task shard_update, shard_draw, work 0x28, list 4) from a record: its place, its speed, its side

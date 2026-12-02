@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/loop_wrap.c: a position along a motion run)
+8C0C5058	loop_wrap_step	func	steps a position along a motion run; stops at its end or wraps

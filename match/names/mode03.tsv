@@ -1,0 +1,3 @@
+8C0D0600	mode03_handler	func	mode 3's start: its task (mode03_update, mode03_draw, work 4, list 0), bank 2 loaded in the background, the screen black; returns 0
+8C0D0548	mode03_update	func	mode 3's update: waits for bank 2, fades in for 90 frames, waits 300 frames, fades to black, waits 90 frames, then g_mode 2 (the title)
+8C0D0504	mode03_draw	func	mode 3's draw, once bank 2 is loaded: a sprite (0x20000) at the side position of the view's middle

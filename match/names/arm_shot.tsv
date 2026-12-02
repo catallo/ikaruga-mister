@@ -1,0 +1,2 @@
+8C09C2A4	arm_shot_update	func	a boss arm shot's update (task on list 3, work 0x94): blows up (kill burst, sound) when its hit points are gone or its owner flag 0x80 is set; else on the arc it sweeps from start to end, then turns its aim toward the ship (state 1) and falls when its owner flag 0x40 is set (state 2); owner flag bit 0 throws a wisp
+8C09C55C	arm_shot_create	func	makes a boss arm shot (task arm_shot_update, draw 8C09C1D4, work 0x94, list 3): owner flag byte, place, arc end, side (team 0x35 or 0x36, hp 0xF0, power 1)

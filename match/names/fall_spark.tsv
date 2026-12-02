@@ -1,0 +1,2 @@
+8C0BFE28	fall_spark_step	func	a falling spark's step: ends when low and culled; under 0 its speed x gains its extra and its rot_z 256 times it; moves by its speed
+8C0BFE98	fall_spark_make	func	makes a falling spark (part_c_make, room 4) from the spec: speed x and y, step fall_spark_step, extra the spec float at +0x20

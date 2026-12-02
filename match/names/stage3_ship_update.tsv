@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0D5390	stage3_ship_update	func	stage 3's ships' update (task stage3_ship_make, work 0xC): each part's sprite counter down; the ships' angles X and Z from player 1's direction bits; the parts' sprites shown by the direction bits (bit 6 of byte 2 shows both and ends)

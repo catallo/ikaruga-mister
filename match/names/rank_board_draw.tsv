@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0D2188	rank_board_draw	func	(work 0x21C): the ranking task's draw: the difficulty arrows, then each of the two lists (a header row: RANKING, the difficulty, the chapter, the two sprite bars; then each place's rank, score, chain, ship, name and date), then the sliding bar

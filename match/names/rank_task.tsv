@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C084FCC	name_input	func	(work): each frame of the name entry: left/right change the letter, a button takes it, BS and ED on the controls row
+8C0850C4	rank_task	func	(work): the ranking's task (draw, work 0x10, list 5): the name entry, the boards, then the continue prompt and the end
+8C08559C	rank_start	func	(pl): the ranking starts for the player (the joining flag, its task)
+8C0855EC	stage_rank_end	func	(pl): a player's game ended in the stage: record, ranking or the continue prompt

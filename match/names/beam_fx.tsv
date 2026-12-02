@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C08D338	beam_update	func	the beam's update: glides (holder: the beam) for its first 0x20 frames; width to 72, then a sine swings it; corners and colour follow; ends past angle 0x3FFF
+8C08D22C	beam_draw	func	the beam's draw: its bar as a polygon (blend 0x2000000); two sprites (0x11900, 0x11901) while its alpha is set
+8C08D53C	beam_create	func	a beam (task beam_update/beam_draw, list 5, work 0x6C), and the sounds sound and 0xF (snd_midi_play)
+8C08D610	spin_draw	func	a sprite turning at a place in the scene (work 0x40): flags bit 2 turns it, bit 1 picks the colour, alpha in draw_color_a

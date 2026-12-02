@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/stage4_rise.c: stage 4's ships rise)
+8C0C1B18	stage4_rise	func	the rise's update (work 0x150, list 2): states 0 to 3 (the ships' places, their sweep, the end: the ships given back, play_players_q 0)
+8C0C1D7C	stage4_rise_make	func	makes the rise (task list 2, draw FUN_8c0c0964) and starts it: its ships flagged, play_players_q 3

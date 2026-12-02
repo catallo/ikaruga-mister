@@ -1,0 +1,18 @@
+# address	name	kind	comment
+8C05FFE4	sdMidiClose	func	closes one MIDI port: its sequence stopped, its parameters reset, its module closed
+8C060088	sdMidiCloseAll	func	closes every MIDI port that is open
+8C060140	sdMidiGetDrctLev	func	the port's direct level (a signed byte) into a byte
+8C0601C4	sdMidiGetErr	func	the port's error word (its bits as the library shows them)
+8C0602C8	sdMidiGetFlg	func	the port's flags word (sequence flags from the slot, the port's own bits)
+8C0603AC	sdMidiGetFxInLev	func	the port's effect input level into a byte
+8C060430	sdMidiGetPan	func	the port's pan into a byte
+8C0604B4	sdMidiGetPitch	func	the port's pitch into a halfword (always returns 0)
+8C06053C	sdMidiGetStat	func	the port's status block: each field from its routine
+8C06062C	sdMidiGetVol	func	the port's volume into a byte
+8C0606B0	sdMidiOpen	func	opens a MIDI port into a handle (its module opened)
+8C060734	sdMidiResetPrm	func	resets a port's parameters (queues the host command, then the defaults)
+8C0607AC	sdMidiPrmDefault	func	the port's handle gets the default parameters (32 bytes, three times)
+8C060820	sdMidiSeqContinue	func	queues the host command that continues a port's sequence
+8C12E458	sd_midi_cmd_reset	data	the host command sdMidiResetPrm queues: 0xE and the port's slot
+8C12E46C	sd_midi_cmd_cont	data	the host command sdMidiSeqContinue queues: 4 and the port's slot
+8C0DA7C8	sd_midi_prm_def	data	the default parameters of a MIDI port (32 bytes)

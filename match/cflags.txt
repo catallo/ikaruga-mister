@@ -1,0 +1,1 @@
+-O4,p -mw_fp hardware -Cpp_exceptions off -cw_inline noauto -str pool

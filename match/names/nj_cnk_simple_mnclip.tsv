@@ -1,0 +1,6 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_mnclip.c: the Simple multi-light chunk model's near clips)
+8C045518	njCnkSimpleMultiPolygonNearClip	func	(m0, m1, m2, m3, o0, o1, o2, a, b, c, out): one triangle cut at the near plane as 3 or 4 blocks; returns the next block
+8C048864	njCnkSimpleMultiTextureNearClip	func	(u0, v0, u1, v1, u2, v2, m0, o0, o1, o2, a, b, c, out): the textured triangle cut at the near plane, two blocks a vertex; returns the next block
+8C0474A8	njCnkSimpleMultiTextureDiffNearClip	func	(u0, v0, u1, v1, u2, v2, m0, m1, m2, m3, o0, o1, o2, a, b, c, out): the Diff form of the textured near clip; returns the next block
+8C046F24	njCnkSimpleMultiTextureDiffEnvNearClip	func	(m0, m1, m2, m3, o0, o1, o2, a, b, c, out): the environment form of the Diff near clip, uv from the normals; returns the next block
+8C048368	njCnkSimpleMultiTextureEnvNearClip	func	(m0, o0, o1, o2, a, b, c, out): the environment near clip, uv from the normals and the scroll; returns the next block

@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C062210	sdPstmResetPrm	func	a stream's slots' parameters reset: the host command 0x2E for each slot, then the slot's defaults
+8C0622E4	sdPstmResetPrmWrk	func	a slot's (or every slot's) default parameters copied into the stream's record
+8C12E4FC	sd_pstm_cmd_reset	data	the host command sdPstmResetPrm queues: 0x2E and the slot's number
+8C0DA7E8	sd_pstm_prm_def	data	the default parameters of a stream's slot (32 bytes)

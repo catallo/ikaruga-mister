@@ -1,0 +1,2 @@
+8C0A2E74	boss2_open	func	the second boss's opening move: 4 states by the byte at +0x186 (it comes down, tilts and settles); returns 1 when it is over
+8C0A3190	boss2_update	func	the second boss's update (task made by 8C0A49AC, draw 8C0A2064, work 0x7A8, list 3): its two parts, sway, a state machine of 26 states, shots by how hurt it is, motions and their sounds

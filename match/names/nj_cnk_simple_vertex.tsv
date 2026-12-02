@@ -1,0 +1,7 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_vertex.c: the Simple chunk model's vertex lists)
+8C054D58	njCnkSimpleVertexV	func	(light): vertices x y z to 32-byte screen entries; returns how many have zn <= 1
+8C054DCC	njCnkSimpleVertexV1	func	(light): as V, 4 floats a vertex
+8C054E40	njCnkSimpleVertexVD8	func	(light): x y z and a colour word, which is the entry's fifth word
+8C054EB4	njCnkSimpleVertexVN	func	(light): x y z nx ny nz; the fifth word is the lit normal's intensity, the sixth its 17th power; fmac
+8C054F60	njCnkSimpleVertexVN1	func	(light): as VN, 7 floats a vertex, no fmac
+8C055010	njCnkSimpleVertexVND8	func	(light): x y z, a normal, a colour word (the fifth word)

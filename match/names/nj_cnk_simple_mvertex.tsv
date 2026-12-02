@@ -1,0 +1,7 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_mvertex.c: the Simple multi-light chunk model vertex lists)
+8C048D5C	njCnkSimpleMultiVertexVN	func	(f4..f7, list, screen): vertices x y z nx ny nz lit by the Simple multi-light set (nj_mat_b) into 64-byte records; returns the count nearer than 1.0
+8C048EA4	njCnkSimpleMultiVertexVND8	func	(f4..f7, list, screen): with a diffuse colour word scaling the lights' colour, its top byte the alpha
+8C049030	njCnkSimpleMultiVertexVND8DepthQueue	func	(f4..f7, list, screen): VND8 with the alpha times the depth queue's fade
+8C0491F0	njCnkSimpleMultiVertexVNDepthQueue	func	(f4..f7, list, screen): VN with the depth queue's fade as the alpha
+8C04936C	njCnkSimpleMultiVertexVNNF	func	(f4..f7, list, head, screen): weighted vertices into their cached 64-byte entries (flag byte of head: 0 first, 1 middle, else last part)
+8C049548	njCnkSimpleMultiVertexVNNFDepthQueue	func	(f4..f7, list, head, screen): VNNF with the depth queue's fade as the last part's alpha

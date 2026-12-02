@@ -1,0 +1,11 @@
+8C055B66	njSetConstantAttr	func	(and, or): the constant attributes
+8C055B70	njSetConstantMaterial	func	(mat): the constant material copied (four floats)
+8C05AED2	njSetShapeList	func	(shape_list): the shape list kept
+8C05AEB4	njInitShape	func	(buf, size): the shape buffer kept; its first word cleared size >> 4 times
+8C043B88	njCnkEasyDrawShapeMotion	func	(object, motion, shape, frame): njCnkDrawShapeMotion with the Easy multi-model draw
+8C05D30E	njSetCamera	func	(camera): the look-at, roll and perspective of the camera
+8C058D14	FUN_8c058d14	func	(obj, table, frame): the logo's camera (its type from obj+0x1C), set; frame (fr4) passed on to FUN_8c058bdc
+8C05BD42	njExitSystem	func	the system shut down: callbacks cleared, the frame ended, the device unloaded
+8C11F118	nj_shape_buf	data	void *: the shape buffer (njInitShape)
+8C11F11C	nj_shape_list	data	const NJS_CSHAPELIST *: the shape list (njSetShapeList)
+8C0D7A54	nj_camera_up	data	NJS_VECTOR: the camera's up vector (0, 1, 0), used by njSetCamera

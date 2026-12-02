@@ -1,0 +1,4 @@
+8C0A867C	arc_place	func	(part, r): the part's place on an arc: its centre plus (r x sin(b) + radius) turned by the angle a; z is the centre's; turns the radius angle b by 0x180
+8C0A8A20	arc_make	func	(record): makes a family B arc part (step 8C0A8700, 48 extra bytes), its extra from the record, placed at radius-speed 1.75 from its centre; velocity zero
+8C0A8B1C	turned_shot_step	func	the turned shot's step (part_b_shot_make): waits for the camera, its timer to 750, then its speed goes up and it turns on its orbit (arc_place at 0.75); ends when culled
+8C0A8700	arc_part_step	func	the arc part's step (arc_make): by its kind, waits, shrinks and counts its timer, or flies off the field (ends); a kind 2 part bursts where the area probe finds it; then its place goes round its centre (arc_place) and its velocity is set

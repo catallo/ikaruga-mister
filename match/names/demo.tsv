@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C08674C	demo_start	func	the attract demonstration begins: word 0 and 1 the settings, word 2 the seed, 3 flags, 4 the stream's length
+8C0867A4	demo_input	func	the next pad byte of player pl from the demonstration stream (run-length coded) into player_dir_q

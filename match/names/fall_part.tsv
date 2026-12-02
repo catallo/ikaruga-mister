@@ -1,0 +1,2 @@
+8C0AC7BC	fall_step	func	a falling part's step: its y goes by vel.y each frame; ends (returns 1) once below 0 with its culled byte set (the step of fall_make)
+8C0AC7E8	fall_make	func	makes a falling part from the record (part_c_make, no room): step fall_step, vel (0, DAT_8c200df4 - 0.125, 0)

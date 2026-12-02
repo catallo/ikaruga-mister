@@ -1,0 +1,1 @@
+8C0AE0E0	turn_drop_step	func	a drop that turns toward the ship (state 0 falls to the ship's height, 1 turns 8 frames, 2 and 3 sail sideways; ends at the area or out of view)

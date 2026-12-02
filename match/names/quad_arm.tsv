@@ -1,0 +1,1 @@
+8C0C8270	quad_arm_draw	func	a four-armed object's draw: its model 0x30000 at its place, the 0x30006 model at its matrix +0x64, and four 0x30003 arms at +0x24 (8C0C838C task)

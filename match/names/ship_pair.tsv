@@ -1,0 +1,9 @@
+# address	name	kind	comment
+8C0B6578	ship_pair_flares	func	ship i (when on): its two flares (flare_create) at its matrix, flags i << 7 and | 1; hold 0
+8C0B65FC	ship_pair_start	func	ship i (when on): its place from the ship, its angles (x + 0x4000), the goal and velocity from the tables by colour; the ship's flags0 bit 4 set
+8C0B67DC	ship_pair_follow	func	ship i (when on, and its ship moving): its start is the ship's place; the ship's move speed falls 0.025 a frame to 0
+8C0B6858	ship_pair_return	func	ship i (when on): its start is its place and angles; goal and velocity from the other tables by colour
+8C0B69BC	ship_pair_frame	func	ship i (when on): its two flares' states up at the frame (0x78 or 0x96); the charge wave at +8, the burst at +0x20 (flares up, wave ended, burst set, sound 0x11)
+8C0B6B48	ship_pair_launch	func	ship i (when on): its start is its place and angles; goal (-10 or 10, -20, 0); velocity (1.25, 0, -3 or 3)
+8C0B6C38	ship_pair_point	func	ship i (when on): its point (0, 0, 1) through the stage's path, its place and angles (njCalcPointEx into its point)
+8C0B6D64	FUN_8c0b6d64	func	the pair of ships' opening update (states 0-4; named so as ship_pair_make.c calls it)

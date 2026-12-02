@@ -1,0 +1,11 @@
+# address	name	kind	comment   (match/src/nj_mot_obj.c: the motion of a chunk model's objects)
+8C0DA6D4	nj_motion_event_on	data	Uint32: the motion started has events (type bit 15)
+8C0DA6D8	nj_motion_event	data	Uint16: the event bits now (bit 0 hides the object)
+8C059ACC	njStartMotionObj	func	(motion, frame): njSetCurMotionInfoSlot(0), then njStartMotionObjEx
+8C059AE6	njStartMotionObjEx	func	(motion, frame): njStartMotionEx and the getter of each factor by the motion's type
+8C059BCC	njMotionTransformEx	func	(obj): the object's place at the motion's frame on the current matrix (translate, rotate or quaternion, scale)
+8C059C2A	njGetMotionNodeData	func	(obj, pos, ang, scl, quat): the place from the motion or the object's own; 0 or 1 the angle order, 2 a quaternion
+8C059E48	njMotionNoFactor	func	(out): returns 0: the getter of a factor the motion lacks
+8C059E4C	njMotionNoAngle	func	(out): returns 0: the angle getter of a motion with a quaternion or none
+8C059E50	njChangeMotionObject	func	(obj): with events, the object's hide flag (8) from event bit 0
+8C059E74	njGetMotionEventFlag	func	(): nj_motion_event_on

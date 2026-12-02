@@ -1,0 +1,4 @@
+8C0439B8	njCnkEasyDrawMotionLink	func	(object, link, rate): the chunk motion link drawn with njCnkEasyDrawModel (njDrawMotionLink)
+8C0439C8	njCnkEasyMultiDrawMotionLink	func	(object, link, rate): the chunk motion link drawn with njCnkEasyMultiDrawModel (njDrawMotionLink)
+8C0439D8	njCnkSimpleDrawMotionLink	func	(object, link, rate): the chunk motion link drawn with njCnkSimpleDrawModel (njDrawMotionLink)
+8C0439E8	njCnkSimpleMultiDrawMotionLink	func	(object, link, rate): the chunk motion link drawn with njCnkSimpleMultiDrawModel (njDrawMotionLink)

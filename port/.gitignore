@@ -1,0 +1,8 @@
+sdkcase/
+build/
+build_pc/
+build_mister/
+build-mister-hps/
+gmon.out
+shot_*.bmp
+mister/pgo*/

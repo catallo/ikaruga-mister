@@ -1,0 +1,19 @@
+# address	name	kind	comment   (match/src/stage5.c: stage 5's phases, called from its script)
+8C0C1FE0	stage5_load_obj00	func	stage 5's OBJ00 bank (2) by name, asynchronously if async
+8C0C1FF8	stage5_load_obj01	func	stage 5's OBJ01 bank (3)
+8C0C2010	stage5_load_obj02	func	stage 5's OBJ02 bank (4)
+8C0C2028	stage5_load_obj03	func	stage 5's OBJ03 bank (5)
+8C0C2040	stage5_load_bg00	func	stage 5's BG00 bank (8)
+8C0C2058	stage5_load_bg01	func	stage 5's BG01 bank (9)
+8C0C2070	stage5_load_bg02	func	stage 5's BG02 bank (10)
+8C0C2088	stage5_load_banks_a	func	BG00 and OBJ00 synchronously, then BG01 and OBJ01 asynchronously
+8C0C20B8	stage5_free_banks_a	func	frees banks 2 and 8
+8C0C20D0	stage5_load_banks_b	func	BG01 and OBJ01 synchronously, then BG02 and OBJ02 asynchronously
+8C0C2100	stage5_free_banks_b	func	frees banks 3 and 9
+8C0C2118	stage5_load_banks_c	func	OBJ02 and BG02 synchronously
+8C0C2134	stage5_init	func	the start values: the light (direction 0xC000 and 0, colours 1, ambient 0.25, multi colours 1, ambient colour 0.5), the fog (75, 100, 155; range -70 to -500; fade 0.5), fog_mode 0, fog_on 1
+8C0C2268	stage5_wipe	func	wipe_create 0x80000
+8C0C2278	stage5_objs	func	four objects made by FUN_8c0d0484
+8C0C2304	stage5_music	func	the music: wait for the port (sound 7), then sound 0x106
+8C0C232C	stage5_fog_a	func	the fog faded to colour 70, 110, 150, range -70 to -500, over 360 frames (its entry sets fr1 to 70 and falls into 8C0C2330)
+8C0C2390	stage5_light_fade	func	the light faded to direction 0xE400, 0x6900, colours 1, 1, 1 (multi 1, 0.74, 0.54; ambient colour 0.4, 0.5, 0.6), over 300 frames

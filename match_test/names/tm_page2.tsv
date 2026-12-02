@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C04E5DC	tm_assign_page	func	the GAME ASSIGNMENTS page: difficulty, extend, player stock, exit; the change input changes the row, the move input moves the cursor
+8C04ECC8	tm_clear_page	func	the BACKUP DATA CLEAR page: YES(CLEAR) or NO (CANCEL); the change input clears the backup (YES) or leaves, COMPLETED then blinks
+8C05E58C	tm_difficulty_names	data	the four difficulty names (pointers): EASY, NORMAL, HARD, USER SELECT
+8C05E59C	tm_extend_names	data	the four extend names (pointers): NONE, TYPE 1, TYPE 2, TYPE 3
+8C05E5AC	tm_assign_labels	data	the four row labels (pointers): DIFFICULTY, EXTEND, PLAYER STOCK, EXIT

@@ -1,0 +1,2 @@
+8C0A5564	dual_place_one	func	part i's places by the progress: float place and integer place blended from start to goal (aim_lerp); not when held
+8C0A565C	dual_place_all	func	both parts's places; below progress 0x8000 both blended and 0 returned, else the free parts take their goals and 1 is returned

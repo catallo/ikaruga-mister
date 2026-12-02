@@ -1,0 +1,12 @@
+# address	name	kind	comment
+8C078740	jvs_read	func	takes the JVS board's last answers from the NAOMI library's buffers: system switches, each player's switch bytes, the coin counters
+8C14B5A8	main_quit_ok	data	long: main sets it to 1; its frame loop ends when this and main_quit are both not 0
+8C14B5AC	main_quit	data	long: not 0 ends main's frame loop (test switch pressed, the tray open, mode_frame returning not 0)
+8C14B5B0	main_tex_buf	data	0x80000 bytes of texture memory (nuInitTextureBuffer)
+8C14B5B4	main_tex_sys	data	NJS_TEXSYSTEM[0x480] (njInitTextureEx)
+8C14B5B8	main_tex_manage	data	NJS_TEXMANAGE[0x480] (njInitTextureEx)
+8C14B5BC	main_vertex_buf	data	NJS_VERTEX_BUF[0x1000] (njInit3D)
+8C14B5C0	main_matrix_buf	data	NJS_MATRIX[32] (njInitMatrix)
+8C14B5C4	main_vb_info	data	NJS_VERTEXBUFFER_INFO: one pass, 0x400 textures, 0x80000 bytes of texture memory
+8C14B6A0	jvs_coins	data	short[256]: each coin slot's counter, from the JVS board (jvs_read)
+8C14B8E0	jvs_system	data	byte: the JVS board's system switches, 0x80 test (jvs_read)

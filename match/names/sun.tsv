@@ -1,0 +1,7 @@
+8C09E5BC	sun_update	func	the sun's update: its callback first; then its place (njCalcPointEx of a point at the distance, turned by the camera's and its own angles); its direction (-x, -y halved, z + 1) and length
+8C09E3B8	sun_draw	func	the sun's draw while its length is under 0.6: a glow at its place and ten rays from the table, their colours and sizes by the strength and the length
+8C09E710	sun_init	func	the sun's init: its angles 0xF680 and 0xA180
+8C09E728	sun_step	func	the sun's step (its callback): timer up; strength 1 at 190, down to 0 from 176, up to 255 from 191; ends past 300
+8C09E6C0	sun_start	func	makes the sun (sun_update, sun_draw, work 0x2C, list 4): runs init on it, step is its callback; strength 0xFF
+8C09E7A0	sun_start_default	func	makes the sun with sun_init and sun_step
+8C09E944	light_sunset_fade	func	fades the light to the sunset's numbers over 90 frames (light_fade_to)

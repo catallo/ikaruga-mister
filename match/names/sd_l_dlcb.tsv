@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C05D9A8	sdBankDownloadExCallback	func	the bank download's transfer callback: the bytes taken off, the next piece started, or the block finished

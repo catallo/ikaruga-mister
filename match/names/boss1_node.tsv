@@ -1,0 +1,5 @@
+8C099750	boss1_node_save_arm	func	a node's before-routine of the first boss: keeps the matrix (+0x1C8), and that scaled 2.25 and moved (1, 0, -1) in +0x288
+8C0997BC	boss1_node_save_core	func	a node's before-routine of the first boss, while the core is on (+0xFF): keeps the matrix (+0x208), and that scaled 2.25 and moved (0, 0, -2.5) in +0x248
+8C099834	boss1_node_hide_arm	func	a node's before-routine of the first boss: the node scaled to nothing once the arm is hit (+0xAD)
+8C099858	boss1_node_hide_core	func	a node's before-routine of the first boss: scaled to nothing when +0xFE and the core (+0xFF) are on
+8C099888	boss1_draw_arm	func	the first boss's arm part, while it is on (+0xAD): model 0x30004 at the matrix +0x1C8 with the arm hit object's flags (obj_model_draw)

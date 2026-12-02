@@ -1,0 +1,4 @@
+8C0A4954	boss2_free	func	the second boss's end (its task header's routine): its five node trees (+0x354 to +0x364) closed
+8C0A4F90	boss2_arm_draw	func	a side piece's draw: its model in the boss's matrix at its place (z plus its height), hit object in side 3, its angles; its draw result kept
+8C0A503C	boss2_arm_update	func	a side piece's update (task boss2_arm_create, list 3): waits for the boss's timer, falls and bounces, is held up by the boss's hits, falls away and spins once drawn
+8C0A5248	boss2_arm_create	func	makes a side piece (task boss2_arm_update, draw boss2_arm_draw, 0x68, list 3) for side 0 (x -6.15, team 0x35) or 1 (x 6.15, team 0x36); its height 19.5

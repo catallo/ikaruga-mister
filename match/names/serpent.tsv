@@ -1,0 +1,5 @@
+8C098510	serpent_update	func	a serpent's update (list 4, work 0xE4): no hit points: its kill burst (kill_fx_b), 4 bullets, the group's count down (and the next one's timer while the group has not travelled far), ends; else its state: 0-1 swing in, 2 settles, 3 follows the boss path and turns, 4 flies on until hit; its motion, a sound once
+8C098B38	serpent_end	func	(not in Ghidra's list) a serpent's end: model_nodes_close its nodes
+8C098B48	serpent_create	func	(group, kind, mode): makes a serpent (task serpent_update, draw 8C098318, work 0xE4, list 4) on one of the group's two paths: 8 segments (mode 0) or 12, its hit object (team 0x35/0x36, 120 hp) and its model's nodes (hooks boss_swing_move/boss_swing_rot); returns nothing sure (r0)
+8C098D40	serpent_group_update	func	the group's update: ends past stage place 7500 or with no count; waits 302 frames, then moves its two paths' places (and its travel) on by its speed, up to 0.00125
+8C098E0C	serpent_group_create	func	makes the group (task serpent_group_update, list 4, work 0x1C): paths at 0 and 0.5, its two serpents (first form), count 4

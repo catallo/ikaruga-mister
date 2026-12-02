@@ -1,0 +1,23 @@
+# address	name	kind	comment
+8C0B7AB4	stage4_load_bg00	func	stage 4's BG00 bank (8) by name, asynchronously if async
+8C0B7ACC	stage4_load_obj00	func	stage 4's OBJ00 bank (2)
+8C0B7AE4	stage4_load_obj01	func	stage 4's OBJ01 bank (3)
+8C0B7AFC	stage4_load_all	func	the three banks, synchronously
+8C0B7B24	stage4_init	func	the start values: the light (direction 0, colours 1, 0.8, 0.6, ambient 0.25, ambient colour 0.46, 0.44, 0.4), the fog (60, 30, 0; range -60 to -900; fade 0), fog_mode 0, fog_on 1
+8C0B7C68	stage4_fog_a	func	the fog faded to colour 60, 30, 0, range -60 to -700, over 60 frames (its entry sets fr0 to 60 and falls into 8C0B7C6C)
+8C0B7CC4	stage4_fog_b	func	the fog faded to colour 40, 25, 0, range -30 to -220, and the light, over 200 frames (its entry sets fr0 to 40)
+8C0B7DB8	stage4_fog_c	func	the fog faded to colour 60, 30, 0, range -60 to -600, and the light to angle 0, over 500 frames (its entry sets fr0 to 60)
+8C0B7EA8	stage4_fog_d	func	the fog faded to colour 60, 30, 0, range -20 to -170, over 300 frames (its entry sets fr0 to 60)
+8C0B7F08	stage4_fog_e	func	the fog faded to colour 100, 60, 20, range -60 to -600, over 300 frames (its entry sets fr0 to 100 and falls into 8C0B7F0C)
+8C0B7F6C	stage4_fog_f	func	the fog faded to colour 60, 30, 0, range -60 to -600, over 180 frames (its entry sets fr0 to 60)
+8C0B7FCC	stage4_music	func	the music: wait for the port (sound 10), then sound 0x10A
+8C0B7FF4	stage4_wipe	func	the wipe: wipe_create 8 << 16
+8C0B8004	stage4_music_101	func	the music: sound 0x101
+8C0B8018	stage4_music_102	func	the music: sound 0x102
+8C0B802C	stage4_music_100	func	the music: sound 0x100
+8C0B803C	stage4_shot_101	func	the shot sound 0x101 (snd_shot_play)
+8C0B8050	stage4_music_103	func	the music: sound 0x103
+8C0B8064	stage4_music_boss	func	the boss music: sound 0x3A
+8C0B8070	stage4_music_quiet	func	the music's volume down to -127 over 0x4000
+8C0B8084	stage4_start	func	mode 9: stage 4 starts (SFX_ST04.BIN, its banks, its start values, fade in of 90 frames, its script; next scene 10)
+8C0F424D	s_SFX_ST04_BIN	data	the sound bank file name "SFX_ST04.BIN" (in the string pool at 8C0F4230)

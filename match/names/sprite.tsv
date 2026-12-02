@@ -1,0 +1,18 @@
+# address	name	kind	comment
+8C07AFB0	draw_blend	func	(flags): the texture filter (bit 26: point, else bilinear), draw_fog, the blending (bits 25-24: 0 alpha, 1 added, 2 inverse destination colour)
+8C07B044	sprite_tex	func	(flags, bank << 16 | set << 8 | sprite): sets the set's texture (bit 23: plus bits 21-16); returns the sprite's four corners (NJS_TEXTURE_VTX[4])
+8C07B0E4	sprite_draw_3d	func	(flags, id, scale, angle): the sprite in the scene at the current matrix (njDrawTexture3DEx); bit 8: facing the camera; bits 29-28: in draw_color_a or _b
+8C07B1C8	sprite_draw_here	func	(flags, id, scale, angle): the sprite on the screen where the current matrix's place is (translation_rot, njCalcScreen), through sprite_draw_pos (8C07C5F0)
+8C07B244	sprite_draw_here_nearer	func	(dz, flags, id, scale, angle): sprite_draw_here with dz added to the depth
+8C07B2C8	sprite_draw_here_z	func	(z, flags, id, scale, angle): sprite_draw_here with the PVR depth given
+8C07B340	sprite_quad_field	func	(pos, angle, corners, out, colour): the corners on the screen for a position in the playfield's sense (screen on its side); entries 0, 4, 8, 12 of sprite_quads (8C0DDA4C)
+8C07B454	sprite_quad_field_scaled	func	the same with the position's scale; entries 2, 6, 10, 14
+8C07B580	sprite_quad_aspect	func	corners for a screen position, all stretched by the screen's aspect about its centre; entry 1
+8C07B804	sprite_quad_size	func	corners for a screen position, the size stretched by the aspect; entry 5
+8C07B9C4	sprite_quad_pos	func	corners for a screen position, the position stretched by the aspect about the centre; entry 9
+8C07BBD4	sprite_quad_plain	func	corners for a screen position as it is; entry 13
+8C07BD74	sprite_quad_aspect_scaled	func	sprite_quad_aspect with the scale; entry 3
+8C07C034	sprite_quad_size_scaled	func	sprite_quad_size with the scale; entry 7
+8C07C204	sprite_quad_pos_scaled	func	sprite_quad_pos with the scale; entry 11 (Ghidra has its start as FUN_8c07c20c and FUN_8c07c220)
+8C0DD998	draw_color_a	data	the colour of sprites drawn with flag bit 29 (white; others set its alpha)
+8C0DD99C	draw_color_b	data	the colour of sprites drawn with flag bit 28 alone

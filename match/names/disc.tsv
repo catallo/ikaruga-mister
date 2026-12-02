@@ -1,0 +1,18 @@
+# address	name	kind	comment   (match/src/disc.c: files from the disc)
+8C07E798	disc_read_start	func	(name): starts reading a whole file in the background (gdFsReqRd32 into a new buffer); 0 started, 1 another is still open (try again), -1 not found or no memory
+8C07E830	disc_read_busy	func	1 while the background read goes on (gdFsGetStat is GDD_STAT_READ), 0 when not, -1 if none was started
+8C07E858	disc_read_end	func	(size *): closes the background read's file; its buffer (the caller frees it) and, if asked, its size
+8C07E890	disc_read_cancel	func	stops the background read, closes its file, frees its buffer
+8C07E8D4	disc_read	func	(name, size *): reads a whole file of the current directory into a new buffer (whole sectors); the buffer or 0, and the size if asked
+8C07E958	disc_dirs_load	func	loads the ten directories (the root as "\", then SD, OBJ, SPR, STG01-STG05, MISC), 256 entries each; returns what the last gdFsLoadDir gave
+8C07E9C8	disc_dir_set	func	(n): gdFsSetDir to directory n (0 ROOT, 1 SD, 2 OBJ, 3 SPR, 4-8 STG01-STG05, 9 MISC)
+8C07E9E0	dataset_clear	func	(n): empties data set n of the 16 at 8C1E3C44 (name, 0xFF, its tables' pointers and counts)
+8C07EA40	disc_init	func	game_init: disc_dirs_load, then clears the 16 data sets
+8C0DDC74	disc_dir_sizes	data	Sint32[10]: each directory's entries (0x100)
+8C0DDC9C	disc_dir_names	data	char *[10]: ROOT, SD, OBJ, SPR, STG01-STG05, MISC
+8C0DDCC4	disc_dir_bufs	data	void *[10]: each directory's buffer (in disc_dir_buf)
+8C17598C	disc_file	data	GDFS: the file being read in the background, or 0
+8C175990	disc_buf	data	the background read's buffer
+8C175994	disc_size	data	the background read's file size in bytes
+8C175998	disc_dir_buf	data	[10][0xB040]: the directories' records
+8C1E3C18	disc_dirs	data	GDFS_DIRREC[10]: the directories' handles

@@ -1,0 +1,3 @@
+8C097438	big_end	func	a big object's end: model_nodes_close its nodes (not in Ghidra's list)
+8C0971D4	big_update	func	a big object's update (pair_create's): no hit points: its kill burst, the controller's count down, a new one from its spec while the stage is before 1850; else turns toward the ship, sets its 19 (or 1) places, its own move, its sound and motion
+8C09744C	big_make	func	makes a big object (task big_update, draw pair_draw, 0x1C8, list 3) from a 0x40-byte spec: hit object (120 hp), its move routine from the table at 8C0E16A4, its model nodes; returns it

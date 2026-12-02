@@ -1,0 +1,1 @@
+8C0CB290	fig8_core_update	func	the figure-eight core's update (see fig8_core_update.c): sets up, waits for the stage section 2 and starts the 60 s boss timer, flies in, spins, rings of bolts, the burst and arms phases, then the timed fight with homing-shot rings while its hit points are 0xFFFF; at the end the music fades, it rises, and rings of bullets close the fight

@@ -1,0 +1,7 @@
+8C0939E4	lbeam_make	func	(scale, a, kind, c, d, e, f, g): a body's task (0x138 bytes, list 4; update 8C0935E4, draw 8C092E5C)
+8C093B60	lbeam_make_full	func	lbeam_make at scale 1.0 (its byte 0 and last byte 0x3C)
+8C093B88	lbeam_make_half	func	lbeam_make at scale 0.5 (its byte 0 and last byte 0x3C)
+8C093BB4	part_init	func	(make, work, src, p4, p5, p6): a part set up from src (place, numbers; the sprite 0x35 or 0x36 by src's byte 0x38); make 0: obj_make (hp p4, power 1, parts p5, p6), 1: obj_init
+8C093C3C	part_make	func	part_init with make 0 (obj_make)
+8C093C5C	part_setup	func	part_init with make 1 (obj_init)
+8C093C7C	part_move	func	a part moves by its speed: x, y, z up by the speeds (+0x10, +0x14, +0x18)

@@ -1,0 +1,1 @@
+8C0AD754	satellite_place	func	a satellite's place: its parent's place (x, y, z), then moved on a circle of the parent's radius (+0x20), the angle being motion << 14 plus the parent's angle (+0x18)

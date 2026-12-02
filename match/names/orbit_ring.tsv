@@ -1,0 +1,5 @@
+8C0969BC	orbit_ring_update	func	an orbiting ring's update (task on list 4, work 0x40): turns in, goes to its end, waits, climbs or drops; ends off the field
+8C096C54	orbit_ring_create	func	makes an orbiting ring (task orbit_ring_update, work 0x40, list 4) from its start and end, and its twelve spokes
+8C096E34	orbit_ring_spoke_make	func	makes a spoke of a ring (an object from FUN_8c09419c) at its angle and slot, and places it
+8C096DC0	orbit_ring_spoke_update	func	a ring spoke's update: while its ring is alive, places it again and keeps how far it moved; 1 when the ring has ended
+8C096D48	orbit_ring_spoke_place	func	puts a ring spoke on its ring: round the centre at the radius and the angle, height flattened by 1.3

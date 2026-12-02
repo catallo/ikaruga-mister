@@ -1,0 +1,4 @@
+8C0BEC48	wheel_pellet_near_ship	func	a point within 7.5 of a ship in play (play_mode bit 0: ship 0, bit 1: ship 1), distance squared under 56.25
+8C0BECC0	wheel_pellet_draw	func	an pellet's draw: in view (|x| 30, |y| 40) at its place, depth with the 5e-5 flicker, its sprite; in the hit list (side 4) when a ship is near and the flicker is clear
+8C0BEE04	wheel_pellet_update	func	an pellet's update: ends past the view's edge (its margin), when its hp is 0 (absorbed: a puff), or in an area or stage flag 2 (debris); else moves by its speed and its frame counts 0 to 3
+8C0BEF14	wheel_pellet_make	func	makes an pellet for a parent (task update wheel_pellet_update, draw wheel_pellet_draw, list 4, work 0x78): place, speed by angle and length (fr4), hit object, sprite 0x10404

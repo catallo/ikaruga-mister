@@ -1,0 +1,8 @@
+# address	name	kind	comment   (match/src/padrep.c: the pads' buttons repeated while held, for the menus)
+8C07FD70	pad_repeat_update	func	(player): pad_repeat[player]: each of 11 buttons held fires on its first frame, then from the 15th every other frame
+8C07FE10	pad_repeat_frame	func	pad_repeat_update for both players (the menus call it each frame)
+8C07FE28	pad_repeat_init	func	(x): pad_repeat_unk = x; every button's count to 0
+8C0DDD84	pad_repeat_bits	data	Uint32[11]: the buttons: up, down, left, right, Start, B1, B2, B3, 0x400, 0x200, 0x100
+8C1E7CCC	pad_repeat_unk	data	Uint8: pad_repeat_init's argument (not read by the routines here)
+8C1E7CD0	pad_repeat_count	data	Uint8[2][11]: frames each player's buttons have been held (15, 14 alternate while held)
+8C1E7D0C	pad_repeat	data	Uint32[2]: each player's buttons that fire this frame

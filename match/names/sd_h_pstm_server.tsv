@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C062398	sdPstmServer	func	the PCM stream ports' server each frame: the sound memory's part for each started port, then each slot's volume, pan and pitch stepped to their targets, the driver sent the top byte when it changes

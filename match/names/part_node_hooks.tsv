@@ -1,0 +1,14 @@
+# address	name	kind	comment
+8C0B8244	stage4_part_hook_mat_2f4	func	a stage 4 part's node hook when its gun 0 is turned off: njGetMatrix of the part's matrix at +0x2F4
+8C0B8258	stage4_part_hook_mat_334	func	a stage 4 part's node hook when its gun 1 is turned off: njGetMatrix of the part's matrix at +0x334
+8C0B8298	boss_core_hook_mat_0f4	func	the boss core's node hook: njGetMatrix of the matrix at +0xF4
+8C0B82A8	boss_core_hook_mat_134	func	the boss core's node hook: njGetMatrix of the matrix at +0x134
+8C0B82BC	boss_core_hook_mat_174	func	the boss core's node hook: njGetMatrix of the matrix at +0x174
+8C0B82D0	boss_core_hook_mat_1b4	func	the boss core's node hook: njGetMatrix of the matrix at +0x1B4
+8C0B82E4	boss_core_hook_mat_1f4	func	the boss core's node hook: njGetMatrix of the matrix at +0x1F4
+8C0B82F8	boss_core_hook_mat_234	func	the boss core's node hook: njGetMatrix of the matrix at +0x234
+8C0B830C	boss_core_hook_mat_274	func	the boss core's node hook: njGetMatrix of the matrix at +0x274
+8C0B8320	boss_core_hook_mat_2b4	func	the boss core's node hook: njGetMatrix of the matrix at +0x2B4
+8C0B8334	boss_core_hook_translate_y	func	the boss core's node hook: the current matrix moved by the core's y (+0x378)
+8C0B834C	boss_core_hook_translate_z	func	the boss core's node hook: the current matrix moved by the core's z (+0x37C)
+8C0B8364	boss_core_hook_translate_neg_z	func	the boss core's node hook: the current matrix moved by minus the core's z (+0x37C)

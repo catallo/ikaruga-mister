@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C0BCB78	stage4_arm_burst	func	an arm's burst at its end: its velocity x turned about, kill_burst (speed 1.5, 0xC2, mask 0xFFFF) at its place, a sound 0x10B
+8C0BCBC8	stage4_arm_init	func	an arm's start values (its node tree's hook): its turn about Y (its angle plus 0x8000), its aim point by point_to_field of 8C0F6A8C, z zero
+8C0BCC18	stage4_arm_draw	func	an arm's draw: at its part's limit it bursts and ends; else its model 0x20007 in the part's matrix at its length along x, its place from 8C0F6A98, hit list 3 while active
+8C0BCD44	stage4_arm_update	func	an arm's update (task stage4_arm_make, list 3, work 0x88): stage event; hit points out: a burst and its end; else its length, the part's limit, active by 5 to 49, aim and wisp and piece shots by its timer
+8C0BCEF8	stage4_arm_make	func	makes an arm for a part (side 0 or 1: team 0x35 or 0x36; flag: which way it grows): task stage4_arm_update and stage4_arm_draw, list 3, work 0x88; node tree 0x20007; hit object hp 8

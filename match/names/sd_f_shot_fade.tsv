@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C063A58	sdShotSetPan	func	sets a one-shot port's pan at once or faded over a time: the record's level (<< 8), sent to the driver
+8C063B70	sdShotSetVol	func	sets a one-shot port's volume at once or faded over a time: the record's level (<< 8), sent to the driver

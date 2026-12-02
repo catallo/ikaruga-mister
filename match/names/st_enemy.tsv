@@ -1,0 +1,8 @@
+# address	name	kind	comment
+8C0D4608	st_enemy_update	func	an enemy (ST_OBJ00): its stage event; started, killed (kill_fx 0xC2, two bullets when motion 1, sound 0xC); else its kind updates, its motion, gun, follow when fired
+8C0D4528	st_enemy_draw	func	an enemy's draw: model at its place (z less the camera distance), angles, obj_model_draw_motion (bank 4), the mirror flag, model_draw 0x40001, hit list when not done
+8C0D4908	st_enemy_create	func	makes an enemy from a stage record (task st_enemy_update, st_enemy_draw, list 3, work 0x94 + extra; part_make with tables 8C116E54, 8C116E5C)
+8C116E40	st_enemy_vec	data	float[3] 0, 2.3, 0: the vector the gun and place are worked out from
+8C116E4C	st_enemy_scale	data	float[2] 0.75, 0.75: the follow's scale
+8C116E54	st_enemy_tab_a	data	the first table of part_make (two words: 128, 20000)
+8C116E5C	st_enemy_tab_b	data	the second table of part_make (two words: 128, 40000)

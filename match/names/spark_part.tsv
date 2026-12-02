@@ -1,0 +1,6 @@
+8C0A8C5C	part_b_turned_draw	func	a turned shot's draw: its matrix pushed, turned about Z by -90 degrees, its family B part's draw, popped
+8C0A8CAC	part_b_shot_make	func	makes a turned shot from its record (a family B part, step 8C0A8B1C, room 0x30: its place, speed, angles), put on its orbit at 0.75; velocity 0
+8C0A8F80	spark_step	func	a spark's step (not in functions.tsv: the label 8C0A8F80): moves on; holds 75 frames, slows (x0.8) 240 frames, then pulls to the middle; ends when culled
+8C0A9050	spark_make	func	makes a spark from (x, y), its sideways speed and flags (family B part from an init record, room 2, step spark_step, falling at 0.1 unless flag 0x80)
+8C0A90E4	spark_side_make	func	a spark at one of four sides (x -34, 34, -40, 40) with its speed toward the middle (0.1875) at height y
+8C0A9144	spark_rec_make	func	a spark from an init record: x, y, speed at 0, 4, 0x18 and flags at 0x38 (not in functions.tsv: entered from its own code)

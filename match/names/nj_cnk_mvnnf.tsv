@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_mvnnf.c: the multi-light Easy weighted vertex lists)
+8C03F29C	njCnkEasyMultiVertexVNNF	func	(f4..f7, list, head, screen): weighted vertices blended into 32-byte buffer entries by the chunk's flags; the last part lights them
+8C03F460	njCnkEasyMultiVertexVNNFDepthQueue	func	as VNNF, the last part's fourth word the depth queue's fade

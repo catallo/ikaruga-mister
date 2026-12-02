@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0B8554	stage4_part_update	func	stage 4's part's update: 21 states (come in turning, start its pieces, open, make its arms, motion, move out and back with the stage, turn with a stepped rate, end in blasts), then its turn less 16 below state 4 and its motion step

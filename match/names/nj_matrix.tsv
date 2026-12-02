@@ -1,0 +1,20 @@
+# address	name	kind	comment   (match/src/nj_matrix.c: Ninja's matrix routines: the XMTRX, the matrices in memory, the matrix stack)
+8C0577CC	njInitMatrix	func	(pBuf, nSize): the matrix stack from pBuf (32-byte aligned, nSize slots of 64 bytes); the unit matrix in the base slot
+8C05D20C	njUnitMatrix	func	(m): the unit matrix into m, or into the current matrix when m is NULL
+8C05777C	njGetMatrix	func	(m): the current matrix into m
+8C05AC4C	njSetMatrix	func	(md, ms): ms into md, or into the current matrix when md is NULL
+8C05A460	njPushMatrixEx	func	(): pushes the current matrix on the stack; 1, or 0 when the stack is full
+8C05A2DC	njPopMatrixEx	func	(): pops the stack into the current matrix; 1, or 0 when the stack is empty
+8C05AB6C	njScale	func	(m, sx, sy, sz): the columns of m scaled, or of the current matrix
+8C05AC0C	njScaleEx	func	(v): the current matrix scaled by the vector
+8C05D18C	njTranslate	func	(m, x, y, z): the translation column of m, or of the current matrix
+8C05D1F4	njTranslateEx	func	(v): the current matrix translated by the vector
+8C05A9A0	njRotateX	func	(m, ang): rotation about X, of m or of the current matrix
+8C05AA34	njRotateY	func	(m, ang): rotation about Y
+8C05AAD0	njRotateZ	func	(m, ang): rotation about Z
+8C05A908	njRotateEx	func	(ang, lv): the current matrix rotated by the three angles, in the order Y X Z when lv > 0, else Z Y X
+8C03C5E4	njCalcPointEx	func	(ps, pd): the point transformed by the current matrix
+8C05D278	njUnitRotPortion	func	(m): the rotation part (3x3 corner) of m set to the unit matrix, or of the current matrix when m is NULL
+8C05A30C	njPostMultiMatrix	func	(md, ms): md times ms, or the current matrix times ms when md is NULL (the XMTRX is then the product; else it is kept)
+8C05A498	njQuaternionEx	func	(qua): the current matrix times the quaternion's rotation in columns 0 to 2
+8C05A53C	njQuaternionEx2	func	(re, im): njQuaternionEx with the w and the vector part given apart

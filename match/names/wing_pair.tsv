@@ -1,0 +1,8 @@
+# address	name	kind	comment
+8C0A5748	wing_pair_draw	func	the pair's task draw: with the path, each ship's matrix at its place and heading; its model when the ship is in (state 2 or less) and not hidden
+8C0A58E4	wing_pair_wave_a	func	a charge wave at a place and angles (wave_create, 31 segments, translated, colour in the sprite); returns it
+8C0A5994	wing_pair_wave_b	func	a burst wave at a place and angles (wave_create, 31 segments, growing, alpha steps down from frame 50)
+8C0A5A58	wing_pair_ship_apply	func	ship i (when on) takes the pair's place, move speed 0.5, charge_create; its input cleared and flags0 bits cleared
+8C0A5B18	wing_pair_frame	func	ship i's frame in the pair: flares' states up at the table's frame -7; charge wave at +1; burst at +25, sound 0x10C, flares up
+8C0A5CD0	wing_pair_start	func	ship i's start (when on): place and angles from the ship, goal from the table by colour, velocity (z from the table)
+8C0A5DE4	wing_pair_follow	func	ship i follows its ship while it moves (speed falls 0.025 a frame); two flares at its matrix at the table's frame

@@ -1,0 +1,27 @@
+# library variables the port's own library names that the test program's image does not have (it links none of the
+# model and motion routines): a place for each in the RAM above the test program's heap (which ends at 8D000000), so
+# the same own/*.c links for the test program (the Makefile's IKA_PROG=test appends these to its names)
+8DF00000	nj_param	data	not in the test program: a place above its heap
+8DF01000	nj_cnk_simple_diffuse	data	not in the test program: a place above its heap
+8DF02000	_nj_lcolor_easy	data	not in the test program: a place above its heap
+8DF03000	nj_motion_cur	data	not in the test program: a place above its heap
+8DF04000	_nj_lcolor_simple	data	not in the test program: a place above its heap
+8DF05000	_nj_flat_model_flag_	data	not in the test program: a place above its heap
+8DF06000	nj_cnk_simple_specular	data	not in the test program: a place above its heap
+8DF07000	atans_k	data	not in the test program: a place above its heap
+8DF07100	atans_c	data	not in the test program: a place above its heap
+8DF07200	_QUOPAIS	data	not in the test program: a place above its heap
+8DF07210	_PAIS	data	not in the test program: a place above its heap
+8DF07220	_NPAIS	data	not in the test program: a place above its heap
+8DF07230	_HLFPAIS	data	not in the test program: a place above its heap
+8DF07240	_NQUOTS	data	not in the test program: a place above its heap
+8DF07250	_NIFZEROS	data	not in the test program: a place above its heap
+8DF07260	_NHALFS	data	not in the test program: a place above its heap
+8DF08000	nj_cnk_motion	data	not in the test program: a place above its heap
+8DF09000	nj_camera_up	data	not in the test program: a place above its heap
+8DF0A000	_nj_frame_size_h	data	not paired by the shared routines: a place above its heap
+8DF0A010	_nj_frame_size_w	data	not paired by the shared routines: a place above its heap
+8DF0A020	_nj_frame_mode_	data	not paired by the shared routines: a place above its heap
+8DF0A030	nj_frame_bpp	data	not paired by the shared routines: a place above its heap
+8DF0A040	_nj_uv_scroll_u_	data	not paired by the shared routines: a place above its heap
+8DF0A050	_nj_uv_scroll_v_	data	not paired by the shared routines: a place above its heap

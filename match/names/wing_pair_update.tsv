@@ -1,0 +1,1 @@
+8C0A602C	wing_pair_update	func	the wing pair task's update (made by shot_task_start, draw wing_pair_draw, work 0x15C, list 2): 5 states (the ships take the pair's places, fly it in, charge, speed up) and a 6-step script of camera tweens by mode; ends at state 4 with mode 6; then its draw-side wave points

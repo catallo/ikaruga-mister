@@ -1,0 +1,4 @@
+# address	name	kind	comment   (match/src/spark_rise.c: the rising sparks)
+8C0C281C	spark_rise_make	func	a rising spark made at a place with a size and kind (task list 3, work 0x28)
+8C0C2748	spark_rise_step	func	a rising spark's update: scale down and alpha up, then spin and fade out and end
+8C0C265C	spark_rise_draw	func	a rising spark's draw: two sprites at its place

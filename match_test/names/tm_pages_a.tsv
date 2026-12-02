@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C04DBD4	tm_page_load	func	the page's text and numbers loaded from its page set
+8C04DD50	tm_pad_bits	func	the bits of a pad from its text cells, into its work (held, pressed, released)
+8C04DE4C	tm_input_update	func	the page loaded, the pads read, and the two input lines set with their edges
+8C04DFAC	tm_time_dhms	func	time in seconds drawn as days, hours, minutes, seconds (or OVERFLOW)
+8C04E080	tm_time_hms	func	time in seconds drawn as hours, minutes, seconds (or OVERFLOW)
+8C04E140	tm_time_ms	func	time in seconds drawn as minutes and seconds (or OVERFLOW)

@@ -1,0 +1,4 @@
+8C0B0530	zap_part_make	func	makes a part from a stage spec (task list 3, work 0x7C, update 8C0B03D0, draw 8C0B0330); its extra is the spec pointer at +0x18
+8C0B0670	zap_fade_make	func	makes a family B fade part (step 8C0B05BC, flag 4, speed down by the frame time)
+8C0B06C8	zap_sway_step	func	a sway part's step: waits its count, then sways its x by a cosine and falls
+8C0B0780	zap_sway_make	func	makes a family B sway part from a stage spec (extra 20 bytes: count, amp, centre, speed, angle)

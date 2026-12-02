@@ -1,0 +1,3 @@
+8C08C228	fx44_draw_near	func	the 0x44 effect task's draw (its update 8C08C36C): sprite near at dz (z), its alpha in draw_color_a
+8C08C2A0	fx44_draw_z	func	the 0x44 effect task's draw at depth z: its sprite, its alpha in draw_color_a
+8C08C318	fx44_draw_here	func	the 0x44 effect task's draw at the place its matrix has (njTranslateEx from +0x20): its sprite

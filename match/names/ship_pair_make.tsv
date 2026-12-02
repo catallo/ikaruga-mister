@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C0B72B0	ship_pair_create	func	the pair of ships' opening task (list 2, update FUN_8c0b6d64, draw wing_alt_draw): sides from play_mode or the scores; ships off the input; play_players_q 3
+8C0B797C	ship_pair_rise_create	func	the rise task (update ship_pair_rise): as ship_pair_create, with no burst bytes cleared

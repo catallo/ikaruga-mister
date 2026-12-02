@@ -1,0 +1,3 @@
+8C08E6C4	wave_ring_in	func	a wave ring at a place (63 segments): the inner radius starts at size and falls by size / 24 a frame, the outer is size
+8C08E780	wave_ring_out	func	a wave ring at a place (63 segments): inner radius 0, outer size, both growing by size * 4 / 75 a frame; fades from frame 60
+8C08E840	ring_task_draw	func	the draw of the 0x7C-byte task (update 8C08E998, list 4): in its matrix, two sprites (phases 0 and 1) or a big one and one of scale 12

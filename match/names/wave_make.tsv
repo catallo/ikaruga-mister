@@ -1,0 +1,2 @@
+8C0CD658	wave_flash_make	func	makes a flash wave of 31 segments at a place and turn (WaveSpec: scale 0.925, radius 20 shrinking, alpha 0 rising by 10 from the start, bank in the sprite) by wave_create
+8C0CD710	wave_fade_make	func	makes a fade wave of 31 segments (WaveSpec: radius 20 growing, texture v 0.5, alpha 255 going out by 8 after 50 frames) by wave_create

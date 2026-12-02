@@ -1,0 +1,12 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_penv.c: the Simple environment polygon strips)
+8C04A5A4	njCnkSimplePolygonD8Env	func	(strips, vbuf, flags, out): the facing triangles of an environment polygon chunk, colour word as it is
+8C04A7C4	njCnkSimplePolygonD8EnvClip	func	as D8Env with the near clip
+8C04ABF0	njCnkSimplePolygonD8EnvDbClip	func	as D8EnvDb with the near clip
+8C04BBE4	njCnkSimplePolygonEnv	func	(ambient, strips, vbuf, flags, out): the facing triangles, lit; uv scroll when nj_flags bit 17, else the underscore routine
+8C04BE48	njCnkSimplePolygonEnvNoScroll	func	(Sega's _njCnkSimplePolygonEnv; difftest skips an underscore) Env without the uv scroll
+8C04C034	njCnkSimplePolygonEnvClip	func	Env with the near clip
+8C04C340	njCnkSimplePolygonEnvClipNoScroll	func	EnvClip without the uv scroll
+8C04C5AC	njCnkSimplePolygonEnvDb	func	both faces, the back ones lit the other way
+8C04C930	njCnkSimplePolygonEnvDbNoScroll	func	EnvDb without the uv scroll
+8C04CBF4	njCnkSimplePolygonEnvDbClip	func	EnvDb with the near clip
+8C04D294	njCnkSimplePolygonEnvDbClipNoScroll	func	EnvDbClip without the uv scroll

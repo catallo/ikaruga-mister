@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C05DC84	sdDrvFinish	func	finishes the sound driver: the queue and the check, every sound stopped, the SEGA host command and its answer, then the driver flag cleared
+8C12E350	sd_fin_cmd	data	the finish host command (sdDrvFinish): the word 0x8F, then the bytes S E G A at +6 (10 bytes)

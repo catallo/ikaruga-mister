@@ -1,0 +1,7 @@
+8C0BA074	wheel_glow_draw	func	a glow's draw: its size times scale and rand, in each of the wheel's 16 matrices a sprite (flags 0x84/0x87 by parity), alpha in draw_color_a
+8C0BA14C	wheel_glow_update	func	a glow's update: alpha up by 5 and size by 0.0125 until the wheel's flag 6; then fades (alpha down 20, size 0.95) and ends (clears the wheel's 0x3B1)
+8C0BA1F4	wheel_glow_make	func	makes a wheel glow (task wheel_glow_update / wheel_glow_draw, list 4, work 0x14): the wheel, the sprite, the scale
+8C0BA244	wheel_sparks	func	the wheel's sparks every other frame (g_frame_run bit 0 clear): 16 spins round its matrices, flags 2 and 0 by parity
+8C0BA300	wheel_pieces	func	the wheel's 16 pieces (piece_spawn kind 4 or 7 by parity) from its places at +0x78 plus 12 a piece
+8C0BA350	wheel_watch_update	func	the watch (list 3, work 4 bytes: the wheel): ends when the wheel's phase (its byte 5) is above 7
+8C0BA370	wheel_watch_make	func	makes the watch for a wheel (task wheel_watch_update, list 3, work 4): returns its work

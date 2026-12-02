@@ -1,0 +1,1 @@
+8C0A7D18	part_vel_polar	func	(part, speed): the part's velocity set to polar_point of the speed and its heading (rot_y), through the pushed matrix

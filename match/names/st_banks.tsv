@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C0D40B0	st_load_bg00	func	(async): the ST_BG00 bank (8) by name, bank_load_ex with its table at 8C1171A0
+8C0D40C8	st_load_obj00	func	(async): the ST_OBJ00 bank (4) by name, bank_load_ex with its table at 8C116F14

@@ -1,0 +1,4 @@
+8C096458	ring_part_burst	func	the ring object's update while it waits: flies to the ring's place, shoots wisps, pieces and bolts, then climbs away (ring_part.c)
+8C096944	ring_part_init	func	an object that carries a ring: its state 0, its update (ring_part_burst), two orbits of its kind, its count 0x60 or 0x120
+8C096EC8	ring_part_beam	func	the ring object's update while its ring runs: flies to the ring's place, makes a long beam and sounds, then climbs (ring_part.c)
+8C097168	ring_part_start	func	starts the ring of an object: state 1, its update ring_part_beam, and an orbit ring from (25, 0, -60) to 0, kept at +0x1BC

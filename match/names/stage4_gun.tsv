@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0BC204	stage4_gun_draw	func	a gun of stage 4 part: its model 0x20005 in the part's matrix for its index, its hit object in list 3 in the part's mode 2
+8C0BC2E0	stage4_gun_update	func	a gun's update (task stage4_gun_make, list 3, work 0x8C): stage event; the part ending ends it; hit points out: a burst and its part's draw flag; else by the part's mode: 1 motion, aim and bolt bursts; 2 turns and motion
+8C0BC660	stage4_gun_make	func	makes a gun for a part (side 0 or 1: team 0x35 or 0x36; index 0 or 1): task stage4_gun_update, stage4_gun_draw, 0x8C, list 3; node tree 0x20005; hit object hp 120

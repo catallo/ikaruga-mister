@@ -1,0 +1,10 @@
+# address	name	kind	comment   (match/src/nla_credit.c: the NAOMI library's credit settings and credit data)
+8C0725A0	nla_credit_conf_pack	func	(conf *, dst *): the settings as 11 EEPROM bytes (MaxCredit, cabinet<<4|chute, CoinSetting, CreditRate, CoinRate x2, BonusAdd, 4 sequence bytes)
+8C0725EE	nla_credit_conf_unpack	func	(src *, conf *, dip): the settings from the EEPROM's bytes, MaxCredit from the DIP table (8C0D7B50); checked by the boot ROM service (FUN_8c071150); returns its answer
+8C072714	nlaCreditConfForce	func	(max, cabi, type, num, coinrate1, coinrate2, bonusadd, creditrate, start, conti): sets the credit settings by hand (num 27: the rates given; else the coin setting's rates), checks them, writes the EEPROM, restarts the credit service; 0 when right
+8C073244	nlaGetCreditData	func	(info *): the credit data for the game: 4 chutes x (Credit, Remain, BaseRate, Status) bytes from 8C13BEB4, and CoinFlag, ChuteType, Chute, Sequence[8] from the settings (8C13BD94)
+8C0732AA	nlaGetCreditDataP	func	(info *): the same as nlaGetCreditData (Sega's second name for it)
+8C13BD94	DAT_8c13bd94	data	NLA_CREDIT_CONF (0x44 bytes): the credit settings nlaCreditConfForce keeps
+8C13BEB4	DAT_8c13beb4	data	16 bytes: the four chutes' credit state (Credit, Remain, BaseRate, Status), the library's
+8C13BB34	DAT_8c13bb34	data	Uint8 *: where the EEPROM's credit bytes are packed (the buffer pointer)
+8C0D7B50	DAT_8c0d7b50	data	ROM: Sint32[8], the MaxCredit for each DIP setting (indexed by the DIP setting)

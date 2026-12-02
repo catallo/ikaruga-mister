@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C061FA4	sdPstmPlay	func	a stream starts: its note and fine tune, mode and frequency kept, the play command 0x21 for each slot
+8C0621A0	sdPstmCalcHzToBaseNote	func	a frequency as a base note and a fine tune (the log2 of 1411200 / hz, times 3072)
+8C12E4E8	sd_pstm_cmd_play	data	the host command sdPstmPlay queues: 0x21 and the slot's bytes (20 bytes)

@@ -1,0 +1,9 @@
+8C0A1EE0	boss2_node0_before	func	node 0's before: njGetMatrix into the work's +0x3A8
+8C0A1EC0	boss2_node1_before	func	node 1's before: njScale (0, 1, 1, 0)
+8C0A1ED0	boss2_node2_before	func	node 2's before: njScale (0, 1, 1, 0), as node 1
+8C0A19E0	boss2_node5_before	func	node 5's before: njGetMatrix into +0x4E8
+8C0A1CAC	boss2_node6_before	func	node 6's before: njGetMatrix into +0x468
+8C0A1DD4	boss2_node7_before	func	node 7's before: njGetMatrix into +0x4A8
+8C0A1B0C	boss2_node8_before	func	node 8's before: njGetMatrix into +0x528
+8C0A1E98	boss2_hit_a	func	the first part's hit routine: njGetMatrix into +0x3E8
+8C0A1EAC	boss2_hit_b	func	the second part's hit routine: njGetMatrix into +0x428

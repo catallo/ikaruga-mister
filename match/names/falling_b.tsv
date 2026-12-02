@@ -1,0 +1,2 @@
+8C0B1DCC	falling_b_make	func	makes a falling family B part from a record: speed down the frame's time, sideways by the record's drift, moved back by its speed across
+8C0B1D90	falling_b_step	func	a falling part's step: ends once below 0 with its culled byte set; else moves by its velocity

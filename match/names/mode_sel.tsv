@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C0D1568	mode_sel_bank	func	(async): the mode select's bank MDSEL (bank 2) by name, bank_load_ex
+8C0D1580	mode05_modesel	func	scene 5, the mode select: SFX_MDSEL.BIN (sound bank 1), the bank, the camera, set-up, the task (0x24) with its state, fade up 30 frames, sound 0x100
+8C0D0DD8	mode_sel_pick	func	(w): the cursor (+0x16) to DAT_8c174e14 and DAT_8c174e18; sound 0x106
+8C0D0DFC	mode_sel_cursor	func	(w, pad): pad bit 0x10 moves the cursor back (not at 0), 0x20 forward (below 2); the arrow lit, timer 30, the option's sound
+8C114D80	mode_sel_snd	data	the three options' sounds (0x101, 0x102, 0x103), by cursor

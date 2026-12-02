@@ -1,0 +1,8 @@
+# address	name	kind	comment
+8C08A234	obj_bounds	func	an object part's bounds: the parts' count, the centre (the mean of the kind 1 points), the radius
+8C08A394	obj_init	func	an object's set-up: team, hit points (and maximum), power, its two bounds of parts (fitted); no record yet
+8C08A3E8	obj_make	func	obj_init, and a hit record taken in the work (hit_new)
+8C08A424	obj_part_places	func	the places of a bounds' parts: kind 0 at the origin turned, kind 1 its point turned; each with its radius
+8C08A4B0	obj_in_view	func	is a sphere (x, y, z, radius) in the camera's view: its z (plus the camera's distance), x and y within radius + 27.5 / 37.5
+8C08A528	obj_places	func	a bounds' places for a hit node: the centre's and the first part's; 0 when none in view (kind bit 0x100 skips the test)
+8C089D2C	obj_draw_parts	func	draws n parts at the current matrix: each turned (Y, X, Z in degrees), scaled, its model drawn (flags 0)

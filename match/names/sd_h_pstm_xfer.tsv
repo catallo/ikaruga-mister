@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C062C70	sdPstmTransferWaveData	func	a wave data block sent to a PCM stream port's slot: its place in the sound memory's bank, the position moved on, the bank wrapped when full
+8C062E32	sd_pstm_xfer_real_cb	func	the transfer's real use callback: the memory block's user set callback and argument become its real use callback, which runs

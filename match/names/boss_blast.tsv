@@ -1,0 +1,2 @@
+8C08E998	boss_blast_update	func	a boss death blast's update (task on list 4, work 0x7C): 180 frames of turning sprites and two glows (red flash at 113, white at 180), then the burst of sparks and rings for 60 frames, then 90 frames and it ends
+8C08EE58	boss_blast_create	func	(owner, matrix, scale): makes a boss death blast (task boss_blast_update/8C08E840, work 0x7C, list 4, level 0x81) at the matrix

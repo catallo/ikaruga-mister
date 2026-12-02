@@ -1,0 +1,6 @@
+8C0A81EC	part_b_spin_make	func	(record): makes a family B part spinning (step 8C0A8064) at speed 0.75 along its heading, extra room zeroed
+8C0A8390	ship_burst_make	func	a stage event's routine (stage 2 table at 8C0E8B00, due at 5200): makes a ship burst (task ship_burst_update, list 3, work 0x4C) with its side 0, team 0, interval 20; returns it, or 0
+8C0A8518	part_c_flight_make	func	(record): makes a family C part flying at the record's speed (+0x18) along its heading; extra: kind (+0x39), floats +0x1C and +0x18
+8C0A8578	part_b_fall_step	func	a falling part's step: waits 120 frames, slows (x0.95) until timer 360, then drifts sideways by 0.0125 a frame by its kind
+8C0A8628	part_b_fall_make	func	(record): makes a family B part falling at the record's speed (-(+0x18)), step part_b_fall_step; extra: kind (+0x39), timer 0
+8C0A8244	ship_burst_update	func	a ship burst task (work 0x4C, list 3): every 20 frames two parts at the ship (ship_part_make), the sides and teams flipping; task_end once the stage position is past 10100

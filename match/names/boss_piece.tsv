@@ -1,0 +1,3 @@
+8C0BE954	boss_piece_draw	func	a boss piece's draw: its sprite at its place less the camera distance, its id (base plus frame), scale and angle; its hit object on list 4
+8C0BE9FC	boss_piece_update	func	a boss piece's update (task list 4): ends past the playfield or on its hit points or a hit in an area; else moves and animates
+8C0BEB30	boss_piece_make	func	makes a boss piece (task boss_piece_update, boss_piece_draw, list 4, work 0x74) at a point, flying at a speed on an angle

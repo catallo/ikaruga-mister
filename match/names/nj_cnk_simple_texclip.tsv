@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_texclip.c: the Simple chunk model's textured strips with the near clip)
+8C04E89C	njCnkSimpleTextureClip	func	(ambient, scale, strips, vbuf, flags, out): as Texture, near triangles cut by TextureNearClip
+8C04ECE0	njCnkSimpleTextureD8Clip	func	(scale, strips, vbuf, flags, out): as TextureD8, near triangles cut by TextureD8NearClip
+8C04F114	njCnkSimpleTextureD8DbClip	func	(scale, strips, vbuf, flags, out): as TextureD8Db, near triangles cut by TextureD8DbNearClip
+8C051B0C	njCnkSimpleTextureDbClip	func	(ambient, scale, strips, vbuf, flags, out): as TextureDb, near triangles cut by TextureDbNearClip

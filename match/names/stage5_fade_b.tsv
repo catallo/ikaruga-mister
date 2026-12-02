@@ -1,0 +1,4 @@
+# address	name	kind	comment   (match/src/stage5_fade_b.c: stage 5's fog and light fades)
+8C0C2430	stage5_fog_b	func	the fog faded to 70, 110, 150, -100, -450 over 360 frames (its entry sets fr1 and falls into 8C0C2434: that body is run by this test)
+8C0C2494	stage5_light_b	func	the light faded to direction 0x8300, 0x7200, colours 1, 1, 1 (multi 1, 0.74, 0.54; ambient colour 0.4, 0.5, 0.6), over 300 frames
+8C0C2534	stage5_fog_c	func	the fog faded to 255, 140, 40, -100, -450 over 2500 frames (its entry sets fr1 and falls into 8C0C2538)

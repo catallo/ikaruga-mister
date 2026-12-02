@@ -1,0 +1,4 @@
+8C08E4A4	follow_draw	func	a follow's draw: its sprite (the track's value) at its place, pushed back by the camera's distance
+8C08E514	follow_update	func	a follow's update: ends with its owner or at its track's end; takes its owner's place; turns its x scale over by chance
+8C08E598	follow_create	func	a follow (task follow_update/follow_draw, work 0x38, list 4) at a place, kind & 3 picks one of the four tracks
+8C0E06F8	follow_tracks	data	the four tracks of sprite ids (0x10700 + n), 4 steps each, held 1 or 2 frames

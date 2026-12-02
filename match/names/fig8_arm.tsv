@@ -1,0 +1,2 @@
+8C0CC214	fig8_arm_update	func	an arm bolt's update: turns about its centre, its radius and angle growing; ends when hit (absorbed, or debris) or the stage stops the bolts, or out of view; its frame up every second tick
+8C0CC0C0	fig8_arm_draw	func	an arm bolt's draw: its sprite (its id and frame) at its place, blinking under radius 12.5 by the side's parity, and its hit object listed

@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C063760	sdShotResetPrm	func	resets a one-shot port's parameters: host command 0x1E, then the defaults when it is queued
+8C0637C4	sdShotSetDefaultPrm	func	sets a one-shot port's parameters to the defaults (three blocks of 32 bytes at +4, +0x24, +0x44)

@@ -1,0 +1,3 @@
+8C03C588	njCalcPoint	func	(m, ps, pd): the point ps (w 1) through m (or the current matrix when m is NULL) into pd
+8C03C664	njCalcVector	func	(m, vs, vd): the direction vs (w 0) through m (or the current matrix) into vd
+8C0577A8	njGetTranslation	func	(m, p): the translation (column 3) of m, or of the current matrix when m is NULL, into p

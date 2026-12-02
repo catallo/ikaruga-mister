@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/sb_teardown.c: the run-time's destructor chain and static initialisers)
+8C078010	sb_destroy_global_chain	func	the global destructor chain: each registered routine is taken off (the head first), then called with its argument and -1
+8C078040	sb_static_initializers	func	(): CodeWarrior's __call_static_initializers: the static initialisers' table, from its start to its end (the same address here: none)
+8C14B5A4	sb_dtor_chain	data	the registered destructors' chain head (SB_DTOR *): each node is next, routine, argument
+8C117208	sb_static_init_table	data	the static initialisers' table of routines (empty: its start and end are this address)

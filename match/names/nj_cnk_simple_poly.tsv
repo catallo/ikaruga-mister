@@ -1,0 +1,7 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_poly.c: the Simple polygon strips)
+8C049754	njCnkSimplePolygon	func	(ambient, strips, vbuf, flags, out): the facing triangles of a plain strip chunk as store-queue blocks; returns the next block
+8C049904	njCnkSimplePolygonClip	func	(ambient, strips, vbuf, flags, out): as njCnkSimplePolygon; triangles not all in front go through the near clip
+8C049B18	njCnkSimplePolygonD8	func	(strips, vbuf, flags, out): the facing triangles of a coloured polygon strip chunk as store-queue blocks
+8C049ED4	njCnkSimplePolygonD8Db	func	(strips, vbuf, flags, out): the double-sided strips (nothing culled)
+8C049FD0	njCnkSimplePolygonD8DbClip	func	(strips, vbuf, flags, out): as D8Db, triangles with a vertex not in front end the strip and the cut ones go through the near clip
+8C04AA80	njCnkSimplePolygonD8EnvDb	func	(strips, vbuf, flags, out): every triangle, colour word as it is, uv from the normal

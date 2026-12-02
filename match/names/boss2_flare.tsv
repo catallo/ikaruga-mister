@@ -1,0 +1,4 @@
+8C0A5344	boss2_flare_draw	func	a flare's draw: its sprite at its place (scaled by its size) and two more by its kind (0x11603/4 or 0x11605/6); draw_color_a alpha
+8C0A5450	boss2_flare_update	func	a flare's update: fades in, holds for 61 frames, fades out and ends; size falls to 1
+8C0A54E0	boss2_flare_create	func	makes a flare (task boss2_flare_update, draw boss2_flare_draw, 0x1C, list 4) of a kind at a point, size 2.0
+8C0A5544	boss2_mix	func	(int)(t * -65000 + (1 - t) * -16384): the value the boss's routine takes from its progress t (fr4)

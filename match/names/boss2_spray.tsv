@@ -1,0 +1,4 @@
+8C0AB940	boss2_spray_update	func	a spray's far piece step: counts frames; every 32 frames in state 1 throws a spray; its height goes down by its speed
+8C0AB8DC	boss2_spray_spawn	func	throws a spray from a counter room's place (part_a of 4 bytes, step boss2_spray_child, its owner kept in its room)
+8C0AB744	boss2_spray_child	func	a spray's step: moves by its velocity; states: speed across to +-0.25, stop, turn the angle to 0x8000, drop speed; ends when culled once at rest
+8C0AB9E8	boss2_spray_make	func	makes a far piece that sprays (boss2_far_make, 0x44 extra) from a spec: its step, speeds and counter room

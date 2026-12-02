@@ -1,0 +1,11 @@
+# address	name	kind	comment   (match/src/nu_texfile.c: Njutil's reads of a file for textures)
+8C07015C	nuTexFopen	func	(filename): opens the file for the texture reads and reads its first block into 0x8C13B2A0; 0, or -1 for no file, an empty one or a failed read
+8C0701D6	nuTexFclose	func	closes the file opened by nuTexFopen (gdFsClose)
+8C0701DE	nuFReadRequestBuffer	func	(sector): makes the block holding the sector the buffer's and starts its read; 0, or -1 for a sector outside the file or a failed read
+8C0702DE	nuFReadRequest	func	(sector, size): starts reading size bytes from the sector straight to the destination, or through the buffer if small or unaligned; 0, or -1
+8C0703A8	nuFReadStatus	func	looks at the GD-ROM during a read and moves the state on (2 requested, 1 reading, 3 done, 4 failed)
+8C070464	nuFReadCheckBuffer	func	(sector): 1 if the sector is in the buffer's block, -1 if not
+8C070486	nuTexFreadReq	func	(buf, size): takes size bytes of the file into buf from the buffer, asking for blocks not there; 1 all taken, 0 waiting, -1 error, 3 reading in the background
+8C070672	nuTexFread	func	(buf, size): nuTexFreadReq until all the bytes are taken (1), or -1
+8C0706A0	nuTexFseek	func	(size, type): moves the position in the file: 0 from the start, 1 from where it is, 2 from the end
+8C0706CC	nuTexFreadAll	func	(filename, buf, size): reads a whole file into buf in one read; 1, or -1 with the error in 8C11EF68 (2 no file, 7 too small, 5 failed)

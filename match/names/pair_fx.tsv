@@ -1,0 +1,5 @@
+8C096188	pair_update	func	the pair's controller update (task on list 3, one byte of work): ends past stage position 2100, or when its byte is 0 (after FUN_8c09915c)
+8C0961D0	pair_create	func	makes the pair's controller (list 3, byte 4) and its two big objects (FUN_8c09744c) from the spec table, each pointing back to it
+8C09623C	pair_model_a	func	the first big object's model draw: model 0x30003, bit 0x10000 when its byte +0xB8 is set
+8C09626C	pair_model_b	func	the second big object's model draw: model 0x30004, bit 0x10000 when its byte +0xB8 is set
+8C09629C	pair_draw	func	a big object's draw: its model by its nodes at its place (and its flash and hit place when the model gives 0), then its four beam sprites while its length is over 0

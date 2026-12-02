@@ -1,0 +1,1 @@
+8C0C04A0	aim_drift_step	func	a part that aims at the ship (state 1 turns half way to the aim for 16 frames, then sets it) and drifts off on that heading, speed up to 1; ends when culled

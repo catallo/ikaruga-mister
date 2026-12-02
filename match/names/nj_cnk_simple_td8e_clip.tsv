@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_td8e_clip.c: the Simple textured D8 environment-mapped strips, clipped)
+8C04FDD8	njCnkSimpleTextureD8EnvClip	func	(strips, vbuf, flags, out): the facing triangles in front as blocks, the others cut by the near clip
+8C050218	njCnkSimpleTextureD8EnvDbClip	func	(strips, vbuf, flags, out): the same, double sided

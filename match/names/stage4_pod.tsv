@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0BC754	stage4_pod_init	func	a pod's start values (its node tree's hook): its turn, its place and its aim point by point_to_field
+8C0BC7C8	stage4_pod_draw	func	a pod of stage 4 part: its model 0x20006 in the part's matrix for its index, its hit object in list 3 in the part's mode 2
+8C0BC890	stage4_pod_update	func	a pod's update (task stage4_pod_create, list 3, work 0x84): stage event; the part ending ends it; hit points out: a burst; else the swing and the wisp shots by its timer

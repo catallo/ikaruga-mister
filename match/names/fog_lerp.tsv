@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C086854	fog_lerp	func	the fog's values at t between two sets (colours as bytes), into the stage state at +0x108
+8C08693C	fog_lerp_update	func	the fog task (list 5): t up by its step; lerp, or the end values and task_end; then fog_range, fog_color, fog_fade_set
+8C086A40	fog_lerp_create	func	a fog change task (work 0x38, list 5) from one set of values to another over frames
+8C086AC8	fog_fade_to	func	the fog from its present values to the given ones over frames

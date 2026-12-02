@@ -1,0 +1,2202 @@
+# routine	the game's against ours, run (tools/difftest.py)
+ConvertUVnum	same on 25 calls
+FUN_8c058d14	same on 25 calls (calls noted, not run)
+FUN_8c05d478	same on 25 calls (calls noted, not run)
+FUN_8c05d774	same on 25 calls (calls noted, not run)
+FUN_8c05eb6c	same on 25 calls
+FUN_8c05ec34	same on 25 calls
+FUN_8c0618b8	same on 25 calls; 1 of 65 instructions never run (8C0618FC), accepted: the size is 0 or more once the checks have passed (a negative one is refused before), so the game's add of 3 to a negative size (8C0618FC) never runs
+FUN_8c0b6d64	same on 73 calls; 2 of 606 instructions never run (8C0B6D8A, 8C0B6D8C), accepted: the signed state is tested for negative only after the unsigned test: never negative there
+absorb_puff_create	same on 25 calls (calls noted, not run)
+absorb_puff_draw	same on 25 calls (calls noted, not run)
+absorb_puff_one	same on 25 calls
+absorb_puff_update	same on 25 calls
+aim_angle	same on 25 calls; 2 of 101 instructions never run (8C094562, 8C094564), accepted: a which above 2 (8C094562, 8C094564) is never passed: every caller gives 0 to 2 (the mode's ship is 2), and the game then reads the which itself as the ship's pointer, a bad address
+aim_at_players	same on 25 calls
+aim_beyond	same on 25 calls
+aim_drift_step	same on 25 calls
+aim_is_second_nearer	same on 25 calls
+aim_lerp	same on 25 calls
+aim_nearest_ship	same on 25 calls
+aim_player_index	same on 25 calls
+aim_turn	same on 25 calls
+aim_turn_to	same on 25 calls
+angle_diff	same on 25 calls
+app_atans	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: returns -0.4715633690357208, ours -0.47156333923339844)
+arc_make	same on 25 calls
+arc_part_step	same on 25 calls
+arc_place	same on 25 calls
+area_add	same on 25 calls
+area_box_make	same on 25 calls
+area_box_step	same on 25 calls
+area_burst_step	same on 25 calls
+area_clear	same on 25 calls
+area_probe	same on 25 calls
+area_rotate	same on 25 calls
+area_test	same on 25 calls
+arm_shot_create	same on 25 calls
+arm_shot_update	same on 25 calls (calls noted, not run), fmac's product rounded as our fmul's is (unrounded: at 8CD00028 the game leaves 3FEA4F2A (1.83054), ours 3FEA4F30 (1.83054))
+atan2f	same on 25 calls; 3 of 29 instructions never run (8C077FEA, 8C077FEC, 8C077FEE), accepted: in_atan2s gives a finite value (pi at most) or a NaN, never an infinity: c_errno 0x44C is never set (8C077FEA to 8C077FEE)
+attract_input_q	same on 25 calls
+attract_on	same on 25 calls
+backup_add_game	same on 25 calls
+backup_add_time	same on 25 calls
+backup_apply	same on 25 calls
+backup_check	same on 25 calls
+backup_default_ranks	same on 25 calls; 4 of 319 instructions never run (8C07F878, 8C07F87A, 8C07F976, 8C07F978), accepted: the first test of each loop compares its starting value 0 with its count (4, 20): always passes, so its exit cannot be taken
+backup_default_records	same on 25 calls
+backup_default_settings	same on 25 calls
+bank_load	same on 25 calls
+bank_load_cancel	same on 25 calls
+bank_load_model	same on 25 calls; 14 of 525 instructions never run (8C07EBD0, 8C07EBD2, 8C07EBEA, 8C07EBEC ...), accepted: the exits of nuReadBinary's tag compare tree for a tag none of its own answers is: it only gives back the tags the switch lists (and NCAM, which the switch has no case for), each matched on its own leaf, so these 7 branches (14 instructions with their delay slots) cannot run
+bank_load_sprite	same on 25 calls
+bank_load_step	same on 25 calls; 8 of 295 instructions never run (8C07F0A4, 8C07F0A6, 8C07F0E2, 8C07F0E4 ...), accepted: the entry's kind is kind & 0xF, never negative, so the test for a negative kind after the unsigned one (cmp/pz) is always passed
+banner_create	same on 25 calls (calls noted, not run)
+banner_draw	same on 25 calls (calls noted, not run)
+banner_update	same on 25 calls (calls noted, not run)
+bar_make	same on 25 calls
+bar_part_make	same on 25 calls
+bar_part_update	same on 25 calls
+bar_quad_set	same on 25 calls
+bar_update	same on 25 calls
+beam_create	same on 25 calls (calls noted, not run)
+beam_draw	same on 25 calls (calls noted, not run)
+beam_gun_draw	same on 25 calls (calls noted, not run)
+beam_gun_update	same on 25 calls (calls noted, not run)
+beam_shot_make	same on 25 calls
+beam_shot_update	same on 25 calls
+beam_update	same on 25 calls
+bg_rows_draw	same on 25 calls (calls noted, not run)
+bg_rows_make	same on 25 calls
+bg_rows_update	same on 25 calls
+bg_seq_create	same on 25 calls
+bg_seq_draw	same on 25 calls (calls noted, not run)
+bg_seq_end	same on 25 calls (calls noted, not run)
+bg_seq_start	same on 25 calls (calls noted, not run)
+bg_seq_update	same on 25 calls (calls noted, not run); 89 of 218 instructions never run (8C09D970, 8C09D972, 8C09D9A6, 8C09D9A8 ...), accepted: the switch is on a byte the game zero-extends (extu.b) before a test for a negative value (8C09D96C-8C09D972), so the negative path never holds
+big_boss_arm_scale	same on 25 calls
+big_boss_arm_scale_0	same on 25 calls
+big_boss_arm_scale_1	same on 25 calls
+big_boss_arm_scale_2	same on 25 calls
+big_boss_arm_step	same on 25 calls
+big_boss_draw	same on 25 calls (calls noted, not run)
+big_boss_end	same on 25 calls (calls noted, not run)
+big_boss_make	same on 25 calls
+big_boss_move	same on 25 calls
+big_boss_near	same on 25 calls
+big_boss_point	same on 25 calls
+big_boss_point_0	same on 25 calls
+big_boss_point_1	same on 25 calls
+big_boss_point_2	same on 25 calls
+big_boss_point_3	same on 25 calls
+big_boss_point_4	same on 25 calls
+big_boss_point_5	same on 25 calls
+big_boss_update	same on 25 calls; 119 of 838 instructions never run (8C0BD98C, 8C0BD98E, 8C0BDA2A, 8C0BDA2C ...), accepted: the state byte is zero-extended first: its test below zero (8C0BD98C) never takes the branch
+big_end	same on 25 calls (calls noted, not run)
+big_make	same on 25 calls
+big_update	same on 25 calls (calls noted, not run)
+bolt_aim	same on 25 calls (calls noted, not run)
+bolt_aim_a	same on 25 calls (calls noted, not run)
+bolt_aim_b	same on 25 calls (calls noted, not run)
+bolt_aim_c	same on 25 calls (calls noted, not run)
+bolt_create	same on 25 calls
+bolt_fire	same on 25 calls
+bolt_ring_update	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00704 the game leaves C05A0C8C (-3.40702), ours C05A0C8D (-3.40702))
+bolt_rise_make	same on 25 calls
+bolt_rise_step	same on 25 calls
+bolt_shot_make	same on 25 calls
+bolt_shot_step	same on 25 calls
+bolt_sway_make	same on 25 calls
+bolt_sway_step	same on 25 calls
+bolt_update	same on 25 calls (calls noted, not run)
+bonus_add	same on 25 calls
+bonus_keep_set	same on 25 calls
+bonus_reset	same on 25 calls
+boot_title_draw	same on 25 calls
+boot_wait_create	same on 25 calls
+boot_wait_draw	same on 25 calls
+boss1_arm_draw	same on 25 calls (calls noted, not run)
+boss1_arms	same on 25 calls (calls noted, not run)
+boss1_create	same on 25 calls
+boss1_draw	same on 25 calls (calls noted, not run)
+boss1_draw_arm	same on 25 calls (calls noted, not run)
+boss1_draw_core	same on 25 calls (calls noted, not run)
+boss1_end	same on 25 calls (calls noted, not run)
+boss1_fire	same on 25 calls
+boss1_hurt	same on 25 calls (calls noted, not run)
+boss1_node_hide_arm	same on 25 calls (calls noted, not run)
+boss1_node_hide_core	same on 25 calls (calls noted, not run)
+boss1_node_hit	same on 25 calls (calls noted, not run)
+boss1_node_save_arm	same on 25 calls (calls noted, not run)
+boss1_node_save_core	same on 25 calls (calls noted, not run)
+boss1_phase	same on 25 calls (calls noted, not run); 16 of 912 instructions never run (8C09A200, 8C09A202, 8C09A362, 8C09A364 ...), accepted: the switch is on a byte the game extends first, so its test for a negative value (8C09A200) never holds
+boss1_point	same on 25 calls (calls noted, not run)
+boss1_spin_a	same on 25 calls (calls noted, not run)
+boss1_spin_b	same on 25 calls (calls noted, not run)
+boss1_sweep	same on 25 calls (calls noted, not run)
+boss1_update	same on 25 calls (calls noted, not run); 160 of 2239 instructions never run (8C09AB78, 8C09AB7A, 8C09AB7C, 8C09AC42 ...), accepted: the switch is on a byte the game extends first, so its test for a negative value (8C09AB78) never holds
+boss1_wobble	same on 25 calls (calls noted, not run)
+boss2_arm_create	same on 25 calls
+boss2_arm_draw	same on 25 calls (calls noted, not run)
+boss2_arm_update	same on 25 calls
+boss2_drop_child	same on 25 calls
+boss2_drop_make	same on 25 calls
+boss2_drop_spawn	same on 25 calls
+boss2_drop_update	same on 25 calls
+boss2_far_draw	same on 25 calls (calls noted, not run)
+boss2_far_make	same on 25 calls
+boss2_far_update	same on 25 calls
+boss2_flare_create	same on 25 calls
+boss2_flare_draw	same on 25 calls (calls noted, not run)
+boss2_flare_update	same on 25 calls
+boss2_free	same on 25 calls
+boss2_glide_draw	same on 25 calls (calls noted, not run)
+boss2_glide_make	same on 25 calls
+boss2_glide_update	same on 25 calls
+boss2_hit_a	same on 25 calls
+boss2_hit_b	same on 25 calls
+boss2_make	same on 25 calls
+boss2_mix	same on 25 calls
+boss2_near_draw	same on 25 calls (calls noted, not run)
+boss2_near_fall	same on 25 calls
+boss2_near_init	same on 25 calls
+boss2_near_make	same on 25 calls
+boss2_near_spawn	same on 25 calls
+boss2_near_update	same on 25 calls
+boss2_node0_before	same on 25 calls
+boss2_node1_before	same on 25 calls
+boss2_node2_before	same on 25 calls
+boss2_node5_before	same on 25 calls
+boss2_node6_before	same on 25 calls
+boss2_node7_before	same on 25 calls
+boss2_node8_before	same on 25 calls
+boss2_open	same on 25 calls
+boss2_part_draw	same on 25 calls (calls noted, not run)
+boss2_part_end	same on 25 calls (calls noted, not run)
+boss2_part_make	same on 25 calls
+boss2_part_point	same on 25 calls (calls noted, not run)
+boss2_part_timed_make	same on 25 calls
+boss2_part_track	same on 25 calls
+boss2_part_update	same on 25 calls
+boss2_shot_make	same on 25 calls
+boss2_shot_update	same on 25 calls
+boss2_spray_child	same on 25 calls; 2 of 181 instructions never run (8C0AB780, 8C0AB782), accepted: the state is read as an unsigned byte: its signed test below 0 (8C0AB77C) never fails
+boss2_spray_make	same on 25 calls
+boss2_spray_spawn	same on 25 calls
+boss2_spray_update	same on 25 calls
+boss2_swing_ctl_make	same on 25 calls
+boss2_swing_ctl_update	same on 25 calls
+boss2_swing_init	same on 25 calls
+boss2_swing_make	same on 25 calls
+boss2_swing_update	same on 25 calls
+boss2_update	same on 62 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00198 the game leaves 3D190410 (0.0373574), ours 3D190400 (0.0373573)); 2 of 2641 instructions never run (8C0A347E, 8C0A3480), accepted: the switch's test for a state below 0 (8C0A347E) never holds: the state is a byte the game zero-extends
+boss_arm_draw	same on 25 calls
+boss_arm_make	same on 25 calls
+boss_arms_make	same on 25 calls
+boss_arms_update	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000E0 the game leaves 41CFF74B (25.9957), ours 41CFF74A (25.9957))
+boss_blast_create	same on 25 calls
+boss_blast_update	same on 25 calls (calls noted, not run); 8 of 516 instructions never run (8C08E9B6, 8C08E9B8, 8C08EDEE, 8C08EDF0 ...), accepted: the switch's compare against 0 (8C08E9B6): the state byte is read unsigned, so it is never below 0
+boss_core_end	same on 25 calls (calls noted, not run)
+boss_core_hook_mat_0f4	same on 25 calls (calls noted, not run)
+boss_core_hook_mat_134	same on 25 calls (calls noted, not run)
+boss_core_hook_mat_174	same on 25 calls (calls noted, not run)
+boss_core_hook_mat_1b4	same on 25 calls (calls noted, not run)
+boss_core_hook_mat_1f4	same on 25 calls (calls noted, not run)
+boss_core_hook_mat_234	same on 25 calls (calls noted, not run)
+boss_core_hook_mat_274	same on 25 calls (calls noted, not run)
+boss_core_hook_mat_2b4	same on 25 calls (calls noted, not run)
+boss_core_hook_translate_neg_z	same on 25 calls (calls noted, not run)
+boss_core_hook_translate_y	same on 25 calls (calls noted, not run)
+boss_core_hook_translate_z	same on 25 calls (calls noted, not run)
+boss_core_make	same on 25 calls
+boss_count_make	same on 25 calls
+boss_count_update	same on 25 calls
+boss_hit_draw	same on 25 calls (calls noted, not run)
+boss_hit_make	same on 25 calls
+boss_hit_update	same on 25 calls
+boss_part_draw	same on 25 calls
+boss_path_point	same on 25 calls
+boss_piece_draw	same on 25 calls (calls noted, not run)
+boss_piece_make	same on 25 calls
+boss_piece_update	same on 25 calls
+boss_pose_init	same on 25 calls
+boss_pose_timer_make	same on 25 calls
+boss_pose_timer_update	same on 25 calls
+boss_ring_make	same on 25 calls
+boss_ring_place	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00A58 the game leaves 41A3A5EF (20.456), ours 41A3A5EE (20.456))
+boss_ring_update	same on 25 calls
+boss_shot_draw	same on 25 calls (calls noted, not run)
+boss_shot_make	same on 25 calls
+boss_shot_place	same on 25 calls
+boss_shot_update	same on 25 calls
+boss_side_before_none	same on 25 calls
+boss_side_draw	same on 25 calls
+boss_side_end	same on 25 calls (calls noted, not run)
+boss_side_make	same on 25 calls
+boss_side_start	same on 25 calls
+boss_side_turn_before	same on 25 calls (calls noted, not run)
+boss_side_update	same on 73 calls; 2 of 1265 instructions never run (8C0ACAA0, 8C0ACAA2), accepted: the switch's test for a phase below 0 (8C0ACA9C) never holds: the phase is a byte the game zero-extends
+boss_swing_move	same on 25 calls (calls noted, not run)
+boss_swing_rot	same on 25 calls (calls noted, not run)
+boss_timer_create	same on 25 calls
+boss_timer_draw	same on 25 calls (calls noted, not run)
+boss_timer_update	same on 25 calls
+boss_wheel_aim	same on 25 calls
+boss_wheel_burst	same on 25 calls (calls noted, not run)
+boss_wheel_draw	same on 25 calls (calls noted, not run)
+boss_wheel_steps	same on 25 calls; 2 of 370 instructions never run (8C0B9D52, 8C0B9D54), accepted: the state is an unsigned byte, extended first, so the test for a negative state (8C0B9D52) never holds
+bounce_part_make	same on 25 calls
+bounce_part_step	same on 25 calls
+bounce_task_start	same on 25 calls
+bounce_task_update	same on 25 calls; 2 of 162 instructions never run (8C0A7A10, 8C0A7A12), accepted: phase & 3 is 0 to 3, each caught by a compare: the switch falls through only for 4 and more
+box_fit	same on 25 calls
+buIsReady	same on 25 calls (calls noted, not run)
+bullet_burst_a	same on 25 calls
+bullet_burst_b	same on 25 calls
+bullet_create	same on 25 calls
+bullet_draw	same on 25 calls (calls noted, not run)
+bullet_ring	same on 25 calls
+bullet_ring_a	same on 25 calls
+bullet_ring_fade	same on 25 calls
+bullet_update	same on 25 calls
+burst_ctl_make	same on 25 calls
+burst_ctl_update	same on 25 calls
+burst_piece_draw	same on 25 calls (calls noted, not run)
+burst_piece_update	same on 191 calls
+burst_ring_spawn	same on 25 calls
+burst_timer_make	same on 25 calls
+burst_timer_update	same on 25 calls
+calloc	same on 25 calls
+cam_draw	same on 25 calls (calls noted, not run)
+cam_draw_view	same on 25 calls (calls noted, not run)
+cam_end	same on 25 calls
+cam_move	same on 25 calls (calls noted, not run)
+cam_place	same on 25 calls (calls noted, not run)
+cam_set_goal	same on 25 calls
+cam_update	same on 25 calls (calls noted, not run)
+cam_view_matrix	same on 25 calls (calls noted, not run)
+chain_add	same on 25 calls
+chain_make	same on 25 calls
+chain_popup_create	same on 25 calls
+chain_popup_draw	same on 25 calls (calls noted, not run)
+chain_popup_update	same on 25 calls
+chain_update	same on 25 calls
+charge_create	same on 25 calls
+charge_draw	same on 25 calls (calls noted, not run)
+charge_update	same on 25 calls
+clear_bonus_create	same on 25 calls
+clear_bonus_update	same on 25 calls; 2 of 22 instructions never run (8C08F7A0, 8C08F7A2), accepted: the switch's compare against 0 (8C08F7A0): the state byte is read unsigned, never below 0
+cnk_strips_open	same on 25 calls
+cnk_strips_scroll	same on 25 calls
+collide_init	same on 25 calls
+color_lerp	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00020 the game leaves DF6569A0 (-1.65309e+19), ours FF64E9A0 (-3.04277e+38))
+color_split	same on 25 calls
+continue_player_create	same on 25 calls
+continue_player_draw	same on 25 calls; 2 of 111 instructions never run (8C083FB8, 8C083FBA), accepted: continue_prompt gives 0, 1 or 2 only: the default of the switch on its result (8C083FB8)
+continue_player_end	same on 25 calls
+continue_prompt	same on 25 calls; 2 of 241 instructions never run (8C083DB4, 8C083DB6), accepted: the player is 0 or 1 (the two pads): the default of the test "player == 1" (8C083DB4), which only a player 2 would take
+credit_draw	same on 25 calls
+credit_enough	same on 25 calls
+credit_frame	same on 25 calls
+credit_msg_draw	same on 25 calls
+credits_draw	same on 25 calls (calls noted, not run)
+credits_update	same on 25 calls (calls noted, not run)
+crt_quad	same on 25 calls
+debris_burst	same on 25 calls (calls noted, not run)
+debris_create	same on 25 calls (calls noted, not run)
+debris_create_at	same on 25 calls (calls noted, not run)
+debris_draw	same on 25 calls (calls noted, not run)
+debris_update	same on 25 calls
+demo_input	same on 25 calls
+demo_start	same on 25 calls (calls noted, not run)
+disc_read	same on 25 calls (calls noted, not run)
+disc_read_start	same on 25 calls (calls noted, not run)
+draw_blend	same on 25 calls (calls noted, not run)
+draw_fog	same on 25 calls (calls noted, not run)
+drift_draw	same on 25 calls (calls noted, not run)
+drift_launch	same on 25 calls
+drift_launch_step	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD0001C the game leaves C0D7527B (-6.72882), ours C0D7527C (-6.72882))
+drift_make	same on 25 calls
+drift_update	same on 306 calls
+drop_fall	same on 25 calls
+drop_make	same on 25 calls
+drop_rain_make	same on 25 calls
+drop_rain_update	same on 25 calls
+drop_seq_make	same on 25 calls
+drop_seq_update	same on 25 calls
+drop_step	same on 25 calls
+dual_place_all	same on 25 calls
+dual_place_one	same on 25 calls
+dusk_banner_create	same on 25 calls
+dusk_banner_init	same on 25 calls
+dusk_banner_update	same on 25 calls
+dusk_begin	same on 25 calls
+dusk_create	same on 25 calls
+dusk_fog	same on 25 calls
+dusk_start	same on 25 calls
+dusk_update	same on 25 calls
+dust_puff_create	same on 25 calls
+dust_puff_draw	same on 25 calls (calls noted, not run)
+dust_puff_update	same on 25 calls
+edge_spark_make	same on 25 calls
+edge_spark_step	same on 25 calls
+ending_bank_load	same on 25 calls (calls noted, not run)
+ending_end	same on 25 calls (calls noted, not run)
+ending_logo_draw	same on 25 calls (calls noted, not run)
+ending_update	same on 25 calls (calls noted, not run)
+enemy_create	same on 25 calls (calls noted, not run)
+enemy_draw	same on 25 calls (calls noted, not run)
+enemy_kind0	same on 25 calls (calls noted, not run)
+enemy_kind0_init	same on 25 calls (calls noted, not run)
+enemy_kind1	same on 25 calls (calls noted, not run)
+enemy_kind1_init	same on 25 calls (calls noted, not run)
+enemy_kind2	same on 25 calls (calls noted, not run)
+enemy_kind2_init	same on 25 calls (calls noted, not run)
+enemy_spawn	same on 25 calls
+enemy_update	same on 25 calls (calls noted, not run)
+explode_at	same on 25 calls (calls noted, not run)
+fade_draw	same on 25 calls (calls noted, not run)
+fade_start	same on 25 calls
+fade_stop	same on 25 calls
+fade_task_start	same on 25 calls
+fade_task_update	same on 25 calls (calls noted, not run)
+fade_update	same on 25 calls
+fall_make	same on 25 calls
+fall_spark_make	same on 25 calls
+fall_spark_step	same on 25 calls
+fall_step	same on 25 calls
+falling_b_make	same on 25 calls
+falling_b_step	same on 25 calls
+fig8_arm_draw	same on 25 calls (calls noted, not run)
+fig8_arm_make	same on 25 calls
+fig8_arm_update	same on 25 calls
+fig8_arms_step	same on 25 calls
+fig8_burst_step	same on 205 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD0060C the game leaves C082C8FF (-4.08704), ours C082C900 (-4.08704)); 2 of 438 instructions never run (8C0CA990, 8C0CA992), accepted: the switch's test for a phase below 0 (8C0CA990, 8C0CA992) never holds: the phase is a byte the game zero-extends
+fig8_core_draw	same on 25 calls (calls noted, not run)
+fig8_core_make	same on 25 calls
+fig8_core_update	same on 1129 calls; 2 of 1504 instructions never run (8C0CB2B0, 8C0CB2B2), accepted: the switch's test for a state below 0 (8C0CB2AC) never holds: the state is a byte the game zero-extends
+fig8_draw	same on 132 calls (calls noted, not run); 2 of 684 instructions never run (8C0C5670, 8C0C5672), accepted: the arms loop is entered with its counter 0 and its bound 4: the first test (8C0C5670, a jump past the loop) never holds
+fig8_end	same on 25 calls (calls noted, not run)
+fig8_fan_before	same on 25 calls
+fig8_fan_draw	same on 25 calls
+fig8_fan_end	same on 25 calls
+fig8_fan_make	same on 25 calls
+fig8_fan_update	same on 25 calls
+fig8_make	same on 15 calls
+fig8_ring_step	same on 225 calls; 2 of 732 instructions never run (8C0C6024, 8C0C6026), accepted: the seeker loop is entered with its counter 0 and its bound 4: the first test (8C0C6024, a jump past the loop) never holds
+fig8_shape_step	same on 255 calls
+fig8_spark_draw	same on 25 calls (calls noted, not run)
+fig8_spark_make	same on 25 calls
+fig8_spark_update	same on 357 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00B38 the game leaves C1ADB523 (-21.7134), ours C1ADB522 (-21.7134))
+fig8_spins	same on 25 calls
+fig8_step	same on 25 calls (calls noted, not run)
+fig8_update	same on 192 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD0129C the game leaves C05FF52C (-3.49934), ours C05FF52B (-3.49934)); 4 of 1534 instructions never run (8C0C7242, 8C0C7244, 8C0C76B6, 8C0C76B8), accepted: the switch's test for a phase below 0 (8C0C723E, 8C0C7242) never holds: the phase is a byte the game zero-extends; the side loop's first test (8C0C76B0, i = 0 below 2: its exit 8C0C76B6) never fails
+flak_draw	same on 25 calls (calls noted, not run)
+flak_make	same on 25 calls
+flak_place	same on 25 calls
+flak_update	same on 25 calls
+flare_create	same on 25 calls
+flare_draw	same on 25 calls
+flare_update	same on 25 calls (calls noted, not run); 139 of 579 instructions never run (8C08DDFA, 8C08DDFC, 8C08DE30, 8C08DE32 ...), accepted: the switch tests the byte state for >= 0 (cmp/pz) after > 5: never false
+flash_create	same on 25 calls
+flash_draw	same on 25 calls (calls noted, not run)
+flash_update	same on 25 calls
+fog_color	same on 25 calls (calls noted, not run)
+fog_eor	same on 25 calls (calls noted, not run)
+fog_fade_set	same on 25 calls
+fog_fade_to	same on 25 calls
+fog_lerp	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8C1E7E30 the game leaves 41102A76 (9.01037), ours 41102A77 (9.01037))
+fog_lerp_create	same on 25 calls
+fog_lerp_update	same on 25 calls (calls noted, not run)
+fog_off	same on 25 calls (calls noted, not run)
+fog_range	same on 25 calls (calls noted, not run)
+fog_task_start	same on 25 calls
+fog_task_update	same on 25 calls (calls noted, not run)
+follow_create	same on 25 calls; 2 of 130 instructions never run (8C08E638, 8C08E63A), accepted: the switch on kind & 3 tests 0, 1, 2 and 3: the branch after the last test (none) cannot be taken
+follow_draw	same on 25 calls (calls noted, not run)
+follow_update	same on 25 calls
+fork_ctl_make	same on 25 calls
+fork_ctl_update	same on 25 calls
+fork_make	same on 25 calls
+fork_split	same on 25 calls
+fork_step	same on 25 calls
+free	same on 25 calls
+frexpf	same on 25 calls
+fx44_draw_here	same on 25 calls (calls noted, not run)
+fx44_draw_near	same on 25 calls (calls noted, not run)
+fx44_draw_z	same on 25 calls (calls noted, not run)
+game_frame	same on 25 calls
+game_init	same on 25 calls (calls noted, not run)
+game_over_begin	same on 25 calls
+game_over_draw	same on 25 calls
+game_reset	same on 25 calls
+gate_a_draw	same on 25 calls (calls noted, not run)
+gate_a_update	same on 25 calls (calls noted, not run)
+gate_b_draw	same on 25 calls (calls noted, not run)
+gate_b_update	same on 25 calls (calls noted, not run)
+gate_make	same on 25 calls (calls noted, not run)
+gdCiChangeDir	same on 25 calls
+gdCiClose	same on 25 calls
+gdCiEntryErrFunc	same on 25 calls
+gdCiExecServer	same on 25 calls
+gdCiGetFileSize	same on 25 calls
+gdCiGetFileSizeEx	same on 25 calls
+gdCiGetMaxByteRate	same on 25 calls
+gdCiGetNumFiles	same on 25 calls
+gdCiGetNumTr	same on 25 calls
+gdCiGetSctLen	same on 25 calls
+gdCiGetStat	same on 25 calls
+gdCiIsExistFile	same on 25 calls
+gdCiLoadDirInfo	same on 25 calls
+gdCiOpen	same on 25 calls
+gdCiReqRd	same on 25 calls
+gdCiSeek	same on 25 calls
+gdCiStopTr	same on 25 calls
+gdCiTell	same on 25 calls
+gdFsFinish	same on 25 calls
+gdFsGetErrStat	same on 25 calls
+gdFsGetNumRd	same on 25 calls
+gdFsReMount	same on 25 calls
+gdFsSeek	same on 25 calls
+glide_create	same on 25 calls
+glide_draw	same on 25 calls (calls noted, not run)
+glide_update	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00024 the game leaves 439FB247 (319.393), ours 439FB248 (319.393))
+glow_create	same on 25 calls
+glow_draw	same on 25 calls (calls noted, not run)
+glow_update	same on 25 calls
+grow_bolt_draw	same on 25 calls (calls noted, not run)
+grow_bolt_make	same on 25 calls
+grow_bolt_update	same on 25 calls
+gun_draw	same on 25 calls (calls noted, not run)
+gun_make	same on 25 calls (calls noted, not run)
+gun_update	same on 25 calls (calls noted, not run)
+halo_create	same on 25 calls
+halo_draw	same on 25 calls (calls noted, not run)
+halo_update	same on 25 calls
+hit_bump	same on 25 calls
+hit_check	same on 25 calls (calls noted, not run); 4 of 238 instructions never run (8C08A934, 8C08A936, 8C08A956, 8C08A958), accepted: the lists' heads are tested before the loops (8C08A910..A928): the repeat tests at 8C08A934 and 8C08A956 are never taken
+hit_clear_flags	same on 25 calls
+hit_drop	same on 25 calls
+hit_frame	same on 25 calls (calls noted, not run)
+hit_fx_create	same on 25 calls
+hit_fx_draw	same on 25 calls (calls noted, not run)
+hit_fx_update	same on 25 calls
+hit_list_add	same on 25 calls (calls noted, not run)
+hit_live	same on 25 calls
+hit_marker_draw	same on 25 calls (calls noted, not run)
+hit_marker_make	same on 25 calls
+hit_marker_update	same on 25 calls
+hit_nearest	same on 25 calls
+hit_new	same on 25 calls
+hit_pair	same on 25 calls
+hit_pos	same on 25 calls
+hit_respond	same on 25 calls (calls noted, not run)
+hit_spark_create	same on 25 calls (calls noted, not run)
+hit_spark_draw	same on 25 calls (calls noted, not run)
+hit_spark_update	same on 25 calls (calls noted, not run)
+hit_start	same on 25 calls (calls noted, not run)
+hit_sweep	same on 25 calls
+hit_used	same on 25 calls
+hits_create	same on 25 calls (calls noted, not run)
+hold_arrived	same on 25 calls (calls noted, not run)
+hold_burst_wave	same on 25 calls
+hold_draw	same on 25 calls (calls noted, not run)
+hold_follow	same on 25 calls
+hold_glow	same on 25 calls (calls noted, not run)
+hold_make	same on 25 calls
+hold_part_draw	same on 25 calls (calls noted, not run)
+hold_part_setup	same on 25 calls
+hold_part_step	same on 25 calls
+hold_release	same on 25 calls
+hold_side_draw	same on 25 calls (calls noted, not run)
+hold_side_init	same on 25 calls
+hold_sides_draw	same on 25 calls (calls noted, not run)
+hold_spin_make	same on 25 calls (calls noted, not run)
+hold_stow	same on 25 calls
+hold_strip_make	same on 25 calls
+hold_strip_update	same on 597 calls; 2 of 766 instructions never run (8C0CECC4, 8C0CECC6), accepted: the ribbon is made only with a count of 2 or more, so its point count (twice it, or 32) is never 0: the test before the loop (8C0CECC4) never skips it
+hold_update	same on 254 calls; 2 of 757 instructions never run (8C0CDE9E, 8C0CDEA0), accepted: the switch's test for a state below 0 (8C0CDE9E) never holds: the state is a byte the game zero-extends
+hold_wave_step	same on 25 calls
+homer_create	same on 25 calls; 12 of 318 instructions never run (8C0927C4, 8C0927C6, 8C0927C8, 8C0927CA ...), accepted: the second `flags & 2` test (8C0927C0) repeats the first, which found it clear: 8C0927C4-8C0927DA never run
+homer_draw	same on 25 calls (calls noted, not run), fmac's product rounded as our fmul's is (unrounded: call 2 of the routine: the game njSqrt(0x4510b40d), ours njSqrt(0x4510b40c))
+homer_fire	same on 25 calls
+homer_update	same on 25 calls
+hop_make	same on 25 calls
+hop_place	same on 25 calls
+hop_step	same on 25 calls
+horizon_draw	same on 25 calls (calls noted, not run)
+hub_make	same on 25 calls
+hud_create	same on 25 calls
+hud_draw	same on 25 calls
+hud_point_place	same on 25 calls (calls noted, not run)
+hud_point_turn	same on 25 calls (calls noted, not run)
+hud_update	same on 25 calls
+in_atan2s	same on 25 calls
+in_atans	same on 25 calls; 4 of 202 instructions never run (8C07650E, 8C076510, 8C076512, 8C076514), accepted: the reduced argument r is below 1, so its quotient by 1/8 is 0 to 7: the test for 8 (8C07650E, 8C076510) and the branch for other quotients (8C076512, 8C076514) are never taken
+in_fmods	same on 25 calls
+in_ldexps	same on 25 calls
+intro_banner_create	same on 25 calls
+intro_banner_draw	same on 25 calls (calls noted, not run)
+intro_banner_update	same on 25 calls
+intro_begin	same on 25 calls
+intro_create	same on 25 calls
+intro_draw	same on 25 calls (calls noted, not run)
+intro_star_create	same on 25 calls
+intro_star_draw	same on 25 calls (calls noted, not run)
+intro_star_update	same on 25 calls
+intro_update	same on 25 calls
+jammaAccessWait	same on 25 calls
+jvs_read	same on 25 calls
+kill_burst	same on 25 calls
+kill_fx	same on 25 calls (calls noted, not run)
+kill_fx_b	same on 25 calls (calls noted, not run)
+lamp_draw	same on 25 calls (calls noted, not run)
+lamp_make	same on 25 calls; 1 of 154 instructions never run (8C0B5FF8), accepted: the sprite scale is always the address DAT_8c0f377c, never 0 (the scale 0 branch cannot be reached)
+lamp_update	same on 25 calls
+laser_create	same on 25 calls
+laser_draw	same on 25 calls
+laser_update	same on 25 calls
+layers_start	same on 25 calls (calls noted, not run)
+lbeam_draw	same on 25 calls
+lbeam_make	same on 25 calls
+lbeam_make_full	same on 25 calls
+lbeam_make_half	same on 25 calls
+lbeam_probe_create	same on 25 calls
+lbeam_probe_draw	same on 25 calls
+lbeam_probe_update	same on 25 calls
+lbeam_reach	same on 25 calls; 2 of 133 instructions never run (8C092E0C, 8C092E0E), accepted: the step is always positive: 8C092E0C and 8C092E0E (the -step of the absolute value) never run
+lbeam_reach_none	same on 25 calls
+lbeam_update	same on 25 calls
+light_add	same on 25 calls (calls noted, not run)
+light_fade_start	same on 25 calls
+light_fade_to	same on 25 calls
+light_fade_update	same on 25 calls
+light_frame	same on 25 calls (calls noted, not run)
+light_init	same on 25 calls
+light_lerp	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8C175444 the game leaves 3F707223 (0.939242), ours 3F707222 (0.939242))
+light_matrices	same on 25 calls (calls noted, not run)
+light_point	same on 25 calls (calls noted, not run)
+light_point_off	same on 25 calls (calls noted, not run)
+light_sunset_fade	same on 25 calls (calls noted, not run)
+light_view	same on 25 calls (calls noted, not run)
+loop_wrap_step	same on 25 calls
+main	same on 25 calls
+malloc	same on 25 calls
+mark_draw	same on 25 calls (calls noted, not run)
+mark_make	same on 25 calls
+mark_update	same on 25 calls
+menu_cursor	same on 25 calls
+menu_pop	same on 25 calls
+menu_push	same on 25 calls
+mlt_download_ex_cb	same on 25 calls (calls noted, not run)
+mlt_download_ex_work	same on 25 calls
+mlt_set_mode	same on 25 calls
+mode01_boot	same on 25 calls; 31 of 105 instructions never run (8C080972, 8C080974, 8C080976, 8C080978 ...), accepted: the Backup-cannot-be-used case shows its message and loops for ever (for (;;)); no run can end there, so its 31 instructions (8C080972 to 8C0809AE) are only read from the listing
+mode02_title	same on 25 calls
+mode03_draw	same on 25 calls
+mode03_handler	same on 25 calls
+mode03_update	same on 25 calls (calls noted, not run)
+mode04_handler	same on 25 calls
+mode05_modesel	same on 25 calls (calls noted, not run)
+mode11_env	same on 25 calls (calls noted, not run)
+mode11_events	same on 25 calls
+mode11_handler	same on 25 calls (calls noted, not run)
+mode12_handler	same on 25 calls (calls noted, not run)
+mode_sel_bank	same on 25 calls (calls noted, not run)
+mode_sel_cursor	same on 25 calls (calls noted, not run)
+mode_sel_draw	same on 109 calls; 6 of 543 instructions never run (8C0D0A2C, 8C0D0A2E, 8C0D0B38, 8C0D0B3A ...), accepted: the option loop runs for 2 options, or 3 when the layout flag is set: its count is never 0 or below (8C0D0A2C), and an option past the second in the two-option layout (8C0D0B38) or past the third (8C0D0BA6) is never drawn
+mode_sel_pick	same on 25 calls (calls noted, not run)
+mode_sel_update	same on 1521 calls; 8 of 769 instructions never run (8C0D0EAA, 8C0D0EAC, 8C0D1334, 8C0D1336 ...), accepted: the compare of the state with 0 (8C0D0EA6: the state is an unsigned halfword, already compared above 9) never fails; and after a forward press of the two-option layout the cursor is 1 (it was 0, or already not 0), so the sound 0x104 of a cursor at 0 (8C0D1334 for the first player, 8C0D1428 for the second) never plays
+mode_start	same on 25 calls
+model_begin	same on 25 calls; 4 of 125 instructions never run (8C07AA8C, 8C07AA8E, 8C07AA90, 8C07AA92), accepted: the game compares (flags >> 24) & 3, at most 3, with 0x03000000: never true
+model_draw	same on 25 calls
+model_draw_motion	same on 25 calls
+model_draw_nodes	same on 25 calls
+model_draw_nodes_motion	same on 25 calls
+model_nodes_build	same on 25 calls
+model_nodes_count	same on 25 calls
+model_nodes_open	same on 25 calls
+motion_last	same on 25 calls
+motion_step	same on 25 calls
+name_back	same on 25 calls
+name_char	same on 25 calls
+name_code	same on 25 calls
+name_draw_bs	same on 25 calls
+name_draw_ed	same on 25 calls
+name_draw_sp	same on 25 calls
+name_finish	same on 25 calls
+name_fix	same on 25 calls
+name_input	same on 25 calls
+name_next	same on 25 calls
+njBeginPass	same on 25 calls (calls noted, not run)
+njCalcLine2D	same on 25 calls
+njCalcLine3D	same on 25 calls
+njCalcLine3DClip	same on 25 calls
+njCalcLine3DNearClip	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00014 the game leaves 448C10E3 (1120.53), ours 448C10E4 (1120.53))
+njCalcPoint	same on 25 calls
+njCalcPoint3DLine	same on 25 calls
+njCalcPointEx	same on 25 calls
+njCalcPointT3DP	same on 25 calls
+njCalcScreen	same on 25 calls
+njCalcShapeVlist	same on 25 calls
+njCalcTexture	same on 25 calls
+njCalcTextureSize2	same on 25 calls
+njCalcVector	same on 25 calls
+njCalcVertexBufferSize	same on 25 calls
+njCameraExLookAt	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CDF0000 the game leaves C2001C04 (-32.0274), ours C2001C08 (-32.0274))
+njChangeMotionObject	same on 25 calls
+njCheckAttrGlobalIndex	same on 25 calls
+njCheckFileName	same on 25 calls
+njCheckPaletteType	same on 25 calls
+njCheckTextureFormatLow	same on 25 calls
+njClipZ	same on 25 calls
+njCnkDrawShapeMotion	same on 25 calls (calls noted, not run)
+njCnkEasyDrawModel	same on 25 calls (calls noted, not run)
+njCnkEasyDrawMotionLink	same on 25 calls (calls noted, not run)
+njCnkEasyDrawObject	same on 25 calls
+njCnkEasyDrawShapeMotion	same on 25 calls (calls noted, not run)
+njCnkEasyMultiDrawModel	same on 60 calls
+njCnkEasyMultiDrawMotionLink	same on 25 calls (calls noted, not run)
+njCnkEasyMultiDrawObject	same on 25 calls
+njCnkEasyMultiPlist	same on 240 calls
+njCnkEasyMultiPolygon	same on 40 calls
+njCnkEasyMultiPolygonClip	same on 80 calls
+njCnkEasyMultiPolygonNearClip	same on 200 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00068 the game leaves 43492EED (201.183), ours 43492EEF (201.183))
+njCnkEasyMultiTexture	same on 40 calls
+njCnkEasyMultiTextureClip	same on 80 calls
+njCnkEasyMultiTextureNearClip	same on 200 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00068 the game leaves 4200C500 (32.1924), ours 4200C4E0 (32.1923))
+njCnkEasyMultiVertexVN	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00084 the game leaves 449A8164 (1236.04), ours 449A8163 (1236.04))
+njCnkEasyMultiVertexVND8	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00064 the game leaves C22F12AB (-43.7682), ours C22F12A8 (-43.7682))
+njCnkEasyMultiVertexVND8DepthQueue	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00044 the game leaves 43A93AF3 (338.461), ours 43A93AF4 (338.461))
+njCnkEasyMultiVertexVNDepthQueue	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00048 the game leaves 43DD685F (442.815), ours 43DD685E (442.815))
+njCnkEasyMultiVertexVNNF	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00078 the game leaves 44370226 (732.034), ours 44370225 (732.034))
+njCnkEasyMultiVertexVNNFDepthQueue	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00058 the game leaves C3FB9884 (-503.192), ours C3FB9883 (-503.191))
+njCnkEasyMultiVlist	same on 50 calls (calls noted, not run)
+njCnkEasyPlist	same on 160 calls
+njCnkEasyPolygon	same on 25 calls
+njCnkEasyPolygonClip	same on 60 calls
+njCnkEasyPolygonNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00044 the game leaves C1CDC810 (-25.7227), ours C1CDC820 (-25.7227)); 38 of 652 instructions never run (8C03FBE6, 8C03FBE8, 8C03FBEA, 8C03FBFE ...), accepted: the unsigned-integer-to-float and float-to-unsigned adjustments of the colour bytes (adding 2^32 when the float of a byte is negative, subtracting it when the interpolated value is past 2^31): the bytes are extu.b results, 0 to 255, and the interpolated ones lie between two of them, so neither can apply
+njCnkEasyTexture	same on 25 calls
+njCnkEasyTextureBump	same on 25 calls
+njCnkEasyTextureBumpClip	same on 25 calls
+njCnkEasyTextureClip	same on 60 calls
+njCnkEasyTextureNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00084 the game leaves C306DBC0 (-134.858), ours C306DBBC (-134.858)); 38 of 696 instructions never run (8C040FAE, 8C040FB0, 8C040FB2, 8C040FC6 ...), accepted: the unsigned-integer-to-float and float-to-unsigned adjustments of the colour bytes (adding 2^32 when the float of a byte is negative, subtracting it when the interpolated value is past 2^31): the bytes are extu.b results, 0 to 255, and the interpolated ones lie between two of them, so neither can apply
+njCnkEasyVertexV	same on 25 calls
+njCnkEasyVertexV1	same on 25 calls
+njCnkEasyVertexVD8	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00040 the game leaves C4550313 (-852.048), ours C4550312 (-852.048))
+njCnkEasyVertexVN	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00040 the game leaves C2B5D0C9 (-90.9078), ours C2B5D0C8 (-90.9078))
+njCnkEasyVertexVN1	same on 25 calls
+njCnkEasyVertexVND8	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00094 the game leaves 44444495 (785.072), ours 44444496 (785.072))
+njCnkEasyVertexVNNF	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD0008C the game leaves C30EC127 (-142.755), ours C30EC125 (-142.754))
+njCnkEasyVlist	same on 25 calls (calls noted, not run)
+njCnkModelClip	same on 25 calls
+njCnkPushPopShape	same on 25 calls
+njCnkSetEasyLight	same on 25 calls
+njCnkSetEasyLightColor	same on 25 calls
+njCnkSetEasyLightIntensity	same on 25 calls
+njCnkSetEasyMultiAmbient	same on 25 calls
+njCnkSetEasyMultiLight	same on 25 calls
+njCnkSetEasyMultiLightColor	same on 25 calls
+njCnkSetEasyMultiLightMatrices	same on 25 calls
+njCnkSetEasyMultiLightPoint	same on 25 calls
+njCnkSetEasyMultiLightRange	same on 25 calls
+njCnkSetEasyMultiLightSwitch	same on 25 calls
+njCnkSetEasyMultiLightVectorEx	same on 25 calls
+njCnkSetMaterial	same on 56 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00040 the game leaves 3F879F11 (1.05954), ours 3F879F12 (1.05954))
+njCnkSetRotate	same on 25 calls
+njCnkSetSimpleLight	same on 25 calls
+njCnkSetSimpleLightColor	same on 25 calls
+njCnkSetSimpleLightIntensity	same on 25 calls
+njCnkSetSimpleMultiAmbient	same on 25 calls
+njCnkSetSimpleMultiLight	same on 25 calls
+njCnkSetSimpleMultiLightColor	same on 25 calls
+njCnkSetSimpleMultiLightMatrices	same on 25 calls
+njCnkSetSimpleMultiLightPoint	same on 25 calls
+njCnkSetSimpleMultiLightRange	same on 25 calls
+njCnkSetSimpleMultiLightSwitch	same on 25 calls
+njCnkSetSimpleMultiLightVectorEx	same on 25 calls
+njCnkSimpleDrawModel	same on 25 calls (calls noted, not run)
+njCnkSimpleDrawMotionLink	same on 25 calls (calls noted, not run)
+njCnkSimpleDrawObject	same on 25 calls
+njCnkSimpleMultiDrawModel	same on 25 calls
+njCnkSimpleMultiDrawMotionLink	same on 25 calls (calls noted, not run)
+njCnkSimpleMultiDrawObject	same on 25 calls
+njCnkSimpleMultiPlist	same on 240 calls
+njCnkSimpleMultiPolygon	same on 40 calls
+njCnkSimpleMultiPolygonClip	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00278 the game leaves BB96A168 (-0.00459688), ours BB96A170 (-0.00459688))
+njCnkSimpleMultiPolygonDiffEnv	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00244 the game leaves 3F75E0AB (0.960459), ours 3F75E0AC (0.960459))
+njCnkSimpleMultiPolygonDiffEnvClip	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00268 the game leaves 3F7E03D6 (0.992246), ours 3F7E03D7 (0.992246))
+njCnkSimpleMultiPolygonEnv	same on 40 calls
+njCnkSimpleMultiPolygonEnvClip	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: returns 0x8cd00640, ours 0x8cd00700)
+njCnkSimpleMultiPolygonEnvNoScroll	same on 40 calls
+njCnkSimpleMultiPolygonNearClip	same on 200 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000D4 the game leaves 3C687203 (0.0141873), ours 3C687204 (0.0141873))
+njCnkSimpleMultiTexture	same on 25 calls
+njCnkSimpleMultiTextureClip	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: returns 0x8cd003a0, ours 0x8cd005a0)
+njCnkSimpleMultiTextureDiff	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD002A8 the game leaves 3E1461EB (0.144905), ours 3E1461EA (0.144905))
+njCnkSimpleMultiTextureDiffClip	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00288 the game leaves BDA88B45 (-0.0822969), ours BDA88B46 (-0.0822969))
+njCnkSimpleMultiTextureDiffEnv	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD002E8 the game leaves BD010E1D (-0.0315076), ours BD010E20 (-0.0315076))
+njCnkSimpleMultiTextureDiffEnvClip	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00384 the game leaves BDD19C82 (-0.102349), ours BDD19C80 (-0.102349))
+njCnkSimpleMultiTextureDiffEnvNearClip	same on 200 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000E0 the game leaves BBB675B2 (-0.00556823), ours BBB675BF (-0.00556824))
+njCnkSimpleMultiTextureDiffNearClip	same on 200 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD0012C the game leaves BE4719A4 (-0.194434), ours BE4719A3 (-0.194434)); 114 of 642 instructions never run (8C0477B2, 8C0477B4, 8C0477B6, 8C0477B8 ...), accepted: the flat-model branch (8C0477B2-8C0478A0) runs only with the flat flag set, and those calls leave the game's stack junk in the first two vertices' colour words (left out, see the module)
+njCnkSimpleMultiTextureEnv	same on 25 calls
+njCnkSimpleMultiTextureEnvClip	same on 25 calls
+njCnkSimpleMultiTextureEnvNearClip	same on 200 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00144 the game leaves 4676AF32 (15787.8), ours 4676AF31 (15787.8))
+njCnkSimpleMultiTextureEnvNoScroll	same on 25 calls
+njCnkSimpleMultiTextureNearClip	same on 200 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000C4 the game leaves 46630770 (14529.9), ours 46630772 (14529.9)); 98 of 611 instructions never run (8C048B46, 8C048B48, 8C048B4A, 8C048B4C ...), accepted: the flat-model branch (8C048B46-8C048C08) runs only with the flat flag set, and those calls leave the game's stack junk in the first two vertices' colour words (left out, see the module)
+njCnkSimpleMultiVertexVN	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000E4 the game leaves C42805AE (-672.089), ours C42805AF (-672.089))
+njCnkSimpleMultiVertexVND8	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00104 the game leaves 41098A02 (8.59619), ours 41098A00 (8.59619))
+njCnkSimpleMultiVertexVND8DepthQueue	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00084 the game leaves 4397DC29 (303.72), ours 4397DC28 (303.72))
+njCnkSimpleMultiVertexVNDepthQueue	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00084 the game leaves 4126DD0F (10.429), ours 4126DD10 (10.429))
+njCnkSimpleMultiVertexVNNF	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00064 the game leaves C7958114 (-76546.2), ours C7958115 (-76546.2))
+njCnkSimpleMultiVertexVNNFDepthQueue	same on 80 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD0007C the game leaves 41FB26C3 (31.3939), ours 41FB26C4 (31.3939))
+njCnkSimpleMultiVlist	same on 50 calls (calls noted, not run)
+njCnkSimplePlist	same on 400 calls
+njCnkSimplePolygon	same on 25 calls
+njCnkSimplePolygonClip	same on 25 calls
+njCnkSimplePolygonD8	same on 25 calls
+njCnkSimplePolygonD8Clip	same on 25 calls
+njCnkSimplePolygonD8Db	same on 25 calls
+njCnkSimplePolygonD8DbClip	same on 25 calls
+njCnkSimplePolygonD8DbNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00064 the game leaves 441CFCEF (627.952), ours 441CFCF0 (627.952)); 34 of 494 instructions never run (8C04A366, 8C04A368, 8C04A36A, 8C04A37E ...), accepted: the unsigned-integer-to-float and float-to-unsigned adjustments of the colour bytes (adding 2^32 when the float of a byte is negative, subtracting it when the interpolated value is past 2^31): the bytes are extu.b results, 0 to 255, and the interpolated ones lie between two of them, so neither can apply
+njCnkSimplePolygonD8Env	same on 40 calls
+njCnkSimplePolygonD8EnvClip	same on 60 calls
+njCnkSimplePolygonD8EnvDb	same on 25 calls
+njCnkSimplePolygonD8EnvDbClip	same on 60 calls
+njCnkSimplePolygonD8NearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00068 the game leaves 449979D4 (1227.81), ours 449979D3 (1227.81)); 34 of 535 instructions never run (8C04B06A, 8C04B06C, 8C04B06E, 8C04B082 ...), accepted: the unsigned-integer-to-float and float-to-unsigned adjustments of the colour bytes (adding 2^32 when the float of a byte is negative, subtracting it when the interpolated value is past 2^31): the bytes are extu.b results, 0 to 255, and the interpolated ones lie between two of them, so neither can apply
+njCnkSimplePolygonDb	same on 25 calls
+njCnkSimplePolygonDbClip	same on 80 calls
+njCnkSimplePolygonDbNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00064 the game leaves C319DB5B (-153.857), ours C319DB5C (-153.857))
+njCnkSimplePolygonEnv	same on 40 calls
+njCnkSimplePolygonEnvClip	same on 60 calls
+njCnkSimplePolygonEnvClipNoScroll	same on 60 calls
+njCnkSimplePolygonEnvDb	same on 40 calls
+njCnkSimplePolygonEnvDbClip	same on 200 calls
+njCnkSimplePolygonEnvDbClipNoScroll	same on 60 calls
+njCnkSimplePolygonEnvDbNoScroll	same on 40 calls
+njCnkSimplePolygonEnvNoScroll	same on 40 calls
+njCnkSimplePolygonNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00068 the game leaves 43D9D66A (435.675), ours 43D9D66B (435.675))
+njCnkSimpleTexture	same on 25 calls
+njCnkSimpleTextureBump	same on 25 calls
+njCnkSimpleTextureBumpClip	same on 80 calls
+njCnkSimpleTextureClip	same on 60 calls
+njCnkSimpleTextureD8	same on 25 calls
+njCnkSimpleTextureD8Clip	same on 60 calls
+njCnkSimpleTextureD8Db	same on 25 calls
+njCnkSimpleTextureD8DbClip	same on 60 calls
+njCnkSimpleTextureD8DbNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00074 the game leaves 3ECDB11B (0.401742), ours 3ECDB11C (0.401742)); 73 of 766 instructions never run (8C04F5C2, 8C04F5C4, 8C04F5C6, 8C04F5DA ...), accepted: the unsigned-integer-to-float and float-to-unsigned adjustments of the colour bytes (adding 2^32 when the float of a byte is negative, subtracting it when the interpolated value is past 2^31): the bytes are extu.b results, 0 to 255, and the interpolated ones lie between two of them, so neither can apply
+njCnkSimpleTextureD8Env	same on 25 calls
+njCnkSimpleTextureD8EnvClip	same on 60 calls
+njCnkSimpleTextureD8EnvDb	same on 25 calls
+njCnkSimpleTextureD8EnvDbClip	same on 60 calls
+njCnkSimpleTextureD8EnvDbNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000A4 the game leaves 43919E55 (291.237), ours 43919E56 (291.237)); 73 of 795 instructions never run (8C050702, 8C050704, 8C050706, 8C05071A ...), accepted: the unsigned-integer-to-float and float-to-unsigned adjustments of the colour bytes (adding 2^32 when the float of a byte is negative, subtracting it when the interpolated value is past 2^31): the bytes are extu.b results, 0 to 255, and the interpolated ones lie between two of them, so neither can apply
+njCnkSimpleTextureD8EnvNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00064 the game leaves C34818A5 (-200.096), ours C34818A7 (-200.096)); 73 of 836 instructions never run (8C050DCA, 8C050DCC, 8C050DCE, 8C050DE2 ...), accepted: the unsigned-integer-to-float and float-to-unsigned adjustments of the colour bytes (adding 2^32 when the float of a byte is negative, subtracting it when the interpolated value is past 2^31): the bytes are extu.b results, 0 to 255, and the interpolated ones lie between two of them, so neither can apply
+njCnkSimpleTextureD8EnvPlain	same on 25 calls
+njCnkSimpleTextureD8NearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000A4 the game leaves 420DCC74 (35.4497), ours 420DCC70 (35.4496)); 72 of 802 instructions never run (8C05144E, 8C051450, 8C051452, 8C051466 ...), accepted: the unsigned-integer-to-float and float-to-unsigned adjustments of the colour bytes (adding 2^32 when the float of a byte is negative, subtracting it when the interpolated value is past 2^31): the bytes are extu.b results, 0 to 255, and the interpolated ones lie between two of them, so neither can apply
+njCnkSimpleTextureDb	same on 25 calls
+njCnkSimpleTextureDbClip	same on 60 calls
+njCnkSimpleTextureDbNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000A4 the game leaves 442FB652 (702.849), ours 442FB653 (702.849))
+njCnkSimpleTextureEnv	same on 25 calls
+njCnkSimpleTextureEnvClip	same on 25 calls
+njCnkSimpleTextureEnvClipNoScroll	same on 25 calls
+njCnkSimpleTextureEnvDb	same on 25 calls
+njCnkSimpleTextureEnvDbClip	same on 25 calls
+njCnkSimpleTextureEnvDbClipNoScroll	same on 25 calls
+njCnkSimpleTextureEnvDbNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00064 the game leaves 43964DAF (300.607), ours 43964DAE (300.607))
+njCnkSimpleTextureEnvDbNoScroll	same on 25 calls
+njCnkSimpleTextureEnvNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00068 the game leaves C30E0FB6 (-142.061), ours C30E0FB8 (-142.061))
+njCnkSimpleTextureEnvNoScroll	same on 25 calls
+njCnkSimpleTextureNearClip	same on 160 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00064 the game leaves 43A43C6E (328.472), ours 43A43C6F (328.472))
+njCnkSimpleVertexV	same on 25 calls
+njCnkSimpleVertexV1	same on 25 calls
+njCnkSimpleVertexVD8	same on 25 calls
+njCnkSimpleVertexVN	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00088 the game leaves C5673C39 (-3699.76), ours C5673C38 (-3699.76))
+njCnkSimpleVertexVN1	same on 25 calls
+njCnkSimpleVertexVND8	same on 25 calls
+njCnkSimpleVertexVNNF	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD0008C the game leaves C3E7D948 (-463.698), ours C3E7D949 (-463.698))
+njCnkSimpleVlist	same on 25 calls (calls noted, not run)
+njCnkTransformObject	same on 25 calls
+njCollisionCheckSS	same on 25 calls
+njColorBlendingMode	same on 25 calls
+njControl3D	same on 25 calls
+njConvertSmallVQToMem	same on 25 calls
+njCreateTextureSurface	same on 25 calls
+njDrawLine2DExSetStrip	same on 25 calls
+njDrawLine3DExSetStrip	same on 25 calls
+njDrawLineExEnd	same on 25 calls
+njDrawLineExStart	same on 25 calls
+njDrawMotionLink	same on 25 calls (calls noted, not run)
+njDrawPolygon	same on 25 calls
+njDrawPolygon2DExEnd	same on 25 calls
+njDrawPolygon2DExSetData	same on 25 calls
+njDrawPolygon2DExStart	same on 25 calls
+njDrawPolygon3DExEnd	same on 25 calls
+njDrawTexture2DExEnd	same on 25 calls
+njDrawTexture2DExSetData	same on 25 calls
+njDrawTexture2DExStart	same on 25 calls
+njDrawTexture3DEx	same on 25 calls
+njDrawTexture3DExEnd	same on 25 calls
+njDrawTexture3DExSetData	same on 25 calls
+njDrawTexture3DExStart	same on 25 calls
+njEORCallback	same on 25 calls
+njEOVCallback	same on 25 calls
+njEndPass	same on 25 calls (calls noted, not run)
+njEndVertex	same on 25 calls
+njEntryTextureManageNum	same on 25 calls; 2 of 54 instructions never run (8C05CFD0, 8C05CFD2), accepted: njSearchTextureManageNum returns only -1, 0 or 1 (every return of its code), so the switch's default (8C05CFD0, 8C05CFD2) is never taken
+njExecuteFade	same on 25 calls (calls noted, not run)
+njExitSystem	same on 25 calls (calls noted, not run)
+njExitTexture	same on 25 calls (calls noted, not run)
+njFadeDisable	same on 25 calls
+njFadeEnable	same on 25 calls
+njFogDisable	same on 25 calls
+njFogEnable	same on 25 calls (calls noted, not run)
+njFogMode	same on 25 calls
+njFreeTexManage	same on 25 calls
+njGenerateFogTable3	same on 25 calls
+njGetCurrentTexList	same on 25 calls
+njGetMatrix	same on 25 calls
+njGetMotionAngle3	same on 25 calls
+njGetMotionEvent	same on 25 calls
+njGetMotionEventFlag	same on 25 calls
+njGetMotionFloat3	same on 25 calls
+njGetMotionLinearKeys	same on 25 calls
+njGetMotionLinearKeys16	same on 25 calls
+njGetMotionNodeData	same on 60 calls
+njGetMotionQuaternion	same on 25 calls
+njGetMotionSangle3	same on 25 calls
+njGetShapeGroupID	same on 25 calls
+njGetTexManageNum	same on 25 calls
+njGetTexSurfaceEx	same on 25 calls
+njGetTextureLevel	same on 25 calls
+njGetTranslation	same on 25 calls
+njHSyncCallback	same on 25 calls
+njInit3D	same on 25 calls
+njInitContext	same on 25 calls
+njInitGlobal	same on 25 calls
+njInitGlobal2	same on 25 calls
+njInitMatrix	same on 25 calls
+njInitShape	same on 25 calls
+njInitSystem	same on 25 calls (calls noted, not run)
+njInitTexManage	same on 25 calls
+njInitTexSystem	same on 25 calls
+njInitTextureErrStat	same on 25 calls
+njInitTextureEx	same on 25 calls
+njInitVertexBufferEx	same on 25 calls (calls noted, not run)
+njLinkTexlist	same on 25 calls
+njLoadPaletteData	same on 25 calls
+njLoadPvrHeader	same on 25 calls
+njLoadTextureManageNum	same on 25 calls
+njLoadTexturePart	same on 25 calls
+njLoadTexturePartManageNum	same on 25 calls
+njMotionIntLinearA1	same on 25 calls
+njMotionIntLinearA3	same on 25 calls
+njMotionIntLinearF3	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00030 the game leaves C0D3B127 (-6.61538), ours C0D3B128 (-6.61538))
+njMotionIntLinearSA3	same on 25 calls
+njMotionIntOverhauserF3	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00054 the game leaves 41420257 (12.1256), ours 41420256 (12.1256))
+njMotionNoAngle	same on 25 calls
+njMotionNoFactor	same on 25 calls
+njMotionSearchKey	same on 25 calls
+njMotionSearchKey16	same on 25 calls
+njMotionTransformEx	same on 25 calls
+njPalExtCallbackFunc	same on 25 calls
+njPopMatrixEx	same on 25 calls
+njPostMultiMatrix	same on 25 calls
+njPushMatrixEx	same on 25 calls
+njPushPopMotionLink	same on 25 calls
+njQuaternionEx	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CDF000C the game leaves 40FB9538 (7.86197), ours 40FB9535 (7.86196))
+njQuaternionEx2	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CDF0000 the game leaves BFEE0C08 (-1.85974), ours BFEE0BFC (-1.85974))
+njReLoadTextureLodNumG	same on 25 calls
+njReleaseTexture	same on 25 calls
+njReleaseTextureLN	same on 25 calls
+njReleaseTextureManageNum	same on 25 calls (calls noted, not run)
+njRender	same on 25 calls (calls noted, not run)
+njRotateEx	same on 25 calls
+njRotateX	same on 25 calls
+njRotateY	same on 25 calls
+njRotateZ	same on 25 calls
+njRotateZCameraEx	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CDF0000 the game leaves 41CAC260 (25.3449), ours 41CAC261 (25.3449))
+njScale	same on 25 calls
+njScaleEx	same on 25 calls
+njSearchTexManage	same on 25 calls
+njSearchTexManageBank	same on 25 calls
+njSearchTextureManageNum	same on 25 calls
+njSetBackColor	same on 25 calls (calls noted, not run)
+njSetBorderColor	same on 25 calls (calls noted, not run)
+njSetCH0DMAMode	same on 25 calls (calls noted, not run)
+njSetCamera	same on 25 calls (calls noted, not run)
+njSetConstantAttr	same on 25 calls
+njSetConstantMaterial	same on 25 calls
+njSetCurMotionInfoPtr	same on 25 calls
+njSetCurMotionInfoSlot	same on 25 calls
+njSetCurShapeInfoPtr	same on 25 calls
+njSetCurShapeInfoSlot	same on 25 calls
+njSetCurrentContext	same on 25 calls
+njSetEORCallback	same on 25 calls
+njSetFogColor	same on 25 calls (calls noted, not run)
+njSetFogTable	same on 25 calls (calls noted, not run)
+njSetMatrix	same on 25 calls
+njSetMotionCallback	same on 25 calls
+njSetNextMotionNodeEx	same on 25 calls
+njSetNextShapeNodeEx	same on 25 calls
+njSetPaletteBank	same on 25 calls
+njSetPaletteData	same on 25 calls; 4 of 48 instructions never run (8C05A1D6, 8C05A1D8, 8C05A1DA, 8C05A1DC), accepted: the 16-bit loop stores into the PVR's palette RAM (0xA05F9000 and up), which the harness does not model: the first store faults in both runs (compared as the same), so the loop's tail after it (8C05A1D6 to 8C05A1DC) never runs here
+njSetPaletteMode	same on 25 calls
+njSetPerspective	same on 25 calls
+njSetPunchThroughMode	same on 25 calls
+njSetShapeList	same on 25 calls
+njSetShapeVlist	same on 25 calls
+njSetShapeVlistSub	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00010 the game leaves 3EA9467B (0.330616), ours 3EA9467A (0.330616))
+njSetTexture	same on 25 calls
+njSetTextureManageNum	same on 25 calls
+njSetTextureName	same on 25 calls
+njSetTextureNum	same on 25 calls
+njSetTextureParamEx	same on 25 calls
+njSetWaitVsyncCount	same on 25 calls (calls noted, not run)
+njSetkmCnkBlendMode	same on 25 calls
+njSetkmCnkTextureNum	same on 25 calls
+njSetkmColorMode	same on 25 calls
+njSqAddress	same on 25 calls
+njStartDraw	same on 25 calls (calls noted, not run)
+njStartMotionEx	same on 25 calls
+njStartMotionObj	same on 25 calls
+njStartMotionObjEx	same on 25 calls
+njStartShapeEx	same on 25 calls
+njStartVertex	same on 25 calls
+njStartVertexIntensity	same on 25 calls
+njStartVertexIntensityOpaque	same on 25 calls
+njStartVertexIntensityOpaqueSpec	same on 25 calls
+njStartVertexIntensityTrans	same on 25 calls
+njStartVertexIntensityTransSpec	same on 25 calls
+njStartVertexNonTexOpaque	same on 25 calls
+njStartVertexNonTexOpaqueIntens	same on 25 calls
+njStartVertexNonTexSpriteOpaque	same on 25 calls
+njStartVertexNonTexSpriteTrans	same on 25 calls
+njStartVertexNonTexTrans	same on 25 calls
+njStartVertexNonTexTransIntens	same on 25 calls
+njStartVertexOpaque	same on 25 calls
+njStartVertexTexOpaque	same on 25 calls
+njStartVertexTexOpaqueIntens	same on 25 calls
+njStartVertexTexOpaqueIntensH	same on 25 calls
+njStartVertexTexTrans	same on 25 calls
+njStartVertexTexTransIntens	same on 25 calls
+njStartVertexTexTransIntensH	same on 25 calls
+njStartVertexTrans	same on 25 calls
+njStopDisplay	same on 25 calls (calls noted, not run)
+njTan	same on 25 calls
+njTextureClampMode	same on 25 calls
+njTextureClip3DP	same on 60 calls
+njTextureFilterMode	same on 25 calls
+njTextureNearClip3DP	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00064 the game leaves 43F5D927 (491.697), ours 43F5D926 (491.696)); 43 of 602 instructions never run (8C057230, 8C057232, 8C057234, 8C057248 ...), accepted: the unsigned-integer-to-float and float-to-unsigned adjustments (adding or subtracting 2^32 when the value is negative or past 2^31): the colour bytes are extu.b results, 0 to 255, and the interpolated bytes are between them, so neither adjustment can apply (8C057230.. and 8C057346..)
+njTextureSizeAddDummy	same on 25 calls
+njTextureSize_Normal	same on 25 calls
+njTextureSize_Palettized	same on 25 calls
+njTextureSize_SVQ	same on 25 calls
+njTextureSize_VQ	same on 25 calls
+njTextureSize_VQPalette	same on 25 calls
+njTranslate	same on 25 calls
+njTranslateEx	same on 25 calls
+njUnitMatrix	same on 25 calls
+njUnitRotPortion	same on 25 calls
+nj_dma_done	same on 25 calls
+nj_upper_str	same on 25 calls
+nj_video_kind	same on 25 calls
+nlaChangeCreditSequence	same on 25 calls
+nlaCheckReleaseBootROM	same on 25 calls
+nlaCoinGetAll	same on 25 calls
+nlaCreditConfForce	same on 25 calls
+nlaCreditServiceRoutine	same on 25 calls
+nlaGetCoinMeterCount	same on 25 calls
+nlaGetCreditData	same on 25 calls
+nlaGetCreditDataP	same on 25 calls
+nlaGetCreditSound	same on 25 calls
+nlaGetSystemFlag	same on 25 calls
+nlaJAMMAAcknowledge2	same on 25 calls; 1 of 95 instructions never run (8C072AFC), accepted: the packet's byte count is never negative (it is a fixed size or the command's 7 or 8 bytes plus a length of 0 to 12), so the count's correction for a negative n (add #3) never runs
+nlaJAMMAAcknowledge2Double	same on 25 calls; 1 of 93 instructions never run (8C072BD4), accepted: the packet's byte count is never negative (it is a fixed size or the command's 7 or 8 bytes plus a length of 0 to 12), so the count's correction for a negative n (add #3) never runs
+nlaJAMMAAcknowledgeCheckSub	same on 25 calls
+nlaJAMMAAcknowledgeCheckSub2	same on 25 calls
+nlaJAMMAAcknowledgeRequest	same on 25 calls
+nlaJAMMACheckCoinCount	same on 25 calls
+nlaJAMMACheckServiceButton	same on 25 calls
+nlaJAMMAFunctionCheck	same on 25 calls; 2 of 386 instructions never run (8C074362, 8C074364), accepted: the functions list's loop ends at a zero type (the while), so the switch's case 0x00 (a break) is never reached: its one jump is dead
+nlaJAMMAInit	same on 25 calls
+nlaJAMMAKeepCommandHead	same on 25 calls
+nlaJAMMAMakeAcknowledgeIndex	same on 25 calls
+nlaJAMMAMakeDoubleCommand	same on 25 calls
+nlaJAMMANoNodeInfo	same on 25 calls
+nlaJAMMAOldRead	same on 25 calls
+nlaJAMMARead	same on 25 calls
+nlaJAMMAReadDouble	same on 25 calls
+nlaJAMMAResetRequest	same on 25 calls; 1 of 61 instructions never run (8C072970), accepted: the packet's byte count is never negative (it is a fixed size or the command's 7 or 8 bytes plus a length of 0 to 12), so the count's correction for a negative n (add #3) never runs
+nlaJAMMASearchNodes	same on 25 calls
+nlaOldJAMMACoinCounter	same on 25 calls
+nlaSetSystemFlagForce	same on 25 calls
+nlaUpdateCreditData	same on 25 calls
+nlaUpdateSystemBackup	same on 25 calls
+nlaUpdateTotalTime	same on 25 calls
+nlaVblankFunction	same on 25 calls
+nla_board_setup	same on 25 calls
+nla_credit_conf_pack	same on 25 calls
+nla_credit_conf_unpack	same on 25 calls
+nla_jvs_cmd13	same on 25 calls; 1 of 52 instructions never run (8C072C8A), accepted: the packet's byte count is never negative (it is a fixed size or the command's 7 or 8 bytes plus a length of 0 to 12), so the count's correction for a negative n (add #3) never runs
+nla_jvs_cmd17	same on 25 calls; 1 of 71 instructions never run (8C072A24), accepted: the packet's byte count is never negative (it is a fixed size or the command's 7 or 8 bytes plus a length of 0 to 12), so the count's correction for a negative n (add #3) never runs
+nla_jvs_coin_read	same on 25 calls; 1 of 74 instructions never run (8C072D1C), accepted: the packet's byte count is never negative (it is a fixed size or the command's 7 or 8 bytes plus a length of 0 to 12), so the count's correction for a negative n (add #3) never runs
+nla_jvs_id_read	same on 25 calls
+nla_jvs_init_hooks	same on 25 calls
+nla_jvs_payout_inc	same on 25 calls
+nla_jvs_poll	same on 25 calls
+nla_jvs_reply_data	same on 25 calls
+nla_jvs_state_in	same on 25 calls
+nla_jvs_state_out	same on 25 calls
+nla_jvs_word_at_bafc	same on 25 calls
+nla_set_up_settings	same on 25 calls
+nla_sysflag_check	same on 25 calls
+nla_sysflag_pack	same on 25 calls
+nla_sysflag_unpack	same on 25 calls
+nla_tail_8c070b62	same on 25 calls
+nla_tail_8c070c08	same on 25 calls
+nla_tail_8c070f54	same on 25 calls
+nla_tail_8c070fb6	same on 25 calls
+nla_tail_8c070fba	same on 25 calls
+nla_thunk_8c0710fc	same on 25 calls
+node_flash	same on 25 calls (calls noted, not run)
+node_fx_create	same on 25 calls (calls noted, not run)
+node_fx_draw	same on 25 calls (calls noted, not run)
+node_fx_end	same on 25 calls (calls noted, not run)
+node_fx_update	same on 25 calls (calls noted, not run)
+node_model_draw	same on 25 calls (calls noted, not run)
+nuCloseBinary	same on 25 calls
+nuFReadCheckBuffer	same on 25 calls
+nuFReadRequest	same on 25 calls
+nuFReadRequestBuffer	same on 25 calls
+nuFReadStatus	same on 27 calls
+nuGetLoadTextureReqMode	same on 25 calls
+nuGetTextureBuffer	same on 25 calls
+nuInitTextureBuffer	same on 25 calls
+nuLoadFileTexture	same on 60 calls
+nuLoadMemoryTexture	same on 60 calls
+nuLoadPaletteFile	same on 25 calls
+nuLoadSurfaceTexture	same on 60 calls
+nuLoadSysAreaTexture	same on 60 calls
+nuLoadTexture	same on 60 calls
+nuLoadTextureLN	same on 60 calls
+nuLoadTextureNum	same on 25 calls
+nuLoadTexturePvmMemory	same on 120 calls
+nuLoadTextureReq	same on 60 calls
+nuLoadTextureReqFileHeader	same on 60 calls
+nuLoadTextureReqFileOpen	same on 60 calls
+nuLoadTextureReqFileRead	same on 25 calls
+nuLoadTextureReqFileReadWait	same on 60 calls
+nuLoadTextureReqGetSurface	same on 60 calls
+nuLoadTextureReqLN	same on 60 calls
+nuLoadTextureReqLoad	same on 25 calls
+nuLoadTextureReqLoadWaitDma	same on 60 calls
+nuLoadTextureReqMemoryHeader	same on 60 calls
+nuLoadTextureReqStart	same on 25 calls
+nuLoadTextureReqStop	same on 25 calls
+nuOpenBinary	same on 25 calls
+nuReadBinary	same on 25 calls; 2 of 266 instructions never run (8C070092, 8C070094), accepted: a POF0 byte has one of the four values of its top two bits, and all four are tested
+nuSearchPvrChunkM	same on 25 calls
+nuSetTexListToPvmM	same on 25 calls
+nuSwapCNK	same on 25 calls
+nuTexFclose	same on 25 calls
+nuTexFopen	same on 25 calls
+nuTexFread	same on 25 calls
+nuTexFreadAll	same on 25 calls
+nuTexFreadReq	same on 25 calls; 2 of 198 instructions never run (8C07060E, 8C070610), accepted: the loop never leaves with the state 3: only the copy that fits sets it, and that returns
+nuTexFseek	same on 25 calls
+nu_copy2	same on 25 calls
+nu_copy4	same on 25 calls
+nu_pvm_size	same on 25 calls
+nu_work_alloc	same on 25 calls
+nu_work_seek	same on 25 calls
+nu_work_set	same on 25 calls
+obj74_draw	same on 25 calls (calls noted, not run)
+obj_bounds	same on 25 calls; 3 of 169 instructions never run (8C08A2BA, 8C08A2BC, 8C08A2BE), accepted: the count (of list entries) as a float is negative only from 2^31 on: no list that size
+obj_draw_parts	same on 25 calls (calls noted, not run)
+obj_flags	same on 25 calls (calls noted, not run)
+obj_in_view	same on 25 calls
+obj_init	same on 25 calls
+obj_make	same on 25 calls
+obj_model_draw	same on 25 calls (calls noted, not run)
+obj_model_draw_motion	same on 25 calls (calls noted, not run)
+obj_model_draw_nodes	same on 25 calls (calls noted, not run)
+obj_model_draw_nodes_motion	same on 25 calls (calls noted, not run)
+obj_part_places	same on 25 calls
+obj_places	same on 25 calls
+option_step	same on 25 calls
+orbit_arm_make	same on 25 calls
+orbit_arm_update	same on 25 calls (calls noted, not run), fmac's product rounded as our fmul's is (unrounded: at 8CD00010 the game leaves 4355A13C (213.63), ours 4355A140 (213.63))
+orbit_make	same on 25 calls
+orbit_place	same on 25 calls
+orbit_ring_create	same on 25 calls
+orbit_ring_spoke_make	same on 25 calls
+orbit_ring_spoke_place	same on 25 calls
+orbit_ring_spoke_update	same on 25 calls
+orbit_ring_update	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00028 the game leaves 3FE0C97F (1.75615), ours 3FE0C980 (1.75615)); 39 of 292 instructions never run (8C0969CC, 8C0969CE, 8C0969D4, 8C0969D6 ...), accepted: the state is an unsigned byte: the switch tests it for < 0 after > 4: never true
+orbit_update	same on 25 calls (calls noted, not run)
+orbit_wave_make	same on 25 calls
+orbit_wave_update	same on 25 calls
+pad_read	same on 25 calls
+pad_repeat_update	same on 25 calls
+pair_create	same on 25 calls (calls noted, not run)
+pair_draw	same on 25 calls (calls noted, not run)
+pair_model_a	same on 25 calls (calls noted, not run)
+pair_model_b	same on 25 calls (calls noted, not run)
+pair_update	same on 25 calls (calls noted, not run)
+part_a_draw	same on 25 calls
+part_a_end	same on 25 calls
+part_a_make	same on 25 calls (calls noted, not run)
+part_a_update	same on 25 calls
+part_b_draw	same on 25 calls
+part_b_fall_make	same on 25 calls
+part_b_fall_step	same on 25 calls
+part_b_make	same on 25 calls (calls noted, not run)
+part_b_shot_make	same on 25 calls
+part_b_spin_make	same on 25 calls
+part_b_spin_step	same on 25 calls
+part_b_turned_draw	same on 25 calls (calls noted, not run)
+part_b_update	same on 25 calls
+part_c_draw	same on 25 calls
+part_c_flight_make	same on 25 calls
+part_c_flight_step	same on 25 calls
+part_c_make	same on 25 calls (calls noted, not run)
+part_c_update	same on 25 calls
+part_init	same on 25 calls (calls noted, not run)
+part_make	same on 25 calls (calls noted, not run)
+part_move	same on 25 calls
+part_setup	same on 25 calls (calls noted, not run)
+part_vel_polar	same on 25 calls
+path_eval	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00358 the game leaves C292DA76 (-73.4267), ours C292DA3A (-73.4262))
+path_open	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CA00004 the game leaves 440464EE (529.577), ours 440464ED (529.577))
+pause_init	same on 25 calls
+pause_menu	same on 25 calls (calls noted, not run); 9 of 414 instructions never run (8C085A32, 8C085A34, 8C085A36, 8C085A88 ...), accepted: the item is a byte of 0 to 2 (as the menu makes it): the (float) of item * 2 + 17 is never negative, so the unsigned fix-up of the conversion (8C085A32) never runs
+pause_menu_create	same on 25 calls (calls noted, not run)
+pause_press	same on 25 calls
+pause_text	same on 25 calls (calls noted, not run)
+pause_update	same on 25 calls (calls noted, not run)
+petal_draw	same on 25 calls (calls noted, not run)
+petal_make	same on 25 calls
+petal_move	same on 25 calls
+petal_update	same on 25 calls
+piece_at_make	same on 25 calls
+piece_burst	same on 25 calls
+piece_create	same on 25 calls
+piece_end_burst	same on 25 calls
+piece_fall	same on 25 calls
+piece_make	same on 25 calls
+piece_make_fall	same on 25 calls
+piece_make_fly	same on 25 calls
+piece_make_glow	same on 25 calls
+piece_move	same on 25 calls
+piece_spawn	same on 25 calls
+piece_update	same on 25 calls
+place_fx_request	same on 25 calls
+play_data_draw	same on 139 calls; 2 of 619 instructions never run (8C0D309C, 8C0D309E), accepted: the chapter loop's first test (8C0D3096, 5 >= 1 on the constant 1) always holds, so its exit (8C0D309C) never runs
+player_clear_input	same on 25 calls
+player_create_q	same on 25 calls
+player_draw_flat	same on 25 calls (calls noted, not run)
+player_draw_path	same on 25 calls (calls noted, not run)
+player_draw_q	same on 25 calls (calls noted, not run)
+player_effect_create	same on 25 calls
+player_fire_q	same on 25 calls
+player_hit_set	same on 25 calls
+player_home	same on 25 calls
+player_init	same on 25 calls
+player_input_q	same on 25 calls
+player_join	same on 25 calls
+player_marker_draw	same on 25 calls (calls noted, not run)
+player_mode_set	same on 25 calls
+player_model_draw	same on 25 calls (calls noted, not run)
+player_move	same on 25 calls (calls noted, not run)
+player_pair_create	same on 25 calls
+player_pair_q	same on 25 calls
+player_shadow_draw	same on 25 calls (calls noted, not run)
+player_stats_clear	same on 25 calls
+player_update_q	same on 25 calls (calls noted, not run)
+players_add_06	same on 25 calls
+players_dec_26	same on 25 calls
+players_hold	same on 25 calls (calls noted, not run)
+players_restore	same on 25 calls (calls noted, not run)
+pod_fx_end	same on 25 calls (calls noted, not run)
+pod_fx_make	same on 25 calls
+pod_spawn	same on 25 calls
+pod_step	same on 25 calls (calls noted, not run)
+pod_update_a	same on 25 calls (calls noted, not run)
+pod_update_b	same on 25 calls (calls noted, not run)
+power_add	same on 25 calls
+puff_create	same on 25 calls
+puff_draw	same on 25 calls (calls noted, not run)
+puff_grow_create	same on 25 calls
+puff_grow_draw	same on 25 calls (calls noted, not run)
+puff_grow_update	same on 25 calls
+puff_seq_start	same on 25 calls
+puff_seq_update	same on 25 calls (calls noted, not run)
+puff_shrink_create	same on 25 calls
+puff_shrink_draw	same on 25 calls (calls noted, not run)
+puff_shrink_update	same on 25 calls
+puff_update	same on 25 calls
+pull_event	same on 25 calls
+pull_fly	same on 25 calls
+pull_follow	same on 25 calls
+pull_make	same on 25 calls
+pull_out_a	same on 25 calls
+pull_out_b	same on 25 calls
+pull_start	same on 25 calls
+pull_update	same on 117 calls; 2 of 455 instructions never run (8C0C135C, 8C0C135E), accepted: the test for a state below 0 (8C0C1358) never holds: the state is a byte the game zero-extends
+pulse_arm_draw	same on 25 calls (calls noted, not run)
+pulse_arm_make	same on 25 calls
+pulse_arm_spec_make	same on 25 calls
+pulse_arm_step	same on 25 calls
+pulse_arm_update	same on 306 calls
+quad_arm_draw	same on 25 calls (calls noted, not run)
+quad_arm_end	same on 25 calls
+quad_arm_make	same on 25 calls
+quad_arm_node1_matrix	same on 25 calls
+quad_arm_node20_matrix	same on 25 calls
+quad_arm_update	same on 211 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD0002C the game leaves C062C130 (-3.54304), ours C062C138 (-3.54304))
+rail_advance	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00144 the game leaves 41003080 (8.01184), ours 4100307C (8.01184))
+rail_draw	same on 25 calls (calls noted, not run)
+rail_make	same on 25 calls
+rail_mover_0	same on 25 calls
+rail_mover_1	same on 25 calls
+rail_mover_2	same on 25 calls; 10 of 131 instructions never run (8C0AFBEA, 8C0AFBEC, 8C0AFCB8, 8C0AFCBA ...), accepted: the phase is an unsigned byte (extu.b), so its test for a negative phase (8C0AFBE6) always holds and the out-of-range jump below it (8C0AFBEA) never runs
+rail_mover_3	same on 25 calls
+rail_path_set	same on 25 calls
+rail_points	same on 25 calls (calls noted, not run)
+rail_probe_make	same on 25 calls
+rail_probe_update	same on 25 calls
+rail_update	same on 25 calls
+rail_zap_make	same on 25 calls
+rail_zap_update	same on 25 calls
+ramp_bar_draw	same on 25 calls (calls noted, not run)
+ramp_bar_update	same on 25 calls
+ramp_draw	same on 25 calls (calls noted, not run)
+ramp_make	same on 25 calls
+ramp_update	same on 25 calls
+rank_bank_load	same on 25 calls (calls noted, not run)
+rank_board_draw	same on 59 calls; 2 of 1223 instructions never run (8C0D2B12, 8C0D2B14), accepted: the quad is drawn after the branch on the bar's side 0 or 2; any other side but 1 and 3 (8C0D2B12: the update only makes it 0 to 3) would draw four vertices whose places nothing set, stack junk
+rank_board_update	same on 1355 calls; 2 of 1132 instructions never run (8C0D332A, 8C0D332C), accepted: the switch's test of the phase for below 0 (8C0D332A: cmp/pz on the halfword the routine has just zero-extended) never fails
+rank_check	same on 25 calls
+rank_draw	same on 25 calls; 6 of 599 instructions never run (8C08497E, 8C084980, 8C084CFA, 8C084CFC ...), accepted: the player is 0 or 1 (the two pads): the defaults of the tests "player == 0 or 1" (8C08497E, 8C084CFA) and the two branches that only a player 2 would take (the name entry is 0 or 1)
+rank_enter	same on 25 calls
+rank_env_init	same on 25 calls (calls noted, not run)
+rank_insert	same on 25 calls
+rank_light_init	same on 25 calls
+rank_logo_draw	same on 25 calls (calls noted, not run)
+rank_logo_make	same on 25 calls
+rank_logo_update	same on 25 calls (calls noted, not run)
+rank_rows_near	same on 25 calls
+rank_rows_reset	same on 25 calls
+rank_rows_slide	same on 25 calls
+rank_start	same on 25 calls
+rank_task	same on 25 calls
+rank_text_draw	same on 25 calls (calls noted, not run)
+rank_timeout_make	same on 25 calls
+rank_timeout_update	same on 25 calls
+rank_view_draw	same on 25 calls (calls noted, not run)
+rank_view_make	same on 25 calls
+rank_view_update	same on 25 calls (calls noted, not run)
+realloc	same on 25 calls
+result_create	same on 25 calls
+result_draw	same on 25 calls (calls noted, not run)
+result_rank_pick	same on 25 calls
+result_step	same on 25 calls; 2 of 483 instructions never run (8C08F0E6, 8C08F0E8), accepted: the switch's compare against 0 (8C08F0E6): the state byte is read unsigned, never below 0
+result_update	same on 25 calls
+ribbon_draw	same on 25 calls (calls noted, not run)
+ribbon_make	same on 25 calls
+ribbon_update	same on 480 calls
+ring11_make	same on 25 calls
+ring12_make	same on 25 calls
+ring12_update	same on 25 calls
+ring_bolt_draw	same on 25 calls (calls noted, not run)
+ring_bolt_make	same on 25 calls
+ring_bolt_update	same on 25 calls
+ring_bolts_update	same on 25 calls
+ring_create	same on 25 calls
+ring_draw	same on 25 calls (calls noted, not run)
+ring_make	same on 25 calls
+ring_part_beam	same on 25 calls (calls noted, not run), fmac's product rounded as our fmul's is (unrounded: at 8CD00030 the game leaves 44BE22B0 (1521.08), ours 44BE22AF (1521.08))
+ring_part_burst	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00710 the game leaves C1BF5DEB (-23.9209), ours C1BF5DEC (-23.9209)); 5 of 566 instructions never run (8C096484, 8C096486, 8C096812, 8C096814 ...), accepted: the switch is on a byte the game zero-extends, so its test for a negative state (8C096480-8C096486) never holds; and the unsigned fix-up of the beam's step count (8C096812-8C096816, adds 2^32 when the float is negative) never runs, since a count shifted right by 2 is never negative
+ring_part_init	same on 25 calls (calls noted, not run)
+ring_part_start	same on 25 calls (calls noted, not run)
+ring_piece_draw	same on 25 calls (calls noted, not run)
+ring_piece_make	same on 25 calls
+ring_piece_place	same on 25 calls
+ring_piece_shoot	same on 25 calls
+ring_piece_step	same on 25 calls
+ring_piece_task_make	same on 25 calls
+ring_piece_update	same on 25 calls
+ring_place	same on 25 calls
+ring_shot_make	same on 25 calls
+ring_shot_place	same on 25 calls
+ring_shot_step	same on 25 calls
+ring_step	same on 25 calls
+ring_task_draw	same on 25 calls (calls noted, not run)
+ring_update	same on 25 calls
+ring_wave_a	same on 25 calls
+ring_wave_b	same on 25 calls
+ring_wave_c	same on 25 calls
+rotor_blade_draw	same on 25 calls (calls noted, not run)
+rotor_blade_update	same on 25 calls
+rotor_draw	same on 25 calls (calls noted, not run)
+rotor_make	same on 25 calls
+rotor_settle	same on 25 calls
+rotor_shot_burst	same on 25 calls
+rotor_shot_draw	same on 25 calls (calls noted, not run)
+rotor_shot_make	same on 25 calls
+rotor_shot_update	same on 23 calls
+rotor_update	same on 354 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00B28 the game leaves 407C5D7F (3.94321), ours 407C5D80 (3.94321)); 2 of 1860 instructions never run (8C0B42D0, 8C0B42D2), accepted: the switch's test for a state below 0 (8C0B42D0) never holds: the state is a byte the game zero-extends
+satellite_make	same on 25 calls
+satellite_place	same on 25 calls
+satellite_update	same on 25 calls
+sbExitSystem	same on 25 calls (calls noted, not run)
+sbInitSystem	same on 25 calls (calls noted, not run)
+sb_destroy_global_chain	same on 25 calls
+sb_static_initializers	same on 25 calls; 8 of 21 instructions never run (8C078050, 8C078052, 8C078054, 8C078056 ...), accepted: the table has no routines: the start and the end are the same address (8C117208), so the call in the loop never runs
+scatter_create	same on 25 calls
+scatter_draw	same on 25 calls (calls noted, not run)
+scatter_update	same on 25 calls (calls noted, not run)
+scene_env_draw	same on 25 calls (calls noted, not run)
+scene_env_end	same on 25 calls (calls noted, not run)
+scene_env_init	same on 25 calls (calls noted, not run)
+scene_env_make	same on 25 calls (calls noted, not run)
+scene_env_update	same on 25 calls (calls noted, not run)
+score_add	same on 25 calls
+score_both	same on 25 calls
+score_record_stage	same on 25 calls
+score_units_add	same on 25 calls
+screen_init	same on 25 calls (calls noted, not run)
+script_op04	same on 25 calls
+script_op14	same on 25 calls
+script_op18	same on 25 calls
+script_run	same on 25 calls
+sdArm7ResetKeep	same on 25 calls
+sdArm7ResetRel	same on 25 calls
+sdBankDownloadCalculateCheckSum	same on 25 calls
+sdBankDownloadCallback	same on 25 calls (calls noted, not run)
+sdBankDownloadExCallback	same on 25 calls
+sdBankDownloadSimple	same on 25 calls (calls noted, not run)
+sdBankIsHeader	same on 25 calls
+sdDrvCheckExecute	same on 25 calls
+sdDrvFinish	same on 25 calls
+sdDrvGetExecCounter	same on 25 calls
+sdDrvGetInfo	same on 25 calls
+sdDrvInit	same on 25 calls (calls noted, not run)
+sdDrvMidiSeqSetSpeed	same on 25 calls
+sdDrvMidiSetPan	same on 25 calls
+sdDrvMidiSetPitch	same on 25 calls
+sdDrvMidiSetVol	same on 25 calls
+sdDrvPstmSetPan	same on 25 calls
+sdDrvPstmSetPitch	same on 25 calls
+sdDrvPstmSetVol	same on 25 calls
+sdDrvShotSetPan	same on 25 calls
+sdDrvShotSetPitch	same on 25 calls
+sdDrvShotSetVol	same on 25 calls
+sdHostCmd2ndBufInit	same on 25 calls
+sdHostCmd2ndBufSend	same on 25 calls
+sdHostCmdPrimBufFlush	same on 25 calls
+sdHostCmdPrimBufFlushCallback	same on 25 calls
+sdHostCmdPrimBufInit	same on 25 calls
+sdHostCmdPrimBufSet	same on 25 calls
+sdHostCmdServer	same on 25 calls
+sdMemBlkCheck	same on 25 calls
+sdMemBlkCpuTransfer	same on 25 calls
+sdMemBlkCreate	same on 25 calls; 3 of 81 instructions never run (8C05EE18, 8C05EE1A, 8C05EE1C), accepted: sd_state is set by sdSysInit before any sound call; the read of sd_state->memblk (address 0x4C, the boot ROM on the board) comes before the check, so the branch only follows that read
+sdMemBlkDestroy	same on 25 calls; 8 of 116 instructions never run (8C05EF34, 8C05EF36, 8C05EF38, 8C05EF3A ...), accepted: the wait loop 8C05EF34 to 8C05EF42 (for a busy block) is never entered: its test tst r5,r5 is on r5, which the delay slot of the branch before it zeroes, so the branch always skips it
+sdMemBlkDestroyAll	same on 25 calls
+sdMemBlkDmaTransfer	same on 25 calls
+sdMemBlkEndTransferHandller	same on 25 calls
+sdMemBlkExecuteRealUseCallback	same on 25 calls
+sdMemBlkExecuteUserSetCallback	same on 25 calls
+sdMemBlkGetRealUseSz	same on 25 calls
+sdMemBlkGetStat	same on 25 calls
+sdMemBlkGetUserSetCallback	same on 25 calls
+sdMemBlkGetUserSetPtr	same on 25 calls
+sdMemBlkGetUserSetSz	same on 25 calls
+sdMemBlkInit	same on 25 calls
+sdMemBlkQueueGetPushNum	same on 25 calls
+sdMemBlkQueueInit	same on 25 calls
+sdMemBlkQueuePop	same on 25 calls
+sdMemBlkQueuePush	same on 25 calls
+sdMemBlkServer	same on 25 calls
+sdMemBlkSetPrm	same on 25 calls
+sdMemBlkSetRealUseAll	same on 25 calls
+sdMemBlkSetRealUseCallback	same on 25 calls
+sdMemBlkSetRealUsePtr	same on 25 calls
+sdMemBlkSetRealUseSz	same on 25 calls
+sdMemBlkSetStat	same on 25 calls
+sdMemBlkSetTransferMode	same on 25 calls
+sdMemBlkSetUserSetAll	same on 25 calls
+sdMemBlkSetUserSetCallback	same on 25 calls
+sdMemBlkSetUserSetPtr	same on 25 calls
+sdMemBlkSetUserSetSz	same on 25 calls
+sdMemBlkTransfer	same on 25 calls
+sdMidiClose	same on 25 calls
+sdMidiCloseAll	same on 25 calls
+sdMidiGetDrctLev	same on 25 calls
+sdMidiGetErr	same on 25 calls
+sdMidiGetFlg	same on 25 calls
+sdMidiGetFxInLev	same on 25 calls
+sdMidiGetPan	same on 25 calls
+sdMidiGetPitch	same on 25 calls
+sdMidiGetStat	same on 25 calls
+sdMidiGetVol	same on 25 calls
+sdMidiOpen	same on 25 calls
+sdMidiPrmDefault	same on 25 calls
+sdMidiResetPrm	same on 25 calls
+sdMidiSeqContinue	same on 25 calls
+sdMidiSeqGetCurAdr	same on 25 calls
+sdMidiSeqGetSpeed	same on 25 calls
+sdMidiSeqGetTotalBeatTime	same on 25 calls
+sdMidiSeqPause	same on 25 calls
+sdMidiSeqPlay	same on 25 calls
+sdMidiSeqSetSpeed	same on 25 calls
+sdMidiSeqStop	same on 25 calls
+sdMidiSeqStopAll	same on 25 calls
+sdMidiServer	same on 25 calls
+sdMidiSetFxInLev	same on 25 calls
+sdMidiSetPan	same on 25 calls
+sdMidiSetVol	same on 25 calls
+sdMltDownloadEx	same on 25 calls
+sdMltDownloadExFinish	same on 25 calls
+sdModuleCheckPort	same on 25 calls
+sdModuleClose	same on 25 calls
+sdModuleOpen	same on 25 calls
+sdModuleRefInit	same on 25 calls; 11 of 199 instructions never run (8C0617F2, 8C0617F4, 8C0617F6, 8C0617F8 ...), accepted: a loop (8C0617F2-8C061806, after the stream records are marked) is guarded by a test of r5, which the routine sets to 0 at its start and never changes: the test is always true, so the loop never runs (no input can reach it)
+sdPstmCalcHzToBaseNote	same on 25 calls
+sdPstmClose	same on 25 calls
+sdPstmCloseAll	same on 25 calls
+sdPstmGetCurAdr	same on 25 calls
+sdPstmIsTransferWaveData	same on 25 calls
+sdPstmOnMemServer	same on 25 calls
+sdPstmOnMemStop	same on 25 calls
+sdPstmPlay	same on 25 calls
+sdPstmResetPrm	same on 25 calls
+sdPstmResetPrmWrk	same on 25 calls
+sdPstmServer	same on 25 calls
+sdPstmSetPan	same on 25 calls
+sdPstmSetPitch	same on 25 calls
+sdPstmSetVol	same on 25 calls
+sdPstmStop	same on 25 calls
+sdPstmStopWrk	same on 25 calls
+sdPstmTransferWaveData	same on 25 calls
+sdShotClose	same on 25 calls
+sdShotCloseAll	same on 25 calls
+sdShotGetCurAdr	same on 25 calls
+sdShotGetDrctLev	same on 25 calls
+sdShotGetErr	same on 25 calls
+sdShotGetFlg	same on 25 calls
+sdShotGetFxInLev	same on 25 calls
+sdShotGetPan	same on 25 calls
+sdShotGetPitch	same on 25 calls
+sdShotGetStat	same on 25 calls
+sdShotGetTotalSmpFrame	same on 25 calls
+sdShotGetVol	same on 25 calls
+sdShotOpen	same on 25 calls
+sdShotPlay	same on 25 calls
+sdShotResetPrm	same on 25 calls
+sdShotServer	same on 25 calls
+sdShotSetDefaultPrm	same on 25 calls
+sdShotSetFxInLev	same on 25 calls
+sdShotSetPan	same on 25 calls
+sdShotSetReleaseMode	same on 25 calls
+sdShotSetVol	same on 25 calls
+sdShotStop	same on 25 calls
+sdShotStopAll	same on 25 calls
+sdSndClearFxPrg	same on 25 calls
+sdSndMemAllocateBank	same on 25 calls
+sdSndMemBlockAllocate	same on 25 calls
+sdSndMemBlockGetMap	same on 25 calls
+sdSndMemClear	same on 25 calls
+sdSndMemRead16	same on 25 calls
+sdSndMemRead32	same on 25 calls
+sdSndMemRead32Copy	same on 25 calls
+sdSndMemRead8	same on 25 calls
+sdSndMemRead8Copy	same on 25 calls
+sdSndMemWrite32	same on 25 calls
+sdSndMemWrite8	same on 25 calls
+sdSndMemWriteWord	same on 25 calls
+sdSndSetFxPrg	same on 25 calls
+sdSndSetMasterVol	same on 25 calls
+sdSndSetPanMode	same on 25 calls
+sdSndStopAll	same on 25 calls
+sdSysErrTrap	same on 25 calls
+sdSysFinish	same on 25 calls
+sdSysG2DmaGetSoftInterrupt	same on 25 calls
+sdSysG2DmaSetSoftInterrupt	same on 25 calls
+sdSysHostCmdBufFlush	same on 25 calls
+sdSysHostCmdOnce	same on 25 calls
+sdSysInit	same on 25 calls
+sdSysServer	same on 25 calls
+sdSysSetErrCallback	same on 25 calls
+sdSysSetSlotNum	same on 25 calls
+sdSysVsyncServer	same on 25 calls
+sdUtilCalculationFade	same on 25 calls
+sd_log10_checked	same on 25 calls
+sd_memblk_dma_fail	same on 25 calls
+sd_memblk_exec_real_trap	same on 25 calls
+sd_pstm_xfer_real_cb	same on 25 calls
+seeker_create	same on 25 calls
+seeker_create_a	same on 25 calls
+seeker_draw	same on 25 calls (calls noted, not run)
+seeker_update	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD01870 the game leaves 3E29FB5A (0.165998), ours 3E29FB5C (0.165998))
+serpent_create	same on 25 calls
+serpent_draw	same on 25 calls (calls noted, not run)
+serpent_end	same on 25 calls
+serpent_group_create	same on 25 calls
+serpent_group_update	same on 25 calls
+serpent_seg_draw	same on 25 calls (calls noted, not run)
+serpent_seg_make	same on 25 calls
+serpent_seg_shot_a	same on 25 calls
+serpent_seg_shot_b	same on 25 calls
+serpent_seg_update	same on 25 calls
+serpent_update	same on 25 calls; 2 of 685 instructions never run (8C09872A, 8C09872C), accepted: the switch on the state byte tests it for below 0 (8C09872A): the byte is read unsigned, so it never is
+settings_draw	same on 25 calls
+sfx_bank_load_q	same on 25 calls (calls noted, not run)
+shape_draw	same on 25 calls (calls noted, not run)
+shape_matrix_504	same on 25 calls
+shape_matrix_544	same on 25 calls
+shape_matrix_584	same on 25 calls
+shape_matrix_5c4	same on 25 calls
+shape_matrix_save	same on 25 calls
+shape_points_a	same on 25 calls
+shape_points_b	same on 25 calls
+shard_create	same on 25 calls
+shard_draw	same on 25 calls (calls noted, not run)
+shard_update	same on 25 calls (calls noted, not run)
+ship_burst	same on 25 calls (calls noted, not run)
+ship_burst_make	same on 25 calls
+ship_burst_update	same on 25 calls
+ship_debris_emit	same on 25 calls (calls noted, not run)
+ship_draw	same on 25 calls
+ship_emit_one	same on 25 calls (calls noted, not run)
+ship_flash_burst	same on 25 calls (calls noted, not run), fmac's product rounded as our fmul's is (unrounded: call 18 of the routine: the game flash_create(0x0, stack, 9a99e9bf67661fc000000000, 0x2, 0xffffff81, 0x0, 0x0, 0x0, 0x3f79999a, 0x3fc00000), ours flash_create(0x0, stack, 9a99e9bf66661fc000000000, 0x2, 0xffffff81, 0x0, 0x0, 0x0, 0x3f79999a, 0x3fc00000))
+ship_glow_draw	same on 25 calls (calls noted, not run), fmac's product rounded as our fmul's is (unrounded: call 4 of the routine: the game sprite_draw_here_nearer(0x40200000, 0x1840000, 0x10a02, cdcce6c0cdcc66c0, 0x0), ours sprite_draw_here_nearer(0x40200000, 0x1840000, 0x10a02, cecce6c0cecc66c0, 0x0))
+ship_pair_create	same on 25 calls
+ship_pair_flares	same on 25 calls (calls noted, not run)
+ship_pair_follow	same on 25 calls
+ship_pair_frame	same on 25 calls (calls noted, not run)
+ship_pair_launch	same on 25 calls
+ship_pair_point	same on 25 calls (calls noted, not run)
+ship_pair_return	same on 25 calls
+ship_pair_rise	same on 25 calls; 2 of 343 instructions never run (8C0B76A6, 8C0B76A8), accepted: the signed state is tested for negative only after the unsigned test: never negative there
+ship_pair_rise_create	same on 25 calls
+ship_pair_rise_goal	same on 25 calls
+ship_pair_rise_start	same on 25 calls
+ship_pair_start	same on 25 calls
+ship_part_a_update	same on 25 calls (calls noted, not run)
+ship_part_b_update	same on 25 calls (calls noted, not run)
+ship_part_make	same on 25 calls
+ship_part_step	same on 25 calls
+ship_seq_create	same on 25 calls
+ship_seq_draw	same on 25 calls (calls noted, not run)
+ship_seq_update	same on 25 calls (calls noted, not run)
+ship_trail_calc	same on 25 calls (calls noted, not run)
+shot_create_q	same on 25 calls
+shot_draw_q	same on 25 calls (calls noted, not run)
+shot_edge_update	same on 25 calls
+shot_flares_make	same on 25 calls
+shot_fly_make	same on 25 calls
+shot_fly_update	same on 25 calls
+shot_hit_create	same on 25 calls
+shot_hit_update	same on 25 calls
+shot_model_end	same on 25 calls
+shot_model_make	same on 25 calls
+shot_model_update	same on 25 calls
+shot_node_draw	same on 25 calls
+shot_pair_draw	same on 25 calls (calls noted, not run)
+shot_pair_fire	same on 25 calls
+shot_pair_limit_make	same on 25 calls
+shot_pair_limit_step	same on 25 calls
+shot_pair_make	same on 25 calls
+shot_pair_spawn	same on 25 calls
+shot_pair_step	same on 25 calls
+shot_part_draw	same on 25 calls (calls noted, not run)
+shot_part_update	same on 25 calls
+shot_side_reset	same on 25 calls
+shot_task_start	same on 25 calls
+shot_update_q	same on 25 calls
+shower_grid_make	same on 25 calls
+shower_make	same on 25 calls
+shower_step	same on 25 calls
+side_ctl_fire	same on 25 calls
+side_ctl_make	same on 25 calls
+side_ctl_place	same on 25 calls
+side_ctl_update	same on 620 calls; 4 of 923 instructions never run (8C0CF9B0, 8C0CF9B2, 8C0CFEBA, 8C0CFEBC), accepted: the switch's test for a state below 0 (8C0CF9AC) never holds: the state is a byte the game zero-extends; and in state 3 the test frame < 0x104 (8C0CFEB6) always holds after frame < 0x100 did, so its exit (8C0CFEBA) never runs
+side_mark_draw	same on 25 calls (calls noted, not run)
+side_mark_make	same on 25 calls
+side_mark_start	same on 25 calls (calls noted, not run)
+side_pos	same on 25 calls
+side_show_update	same on 138 calls; 2 of 1276 instructions never run (8C0B110A, 8C0B110C), accepted: the state byte is unsigned, so the switch's test for a negative state (8C0B110A) never holds
+six_part_draw	same on 25 calls (calls noted, not run)
+six_part_make	same on 25 calls
+six_part_update	same on 257 calls; 2 of 430 instructions never run (8C0CCBB8, 8C0CCBBA), accepted: the switch's test for a state below 0 (8C0CCBB8) never holds: the state is a byte the game zero-extends
+slot_seq_draw	same on 25 calls
+slot_seq_make	same on 25 calls
+slot_seq_update	same on 25 calls
+slot_spread_set	same on 25 calls (calls noted, not run)
+snd_frame	same on 25 calls (calls noted, not run)
+snd_init	same on 25 calls (calls noted, not run)
+snd_load_driver	same on 25 calls (calls noted, not run)
+snd_midi_move	same on 25 calls (calls noted, not run)
+snd_midi_pause	same on 25 calls
+snd_midi_play	same on 25 calls
+snd_midi_play_wait	same on 25 calls
+snd_midi_playing	same on 25 calls
+snd_midi_resume	same on 25 calls
+snd_midi_start	same on 25 calls (calls noted, not run)
+snd_midi_stop	same on 25 calls (calls noted, not run)
+snd_midi_stop_all	same on 25 calls (calls noted, not run)
+snd_midi_wait_update	same on 25 calls (calls noted, not run)
+snd_port_find	same on 25 calls
+snd_pos_pan	same on 25 calls
+snd_pos_vol	same on 25 calls
+snd_set_mono	same on 25 calls (calls noted, not run)
+snd_set_stereo	same on 25 calls (calls noted, not run)
+snd_shot_fade	same on 25 calls (calls noted, not run)
+snd_shot_move	same on 25 calls (calls noted, not run)
+snd_shot_pause	same on 25 calls
+snd_shot_play	same on 25 calls
+snd_shot_playing	same on 25 calls
+snd_shot_resume	same on 25 calls
+snd_shot_start	same on 25 calls
+snd_shot_stop	same on 25 calls (calls noted, not run)
+spark_aim_step	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD008E8 the game leaves BFEA367B (-1.82979), ours BFEA367A (-1.82979))
+spark_create	same on 25 calls (calls noted, not run)
+spark_draw	same on 25 calls (calls noted, not run)
+spark_fan_step	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD008E4 the game leaves 41C80001 (25), ours 41C80000 (25))
+spark_flash_draw	same on 25 calls (calls noted, not run)
+spark_make	same on 25 calls
+spark_mat_draw	same on 25 calls (calls noted, not run)
+spark_mat_make	same on 25 calls
+spark_mat_update	same on 25 calls
+spark_obj_draw	same on 25 calls
+spark_piece_make	same on 25 calls (calls noted, not run)
+spark_rec_make	same on 25 calls
+spark_rise_draw	same on 25 calls (calls noted, not run)
+spark_rise_make	same on 25 calls
+spark_rise_step	same on 25 calls
+spark_seq_event_make	same on 25 calls
+spark_seq_make	same on 25 calls
+spark_seq_update	same on 25 calls
+spark_side_make	same on 25 calls
+spark_step	same on 25 calls
+spark_stream_make	same on 25 calls
+spark_stream_part	same on 25 calls
+spark_stream_part_init	same on 25 calls
+spark_stream_part_step	same on 25 calls
+spark_stream_update	same on 25 calls
+spark_update	same on 25 calls
+sparks_burst_q	same on 25 calls
+spin_create	same on 25 calls
+spin_create_for	same on 25 calls
+spin_draw	same on 25 calls (calls noted, not run)
+spin_piece_make	same on 25 calls
+spin_piece_update	same on 25 calls
+spin_update	same on 25 calls (calls noted, not run)
+spiral_make	same on 25 calls
+spiral_point	same on 25 calls
+spiral_update	same on 25 calls
+spline_slopes	same on 25 calls
+spline_solve	same on 25 calls
+spline_steps	same on 25 calls
+spoke_arm_draw	same on 25 calls
+spoke_arm_make	same on 25 calls
+spoke_arm_spec_make	same on 25 calls
+spoke_arm_state	same on 25 calls
+spoke_arm_update	same on 33 calls
+spoke_ctl_make	same on 25 calls
+spoke_ctl_update	same on 25 calls
+spoke_make	same on 25 calls
+spoke_part_dying	same on 25 calls
+spoke_step	same on 25 calls
+spoke_track	same on 25 calls
+spread_emit_make	same on 25 calls
+spread_emit_update	same on 25 calls
+spread_piece_make	same on 25 calls
+spread_piece_spawn	same on 25 calls
+spread_ship_blend	same on 25 calls
+spread_ship_draw	same on 25 calls (calls noted, not run)
+spread_ship_part_draw	same on 25 calls (calls noted, not run)
+spread_ship_setup	same on 25 calls
+spread_ship_step	same on 25 calls
+spread_wave_burst	same on 25 calls
+spread_wave_close	same on 25 calls
+sprite_digits_draw	same on 25 calls (calls noted, not run)
+sprite_draw_3d	same on 25 calls
+sprite_draw_here	same on 25 calls
+sprite_draw_here_nearer	same on 25 calls
+sprite_draw_here_z	same on 25 calls
+sprite_draw_pos	same on 25 calls
+sprite_quad_aspect	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000C0 the game leaves 43CD06D7 (410.053), ours 43CD06D6 (410.053))
+sprite_quad_aspect_scaled	same on 25 calls
+sprite_quad_field	same on 25 calls
+sprite_quad_field_scaled	same on 25 calls
+sprite_quad_plain	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000A8 the game leaves C1A1138E (-20.1345), ours C1A1138C (-20.1345))
+sprite_quad_plain_scaled	same on 25 calls
+sprite_quad_pos	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00090 the game leaves 422893CD (42.1443), ours 422893CC (42.1443))
+sprite_quad_pos_scaled	same on 25 calls
+sprite_quad_size	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00090 the game leaves 4336A0FB (182.629), ours 4336A0FA (182.629))
+sprite_quad_size_scaled	same on 25 calls
+sprite_tex	same on 25 calls (calls noted, not run)
+sprite_text_draw	same on 25 calls (calls noted, not run)
+st_enemy_create	same on 25 calls (calls noted, not run)
+st_enemy_draw	same on 25 calls (calls noted, not run)
+st_enemy_update	same on 25 calls (calls noted, not run)
+st_load_all	same on 25 calls (calls noted, not run)
+st_load_bg00	same on 25 calls (calls noted, not run)
+st_load_obj00	same on 25 calls (calls noted, not run)
+st_load_obj01	same on 25 calls (calls noted, not run)
+stage1_events_a	same on 25 calls (calls noted, not run)
+stage1_events_b	same on 25 calls (calls noted, not run)
+stage1_events_c	same on 25 calls (calls noted, not run)
+stage1_events_d	same on 25 calls (calls noted, not run)
+stage1_events_e	same on 25 calls (calls noted, not run)
+stage1_free_bg01	same on 25 calls (calls noted, not run)
+stage1_free_obj00_bg02	same on 25 calls (calls noted, not run)
+stage1_free_obj01	same on 25 calls (calls noted, not run)
+stage1_load_bg03	same on 25 calls (calls noted, not run)
+stage1_load_boss	same on 25 calls (calls noted, not run)
+stage1_load_obj00_bg02	same on 25 calls (calls noted, not run)
+stage1_load_obj01_bg01	same on 25 calls (calls noted, not run)
+stage1_music	same on 25 calls (calls noted, not run)
+stage1_start	same on 25 calls (calls noted, not run)
+stage2_env_night	same on 25 calls (calls noted, not run)
+stage2_env_start	same on 25 calls (calls noted, not run)
+stage2_events_a	same on 25 calls (calls noted, not run)
+stage2_events_b	same on 25 calls (calls noted, not run)
+stage2_events_c	same on 25 calls (calls noted, not run)
+stage2_events_d	same on 25 calls (calls noted, not run)
+stage2_fog_dusk	same on 25 calls
+stage2_fog_dusk_far	same on 25 calls
+stage2_fog_night	same on 25 calls
+stage2_free_bg00	same on 25 calls (calls noted, not run)
+stage2_free_bg00b	same on 25 calls (calls noted, not run)
+stage2_free_obj	same on 25 calls (calls noted, not run)
+stage2_hud_pair_a	same on 25 calls (calls noted, not run)
+stage2_hud_pair_b	same on 25 calls (calls noted, not run)
+stage2_light_dusk	same on 25 calls (calls noted, not run)
+stage2_load_bg00	same on 25 calls (calls noted, not run)
+stage2_load_bg00b	same on 25 calls (calls noted, not run)
+stage2_load_bg00b_now	same on 25 calls (calls noted, not run)
+stage2_load_bg01	same on 25 calls (calls noted, not run)
+stage2_load_boss	same on 25 calls (calls noted, not run)
+stage2_load_boss_bank	same on 25 calls (calls noted, not run)
+stage2_load_first	same on 25 calls (calls noted, not run)
+stage2_load_late	same on 25 calls (calls noted, not run)
+stage2_load_obj00	same on 25 calls (calls noted, not run)
+stage2_load_obj01	same on 25 calls (calls noted, not run)
+stage2_music	same on 25 calls (calls noted, not run)
+stage2_music_boss	same on 25 calls (calls noted, not run)
+stage2_music_quiet	same on 25 calls (calls noted, not run)
+stage2_part_a0_draw	same on 25 calls (calls noted, not run)
+stage2_part_a0_hit	same on 25 calls (calls noted, not run)
+stage2_part_a1_draw	same on 25 calls (calls noted, not run)
+stage2_part_a1_hit	same on 25 calls (calls noted, not run)
+stage2_part_b0_draw	same on 25 calls (calls noted, not run)
+stage2_part_b0_hit	same on 25 calls (calls noted, not run)
+stage2_part_b1_draw	same on 25 calls (calls noted, not run)
+stage2_part_b1_hit	same on 25 calls (calls noted, not run)
+stage2_start	same on 25 calls (calls noted, not run)
+stage2_wings_start	same on 25 calls
+stage2_wipe	same on 25 calls (calls noted, not run)
+stage3_caption_draw	same on 25 calls
+stage3_caption_make	same on 25 calls
+stage3_caption_update	same on 25 calls
+stage3_cue_draw	same on 25 calls
+stage3_cue_start	same on 25 calls
+stage3_cue_start_thunk	same on 25 calls
+stage3_cue_update	same on 25 calls (calls noted, not run)
+stage3_events_a	same on 25 calls (calls noted, not run)
+stage3_events_b	same on 25 calls (calls noted, not run)
+stage3_fog_a	same on 25 calls
+stage3_fog_b	same on 25 calls
+stage3_fog_fade	same on 25 calls
+stage3_free_bg00	same on 25 calls (calls noted, not run)
+stage3_free_bg01	same on 25 calls (calls noted, not run)
+stage3_free_obj	same on 25 calls (calls noted, not run)
+stage3_fx_make	same on 25 calls
+stage3_grid_draw	same on 25 calls
+stage3_grid_start	same on 25 calls (calls noted, not run)
+stage3_grid_start_thunk	same on 25 calls (calls noted, not run)
+stage3_grid_update	same on 25 calls (calls noted, not run)
+stage3_init	same on 25 calls (calls noted, not run)
+stage3_light_a	same on 25 calls (calls noted, not run)
+stage3_light_b	same on 25 calls (calls noted, not run)
+stage3_load_bg00	same on 25 calls (calls noted, not run)
+stage3_load_bg01	same on 25 calls (calls noted, not run)
+stage3_load_bg02	same on 25 calls (calls noted, not run)
+stage3_load_bg02_boss_now	same on 25 calls (calls noted, not run)
+stage3_load_boss	same on 25 calls (calls noted, not run)
+stage3_load_first	same on 25 calls (calls noted, not run)
+stage3_load_late	same on 25 calls (calls noted, not run)
+stage3_load_obj00	same on 25 calls (calls noted, not run)
+stage3_load_obj01	same on 25 calls (calls noted, not run)
+stage3_music	same on 25 calls (calls noted, not run)
+stage3_music_boss	same on 25 calls (calls noted, not run)
+stage3_music_quiet	same on 25 calls (calls noted, not run)
+stage3_pause_count	same on 25 calls
+stage3_pulse_draw	same on 25 calls
+stage3_pulse_update	same on 25 calls
+stage3_seg_draw	same on 25 calls
+stage3_seg_start	same on 25 calls
+stage3_seg_start_thunk	same on 25 calls
+stage3_seg_update	same on 25 calls (calls noted, not run)
+stage3_ship_flag_set	same on 25 calls
+stage3_ship_make	same on 25 calls
+stage3_ship_update	same on 25 calls
+stage3_start	same on 25 calls (calls noted, not run)
+stage3_timer_make	same on 25 calls
+stage3_timer_update	same on 25 calls
+stage3_wipe	same on 25 calls (calls noted, not run)
+stage4_area_make	same on 25 calls
+stage4_area_update	same on 25 calls (calls noted, not run)
+stage4_arm_burst	same on 25 calls
+stage4_arm_draw	same on 25 calls
+stage4_arm_end	same on 25 calls (calls noted, not run)
+stage4_arm_init	same on 25 calls
+stage4_arm_make	same on 25 calls
+stage4_arm_update	same on 25 calls
+stage4_events_a	same on 25 calls (calls noted, not run)
+stage4_events_b	same on 25 calls (calls noted, not run)
+stage4_events_c	same on 25 calls (calls noted, not run)
+stage4_fog_a	same on 25 calls
+stage4_fog_b	same on 25 calls
+stage4_fog_c	same on 25 calls
+stage4_fog_d	same on 25 calls
+stage4_fog_e	same on 25 calls
+stage4_fog_f	same on 25 calls
+stage4_gun_draw	same on 25 calls (calls noted, not run)
+stage4_gun_end	same on 25 calls (calls noted, not run)
+stage4_gun_make	same on 25 calls
+stage4_gun_update	same on 25 calls
+stage4_init	same on 25 calls (calls noted, not run)
+stage4_load_all	same on 25 calls (calls noted, not run)
+stage4_load_bg00	same on 25 calls (calls noted, not run)
+stage4_load_obj00	same on 25 calls (calls noted, not run)
+stage4_load_obj01	same on 25 calls (calls noted, not run)
+stage4_music	same on 25 calls (calls noted, not run)
+stage4_music_100	same on 25 calls (calls noted, not run)
+stage4_music_101	same on 25 calls (calls noted, not run)
+stage4_music_102	same on 25 calls (calls noted, not run)
+stage4_music_103	same on 25 calls (calls noted, not run)
+stage4_music_boss	same on 25 calls (calls noted, not run)
+stage4_music_quiet	same on 25 calls (calls noted, not run)
+stage4_part_draw	same on 25 calls (calls noted, not run)
+stage4_part_hook_mat_2f4	same on 25 calls (calls noted, not run)
+stage4_part_hook_mat_334	same on 25 calls (calls noted, not run)
+stage4_part_init	same on 25 calls (calls noted, not run)
+stage4_part_node	same on 25 calls
+stage4_part_turn_matrix	same on 25 calls (calls noted, not run)
+stage4_part_update	same on 311 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD008AC the game leaves C1155C18 (-9.33498), ours C1155C17 (-9.33498)); 2 of 1373 instructions never run (8C0B8578, 8C0B857A), accepted: the switch's test for a state below 0 (8C0B8574) never holds: the state is a byte the game zero-extends
+stage4_pod_draw	same on 25 calls (calls noted, not run)
+stage4_pod_end	same on 25 calls (calls noted, not run)
+stage4_pod_init	same on 25 calls
+stage4_pod_make	same on 25 calls
+stage4_pod_update	same on 25 calls
+stage4_rise	same on 25 calls (calls noted, not run)
+stage4_rise_make	same on 25 calls
+stage4_shot_101	same on 25 calls (calls noted, not run)
+stage4_spin_draw	same on 25 calls (calls noted, not run)
+stage4_spin_make	same on 25 calls
+stage4_spin_make_jmp	same on 25 calls
+stage4_spin_parts_draw	same on 25 calls (calls noted, not run)
+stage4_spin_parts_make	same on 25 calls
+stage4_spin_parts_update	same on 25 calls
+stage4_spin_update	same on 25 calls
+stage4_start	same on 25 calls (calls noted, not run)
+stage4_wipe	same on 25 calls (calls noted, not run)
+stage5_events_start	same on 25 calls
+stage5_fog_a	same on 25 calls
+stage5_fog_b	same on 25 calls
+stage5_fog_c	same on 25 calls
+stage5_free_banks_a	same on 25 calls (calls noted, not run)
+stage5_free_banks_b	same on 25 calls (calls noted, not run)
+stage5_init	same on 25 calls (calls noted, not run)
+stage5_light_b	same on 25 calls (calls noted, not run)
+stage5_light_fade	same on 25 calls (calls noted, not run)
+stage5_load_banks_a	same on 25 calls (calls noted, not run)
+stage5_load_banks_b	same on 25 calls (calls noted, not run)
+stage5_load_banks_c	same on 25 calls (calls noted, not run)
+stage5_load_bg00	same on 25 calls (calls noted, not run)
+stage5_load_bg01	same on 25 calls (calls noted, not run)
+stage5_load_bg02	same on 25 calls (calls noted, not run)
+stage5_load_obj00	same on 25 calls (calls noted, not run)
+stage5_load_obj01	same on 25 calls (calls noted, not run)
+stage5_load_obj02	same on 25 calls (calls noted, not run)
+stage5_load_obj03	same on 25 calls (calls noted, not run)
+stage5_music	same on 25 calls (calls noted, not run)
+stage5_objs	same on 25 calls (calls noted, not run)
+stage5_sound	same on 25 calls (calls noted, not run)
+stage5_start	same on 25 calls (calls noted, not run)
+stage5_wipe	same on 25 calls (calls noted, not run)
+stage_bar_draw	same on 25 calls (calls noted, not run)
+stage_bar_set	same on 25 calls
+stage_bar_update	same on 25 calls
+stage_begin_q	same on 25 calls
+stage_brake_create	same on 25 calls
+stage_cam_create_q	same on 25 calls
+stage_clear_lists	same on 25 calls
+stage_end_create	same on 25 calls
+stage_end_draw	same on 25 calls (calls noted, not run)
+stage_end_set	same on 25 calls
+stage_end_update	same on 25 calls
+stage_env_1	same on 25 calls (calls noted, not run)
+stage_env_2	same on 25 calls (calls noted, not run)
+stage_event_check	same on 80 calls
+stage_events_create	same on 25 calls
+stage_events_update	same on 25 calls
+stage_fade_out	same on 25 calls (calls noted, not run)
+stage_hud_create_q	same on 25 calls
+stage_light_warm	same on 25 calls
+stage_load_all	same on 25 calls (calls noted, not run)
+stage_load_bg00	same on 25 calls (calls noted, not run)
+stage_load_bg01	same on 25 calls (calls noted, not run)
+stage_load_bg02	same on 25 calls (calls noted, not run)
+stage_load_bg02b	same on 25 calls (calls noted, not run)
+stage_load_bg03	same on 25 calls (calls noted, not run)
+stage_load_boss	same on 25 calls (calls noted, not run)
+stage_load_free	same on 25 calls (calls noted, not run)
+stage_load_obj00	same on 25 calls (calls noted, not run)
+stage_load_obj01	same on 25 calls (calls noted, not run)
+stage_marks_reset	same on 25 calls
+stage_obj_draw	same on 25 calls (calls noted, not run)
+stage_obj_make	same on 25 calls
+stage_obj_update	same on 25 calls
+stage_objs_a	same on 25 calls (calls noted, not run)
+stage_objs_b	same on 25 calls (calls noted, not run)
+stage_objs_c	same on 25 calls (calls noted, not run)
+stage_objs_d	same on 25 calls (calls noted, not run)
+stage_objs_e	same on 25 calls (calls noted, not run)
+stage_rank_end	same on 25 calls
+stage_snd_stop	same on 25 calls (calls noted, not run)
+stage_task_draw	same on 25 calls
+stage_task_update	same on 25 calls
+stage_wipe	same on 25 calls (calls noted, not run)
+strip_3d_draw	same on 25 calls (calls noted, not run)
+strip_draw	same on 25 calls (calls noted, not run)
+strip_end	same on 25 calls (calls noted, not run)
+strip_start	same on 25 calls
+strip_update	same on 25 calls (calls noted, not run)
+strips3_draw	same on 25 calls (calls noted, not run)
+strips3_end	same on 25 calls (calls noted, not run)
+strips3_start	same on 25 calls
+strips3_start_thunk	same on 25 calls (calls noted, not run)
+strips3_update	same on 25 calls (calls noted, not run)
+sun_draw	same on 25 calls (calls noted, not run)
+sun_init	same on 25 calls
+sun_start	same on 25 calls
+sun_start_default	same on 25 calls (calls noted, not run)
+sun_step	same on 25 calls
+sun_update	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00784 the game leaves 40228DCE (2.53991), ours 40228DCF (2.53991))
+sw_edges_q	same on 25 calls
+swarm_drift_step	same on 25 calls
+swarm_init	same on 25 calls
+swarm_init_b	same on 25 calls
+swarm_init_drift	same on 25 calls
+swarm_make	same on 25 calls
+swarm_make_b	same on 25 calls
+swarm_make_drift	same on 25 calls
+swarm_row_create	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD000F0 the game leaves 404CCCC9 (3.2), ours 404CCCC8 (3.2))
+swarm_row_update	same on 25 calls
+swarm_rows_create	same on 25 calls
+swarm_rows_update	same on 25 calls; 2 of 84 instructions never run (8C099676, 8C099678), accepted: the second test of (step & 1) after the first failed (8C099676): the bit is 0 or 1, so the else-if is always true
+swarm_spawn_create	same on 25 calls
+swarm_spawn_update	same on 25 calls
+swarm_step	same on 25 calls
+swarm_step_b	same on 25 calls
+sway_grid_make	same on 25 calls
+sway_mine_make	same on 25 calls
+sway_mine_step	same on 25 calls
+sway_place	same on 25 calls
+sway_step	same on 25 calls
+sweep_bar_create	same on 25 calls
+sweep_bar_draw	same on 25 calls (calls noted, not run)
+sweep_bar_update	same on 25 calls
+swing_step	same on 25 calls
+syCallbackFinish	same on 25 calls (calls noted, not run)
+syCallbackInit	same on 25 calls
+syCalloc	same on 25 calls
+syFbrExit	same on 25 calls
+syFbrInitEx	same on 25 calls
+syFsFinish	same on 25 calls (calls noted, not run)
+syFsInit	same on 25 calls (calls noted, not run)
+syMallocChangeIF	same on 25 calls
+syMallocInit	same on 25 calls
+syMalloc_default_calloc	same on 25 calls
+syMalloc_default_free	same on 25 calls
+syMalloc_default_malloc	same on 25 calls
+syMalloc_default_realloc	same on 25 calls
+syRealloc	same on 25 calls
+syRtcDateToCount	same on 25 calls
+syRtcFinish	same on 25 calls (calls noted, not run)
+syRtcGetDate	same on 25 calls (calls noted, not run)
+syRtcInit	same on 25 calls (calls noted, not run)
+syWaitVBlankBorder	same on 25 calls (calls noted, not run)
+sy_hw_ff_and_stop	same on 25 calls (calls noted, not run)
+task_create	same on 25 calls
+task_list_end	same on 25 calls
+task_list_free	same on 25 calls
+team_setting	same on 25 calls
+tex_reload_flush	same on 25 calls (calls noted, not run)
+text_draw	same on 25 calls; 6 of 296 instructions never run (8C07C9F6, 8C07C9F8, 8C07C9FA, 8C07CA12 ...), accepted: its unsigned-to-float fix-ups (8C07C9F6, 8C07CA12) need a value of 2**31 or more, and (c & 0xF) and (c >> 4) are never that
+text_printf	same on 25 calls; 2 of 52 instructions never run (8C07CBBC, 8C07CBBE), accepted: the stack pointer is always 4-aligned (the game pushes and reserves words only), so the va_list adjustment at 8C07CBBC never runs
+text_step	same on 25 calls
+text_step_scaled	same on 25 calls
+text_step_side	same on 25 calls
+text_step_side_scaled	same on 25 calls
+tiles_draw	same on 25 calls (calls noted, not run)
+tiles_start	same on 25 calls
+tiles_update	same on 25 calls (calls noted, not run)
+time_split	same on 25 calls
+timed_seq_fast_start	same on 25 calls
+timed_seq_make	same on 25 calls
+timed_seq_slow_start	same on 25 calls
+timed_seq_step	same on 25 calls
+timer_make	same on 25 calls
+timer_update	same on 25 calls
+title_bookkeeping	same on 25 calls; 2 of 263 instructions never run (8C081D02, 8C081D04), accepted: the default of the switch over lines 2 to 4 (8C081D02): the line is 2, 3 or 4 there
+title_config	same on 25 calls; 16 of 556 instructions never run (8C0815C2, 8C0815C4, 8C08167E, 8C081680 ...), accepted: the same for the cursor (8C0815C2, 8C0818E6); the cursor is a byte
+title_crt	same on 25 calls (calls noted, not run); 5 of 103 instructions never run (8C081EE0, 8C081EE2, 8C081EE4, 8C081F08 ...), accepted: the unsigned-to-float fix-up of a count that is never negative (8C081EE0), and the default of the colour switch over a row of 0 to 3 (8C081F08)
+title_draw	same on 25 calls (calls noted, not run)
+title_fade_draw	same on 25 calls
+title_menu	same on 25 calls; 2 of 430 instructions never run (8C081152, 8C081154), accepted: the cursor is a byte, so "cmp/pz" after "cmp/hi 6" never fails (8C081152)
+title_sound	same on 25 calls; 2 of 375 instructions never run (8C082238, 8C08223A), accepted: the default of the switch over the 3 lines drawn (8C082238)
+title_start_input	same on 25 calls; 5 of 116 instructions never run (8C080EF0, 8C080EF2, 8C080EFA, 8C080EFC ...), accepted: the count is a byte and the switch takes its remainder by 3: 0, 1 or 2, the three cases; the last branch (8C080EF0 to 8C080EF2) is for no remainder, so it cannot run
+track_start	same on 25 calls
+track_step	same on 25 calls
+trail_shot_create	same on 25 calls
+trail_shot_draw	same on 25 calls (calls noted, not run)
+trail_shot_update	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00814 the game leaves 3E931293 (0.287251), ours 3E931292 (0.287251))
+trail_spark_make	same on 25 calls
+trail_spark_step	same on 25 calls
+trail_task_make	same on 25 calls
+trail_task_update	same on 25 calls
+tumble_part_make	same on 25 calls
+tumble_part_step	same on 25 calls
+tumble_task_make	same on 25 calls
+tumble_task_update	same on 25 calls; 2 of 165 instructions never run (8C0C032A, 8C0C032C), accepted: the frame counter is even (0, up by 2): its mod 6 is 0, 2 or 4; the other case has no branch of its own, and would use registers the game leaves unset
+tumbler_create	same on 25 calls (calls noted, not run)
+tumbler_draw	same on 25 calls (calls noted, not run)
+tumbler_update	same on 25 calls (calls noted, not run), fmac's product rounded as our fmul's is (unrounded: at 8CD00020 the game leaves C5826DBC (-4173.72), ours C5826DBB (-4173.72))
+turn_drop_emit_make	same on 25 calls
+turn_drop_emit_step	same on 25 calls
+turn_drop_make	same on 25 calls
+turn_drop_step	same on 25 calls
+turn_task_draw	same on 25 calls (calls noted, not run)
+turn_task_make	same on 25 calls
+turn_task_make_jump	same on 25 calls
+turn_task_update	same on 25 calls
+turned_shot_step	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00010 the game leaves 41B9155C (23.1354), ours 41B9155B (23.1354))
+tween_float_start	same on 25 calls
+tween_float_update	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD00000 the game leaves C147E043 (-12.4923), ours C147E042 (-12.4923))
+tween_int_start	same on 25 calls
+tween_int_update	same on 25 calls
+twin_arm_draw	same on 25 calls (calls noted, not run)
+vec_to_angles	same on 25 calls
+watch_add	same on 25 calls
+watch_count	same on 25 calls
+watch_create_q	same on 25 calls
+watch_remove	same on 25 calls
+watch_update	same on 25 calls
+wave_build	same on 25 calls
+wave_burst_make	same on 25 calls
+wave_create	same on 25 calls
+wave_draw	same on 25 calls (calls noted, not run)
+wave_end	same on 25 calls
+wave_fade_make	same on 25 calls
+wave_flash_make	same on 25 calls
+wave_ring_in	same on 25 calls
+wave_ring_out	same on 25 calls
+wave_spawn	same on 25 calls
+wave_update	same on 25 calls
+wheel_aim_make	same on 25 calls
+wheel_aim_step	same on 25 calls
+wheel_end	same on 25 calls
+wheel_glow_draw	same on 25 calls (calls noted, not run)
+wheel_glow_make	same on 25 calls
+wheel_glow_update	same on 25 calls
+wheel_make	same on 25 calls
+wheel_orb_make	same on 25 calls
+wheel_part_make	same on 25 calls
+wheel_pellet_draw	same on 25 calls (calls noted, not run)
+wheel_pellet_make	same on 25 calls; 1 of 152 instructions never run (8C0BF004), accepted: the scale pointer is the address of a constant, never 0 (8C0BF004 is the 0 side)
+wheel_pellet_near_ship	same on 25 calls
+wheel_pellet_update	same on 25 calls (calls noted, not run)
+wheel_pieces	same on 25 calls
+wheel_place	same on 25 calls
+wheel_shot_draw	same on 25 calls (calls noted, not run)
+wheel_shot_place	same on 25 calls
+wheel_shot_update	same on 25 calls
+wheel_sparks	same on 25 calls
+wheel_spin_fire	same on 25 calls
+wheel_spin_step	same on 25 calls
+wheel_update	same on 608 calls; 4 of 1855 instructions never run (8C0BA410, 8C0BA412, 8C0BAF20, 8C0BAF22), accepted: two branches no run can test: the switch's test for a state below 0 (8C0BA40C) never holds (the state is a byte the game zero-extends); and a mode above 2 (8C0BAF20: the mode is only ever set to 0, 1 or 2) goes on with the fire's flags unset, read from the stack as the update left it, which differs by frame
+wheel_watch_make	same on 25 calls
+wheel_watch_update	same on 25 calls
+wheel_wobble_fire	same on 25 calls
+wheel_wobble_step	same on 25 calls
+wide_shot_draw	same on 25 calls
+wide_shot_fire	same on 25 calls
+wide_shot_make	same on 25 calls
+wide_shot_step	same on 25 calls
+wing_alt_draw	same on 25 calls (calls noted, not run)
+wing_alt_draw_one	same on 25 calls (calls noted, not run)
+wing_alt_place	same on 25 calls
+wing_alt_place_all	same on 25 calls
+wing_alt_wave_a	same on 25 calls
+wing_alt_wave_b	same on 25 calls
+wing_draw	same on 25 calls (calls noted, not run)
+wing_draw_one	same on 25 calls (calls noted, not run)
+wing_fly	same on 25 calls
+wing_follow	same on 25 calls
+wing_pair_draw	same on 25 calls (calls noted, not run)
+wing_pair_follow	same on 25 calls
+wing_pair_frame	same on 25 calls (calls noted, not run)
+wing_pair_ship_apply	same on 25 calls
+wing_pair_start	same on 25 calls
+wing_pair_update	same on 25 calls (calls noted, not run); 2 of 790 instructions never run (8C0A6356, 8C0A6358), accepted: the switch on the mode byte tests it above 5 (unsigned), then for negative: a byte that was extended unsigned is never negative (8C0A6356/8C0A6358)
+wing_pair_wave_a	same on 25 calls
+wing_pair_wave_b	same on 25 calls
+wing_place	same on 25 calls
+wing_place_all	same on 25 calls
+wing_setup	same on 25 calls
+wing_spread	same on 25 calls
+wing_stow	same on 25 calls
+wing_update	same on 25 calls; 2 of 592 instructions never run (8C0A0BBC, 8C0A0BBE), accepted: the switch tests the state, a byte read with extu.b, for under zero (cmp/pz) after testing it above 6: a byte is never negative
+wing_wave_a	same on 25 calls
+wing_wave_b	same on 25 calls
+wipe_create	same on 25 calls
+wipe_draw	same on 25 calls (calls noted, not run)
+wipe_mark_create	same on 25 calls
+wipe_mark_draw	same on 25 calls (calls noted, not run)
+wipe_mark_update	same on 25 calls
+wipe_update	same on 25 calls
+wisp_aim	same on 25 calls (calls noted, not run)
+wisp_aim_a	same on 25 calls (calls noted, not run)
+wisp_aim_b	same on 25 calls (calls noted, not run)
+wisp_aim_c	same on 25 calls (calls noted, not run)
+wisp_arc_make	same on 25 calls
+wisp_arc_step	same on 25 calls
+wisp_create	same on 25 calls
+wisp_draw	same on 25 calls (calls noted, not run)
+wisp_fire_make	same on 25 calls
+wisp_fire_step	same on 25 calls
+wisp_rise_make	same on 25 calls
+wisp_rise_step	same on 25 calls
+wisp_update	same on 25 calls (calls noted, not run)
+wisp_x_make	same on 25 calls
+wisp_x_step	same on 25 calls
+zap_fade_make	same on 25 calls
+zap_fade_step	same on 25 calls
+zap_make	same on 25 calls; 2 of 146 instructions never run (8C0B0EAC, 8C0B0EAE), accepted: the callers of the spec pass kind 0 or 1 only (8C0B0F00 and 8C0B1058, whose spec bytes 0x39 are the literal 0 and 1 they pass). Any other kind leaves fr14 and fr15 as the caller had them, which is one bra (8C0B0EAC) the tests do not run
+zap_pair_make	same on 25 calls
+zap_part_make	same on 25 calls
+zap_spark_draw	same on 25 calls
+zap_spark_make	same on 25 calls
+zap_spark_update	same on 25 calls
+zap_step_1	same on 25 calls
+zap_step_2	same on 25 calls
+zap_step_3	same on 25 calls, fmac's product rounded as our fmul's is (unrounded: at 8CD006BC the game leaves C0C69032 (-6.2051), ours C0C69031 (-6.2051))
+zap_sway_make	same on 25 calls
+zap_sway_step	same on 25 calls
+zap_update	same on 25 calls

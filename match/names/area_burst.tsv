@@ -1,0 +1,1 @@
+8C0AC750	area_burst_step	func	a part in an area (area_probe on its place): z up 2.5, kill burst (kind 0xC2, speed 1.75) and shot sound 0x102 at its place; returns 1, else 0

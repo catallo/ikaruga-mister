@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_td8e_near.c: the Simple textured D8 environment-mapped strips' near clip)
+8C05048C	njCnkSimpleTextureD8EnvDbNearClip	func	(a, b, c, out): the triangle of screen entries cut at the near plane, as 3 or 4 blocks; returns the next block
+8C050B04	njCnkSimpleTextureD8EnvNearClip	func	(sign, a, b, c, out): the same, dropping a triangle whose determinant times sign is negative

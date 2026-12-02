@@ -1,0 +1,5 @@
+8C0B1EC0	gate_a_draw	func	gate A's draw: three pairs of models 0x90000 and 0x90001 in a row from (0, 115, -700), 80 apart
+8C0B1F60	gate_a_update	func	gate A's update: ends once the stage is at 1300 or past it
+8C0B1F88	gate_b_draw	func	gate B's draw: models 0x80000, 0x80001 (400 back) and 0x80002 (at 115, -620)
+8C0B2030	gate_b_update	func	gate B's update: ends once the stage is at 900 or past it
+8C0B2058	gate_make	func	starts gate A and gate B (their updates and draws, list 0, no work)

@@ -1,0 +1,1 @@
+8C0B0F00	zap_pair_make	func	a pair of zaps from a place (place x at +4, span at +8): a spec, then zap_make twice, kind 0 then 1, out to dx either side

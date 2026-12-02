@@ -1,0 +1,3 @@
+8C0D0204	side_ctl_make	func	makes the side controller (task FUN_8c0cf994, FUN_8c0cf5ac, work 0x290, list 2): the sides' colours by play_mode and the scores, four angles by rand16; the ships' flags and the direction bytes
+8C0CF790	side_ctl_place	func	(work, side): the side's point on the stage: the stage view (translate, then rotations) and the side's place (x, 0, -y) through njCalcPointEx into point[side]
+8C0CF868	side_ctl_fire	func	(work, side): a side on, at its fire frame (1, or 0x1F for colour 1): two bullet rings and a bullet at its point, a sound; one frame after it, the side's fire flag

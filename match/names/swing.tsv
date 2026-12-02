@@ -1,0 +1,1 @@
+8C0B1058	swing_step	func	a swing's step: its y goes up 6.75 a frame (up when dir is 1); past 11.5 (or -11.5) it is put at 4.75 (-4.75) and turns

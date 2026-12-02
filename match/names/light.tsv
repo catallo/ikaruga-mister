@@ -1,0 +1,16 @@
+8C07CDA8	light_view	func	(ax, ay, az, ay2: the camera's angles): light.dir = (0, 0, -1) through the screen's quarter turn, the camera's angles undone and the light's own two; the camera's task calls it each frame
+8C07CE50	light_matrices	func	(modes): the Multi modes' lights through the quarter turn alone (1: EasyMulti's LightMatrices, 2: SimpleMulti's)
+8C07CEBC	light_frame	func	game_frame, after njStartDraw: the directional light given to Ninja's Easy, Simple, EasyMulti and SimpleMulti chunk modes (in the Multi modes light 1, with light_count + 2 lights, light 2 off)
+8C07D054	light_init	func	the light's starting numbers: angles 0, colour 1, intensity 1, ambient 0.25, Multi colour 1, Multi ambient 0.24
+8C07D0B4	light_count_reset	func	light_count = 0 (game_init, and game_frame each frame)
+8C07D0C0	light_add	func	(kind, position, colour[3], float near, float far): one more point light this frame, lights 3-6 of both Multi modes; nothing past 4
+8C07D194	light_point	func	(modes, position, colour[3], float near, float far): light 2 as a point light and on, in EasyMulti (modes 1) and SimpleMulti (2)
+8C07D26C	light_point_off	func	(modes): light 2 off
+8C07D2A0	light_lerp	func	(float t, from, to): light = the LightSet t of the way between two
+8C07D3D8	light_fade_update	func	the light-change task: t += step; light_lerp until 1, then the target's numbers and task_end
+8C07D4A0	light_fade_start	func	(from, to, frames): the light-change task (list 0, work 0x70)
+8C07D560	light_fade_to	func	(to, frames): light_fade_start from the light as it is now
+8C0DDC58	light_axis	data	NJS_VECTOR (0, 0, -1): the light's direction before its angles
+8C17541C	light_count	data	byte: point lights added this frame (0-4)
+8C175420	light_kind	data	byte[4]: light_add's first argument for each added light
+8C175424	light	data	Light, 0x40 bytes: angles ax ay, +8 dir (in the view), +0x14 r g b, +0x20 intensity, +0x24 ambient, +0x28 Multi colour, +0x34 Multi ambient colour

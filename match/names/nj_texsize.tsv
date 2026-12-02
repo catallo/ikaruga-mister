@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C03D18C	njTextureSizeAddDummy	func	the texture's size in bytes by its surface (small VQ, VQ, palettised or normal)
+8C03D5DC	njTextureSize_Normal	func	a normal texture's size (16 bits a pixel; with mipmaps the level's image plus 4)
+8C03D60E	njTextureSize_VQ	func	a VQ texture's size (a codebook of 0x800 and the index; 8x8 adds 16)
+8C03D65C	njTextureSize_Palettized	func	a palettised texture's size (4-bit palette: half)
+8C03D6A6	njTextureSize_SVQ	func	a small VQ texture's size: its codebook plus its index, by level
+8C03D704	njTextureSize_VQPalette	func	a VQ texture with a palette's size (index plus padding, plus 0x800)

@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C04E1EC	tm_game_test_menu	func	the GAME TEST MENU (page 0): its title and five items, the cursor, Service moves it, Test chooses (EXIT returns -1)
+8C04E378	tm_input_test	func	the INPUT TEST page (page 1): seven keys with ON or OFF for each pad and each input line; Test and Service together return to page 0
+8C05E52C	tm_menu_items	data	the GAME TEST MENU's five items: text and page (INPUT TEST 1, GAME ASSIGNMENTS 2, BOOKKEEPING 3, BACKUP DATA CLEAR 4, EXIT -1)
+8C05E554	tm_key_items	data	the INPUT TEST's seven keys: name and the pad's held bit (UP 0x10, DOWN 0x20, RIGHT 0x80, LEFT 0x40, SHOT 0x4, CHANGE 0x2, START 0x8)

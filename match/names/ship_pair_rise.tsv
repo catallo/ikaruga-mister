@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0B768C	ship_pair_rise	func	the rise's update: states 0 (frame 0x16 starts the ships) to 4 (ships given back, task ends)
+8C0B73F0	ship_pair_rise_start	func	ship i (when on): place and angles from the ship; goal from the place table; velocity and z step by the place x sign; flags0 bit 4
+8C0B75A4	ship_pair_rise_goal	func	ship i (when on): start at its place; goal (-10 or 10, -12.5, 0); velocity (0x4000, 0, z by heading)

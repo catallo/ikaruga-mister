@@ -1,0 +1,8 @@
+8C09EC6C	intro_banner_draw	func	the banner's draw: sprites 0x40100, 0x40101, 0x40102 at its place (252, 240) with its alpha
+8C09ECD8	intro_banner_update	func	the banner's update: alpha up by 15 to 255, held 181 frames, then down by 15 to 0 and it ends
+8C09ED44	intro_banner_create	func	makes the banner (task intro_banner_update/intro_banner_draw, work 0x10, list 0) and plays sound 0x109
+8C09EDAC	intro_star_draw	func	a star's draw (sprite 0x10A02 in the scene at its place, a quarter turned about x, with its alpha)
+8C09EE18	intro_star_update	func	a star's update (list 0, work 0x14): z by its speed (-6.25 to -1.25); ends below 0
+8C09EE44	intro_star_create	func	(alpha, z, scale): a star of the opening (task intro_star_update/intro_star_draw, work 0x14, list 0) at a random place within scale of the middle
+8C09EEC4	intro_begin	func	the stage 1 script's call: the stage at position 575.2 speed 1.6, the camera on, each ship that plays at -15 (y) with its charge made
+8C09EF80	intro_update	func	stage 1's opening's director (task list 5, work 0x148, made by 8C09FEDC, drawn by 8C09FD10): the path camera, the ships coming in, the fog, lights, spins and stars

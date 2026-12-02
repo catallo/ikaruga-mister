@@ -1,0 +1,2 @@
+8C0C533C	fig8_draw	func	the figure-eight controller draw: its model 0x30000 with its motion, the arms (0x30003/0x30004), the side models, its shape; the sides hit objects and light
+8C0C5E2C	fig8_ring_step	func	the controller step in its bolt-ring phase: its sway, the fans at frame 60, then seekers from the arms and three sets of wisps with pieces

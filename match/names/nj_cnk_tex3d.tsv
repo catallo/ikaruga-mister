@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_tex3d.c: Ninja's 3D textured polygon)
+8C056D00	njDrawTexture3DEx	func	(vertices, n, trans): n x y z u v colour vertices as a textured strip, opaque or translucent; near clip when needed
+8C056DE4	njCalcPointT3DP	func	(xad, yad, cx, cy, src, n, dst): n vertices to screen vertices (colour v u 1/zn y x); -1 beyond the far clip, 1 if one is not past the near clip

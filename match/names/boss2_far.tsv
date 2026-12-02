@@ -1,0 +1,3 @@
+8C0AB22C	boss2_far_draw	func	a far piece's draw: its matrix (place less the camera distance, turned by its angles); its model (0x30006) and, when not culled, its second model (0x30007) 8 below
+8C0AB310	boss2_far_update	func	a far piece's update (task list 1): stage event; with its hit points out it moves out, grows, bursts (kill_fx_b) and ends; else its step, and its area probe below 37.5
+8C0AB3E0	boss2_far_make	func	makes a far piece (task boss2_far_update, draw boss2_far_draw, work 0xD4 + extra, list 1) from a spec: common part, hit marker, area, room pointer

@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C060FB4	sdMidiSetPan	func	the port's pan with a fade: the level (<< 8) to +8, the current level stepped towards it (SDK sdMidiSetPan)
+8C0610CC	sdMidiSetVol	func	the port's volume with a fade: the level (<< 8) to +4, the current level stepped towards it (SDK sdMidiSetVol)

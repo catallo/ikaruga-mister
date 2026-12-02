@@ -1,0 +1,12 @@
+# address	name	kind	comment
+8C086B5C	player_model_draw	func	the ship's model: blink (material alpha 0.25), glow (a point light for glow 1 or 2), motion, the parts +0x9C and +0xF4
+8C086C78	player_shadow_draw	func	the ship's shadow: a sprite 0x10904 under it, its size the scale with a random pulse, alpha 120
+8C086D40	player_draw_path	func	the ship in the stage path's view: the path's place and angles, the roll, the model
+8C086DF8	player_marker_draw	func	the player's marker: sprites 0x11600 and 0x11601/0x11602 (by player), faded in over 15 counts
+8C086ECC	player_draw_flat	func	the ship in the flat view: the shadow, the marker, the model stood up at its heading
+8C086F60	player_draw_q	func	the ship's task draw (list 2): state 4 to 2, 0 or 5 by the join and holds; drawn by the camera (0 path view, 1 flat)
+8C08705C	player_clear_input	func	a player's direction byte, its edges and his ship's button timers cleared
+8C0870A8	player_input_q	func	the pad of player pl to his direction byte (player_dir_q): the stick, B1, B2, the bomb, with the windows of the buttons
+8C0872E8	player_effect_create	func	the effect of a ship starting: an emitter (FUN_8c08caa0, 31 sprites) at the ship's place
+8C0873C8	player_mode_set	func	a ship's side: its parts' bytes +0x9E (0x60 or 0x50) and +0xF6 (1 or 2, 8 for player 2); the stage keeps the side
+8C1E7E84	player_dir_q	data	each player's direction byte, then its rising edges (at 2 * pl): player_input_q and the demo write them

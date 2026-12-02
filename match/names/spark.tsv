@@ -1,0 +1,3 @@
+8C08C040	spark_update	func	a spark's update (task on list 4, work 0x2C): moves on at its speed (down 5%) and fades; ends when its life is gone
+8C08BFC0	spark_draw	func	a spark's draw: its sprite (colour, id) at its place in front of the camera, scale its life; ends off the screen
+8C08C0BC	spark_create	func	makes a spark (task 8C08C040/8C08BFC0, work 0x2C, list 4) at a place, its speed in an angle, its life

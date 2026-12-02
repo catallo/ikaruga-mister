@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/nu_binary.c: Njutil's binary files)
+8C06FE5C	nuOpenBinary	func	(fname): the file read whole into a new block (syMalloc, a sector each plus 8 bytes); NULL if not found, not one sector size, or no memory
+8C06FEC0	nuCloseBinary	func	(wbuff): frees a block nuOpenBinary gave (syFree)
+8C06FEC6	nuSwapCNK	func	(cnk): the bytes of a 32-bit value reversed
+8C06FEEC	nuReadBinary	func	(wbuff, fpos, ptype): the part at wbuff + *fpos: its tag (*ptype; 0x2A2A2A2A and NULL if unknown), size and data in a new block; a POF0 table after it fixes up the words it lists

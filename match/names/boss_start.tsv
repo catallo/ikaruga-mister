@@ -1,0 +1,1 @@
+8C0B1D20	boss_side_start	func	starts a boss side: its task (update 8C0B10E4, list 3, work 0x2C) with two random flags, then boss_side_make

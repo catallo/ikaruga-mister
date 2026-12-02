@@ -1,0 +1,1 @@
+8C09D524	sweep_bar_draw	func	the sweep bar's draw: blending 0, the left strip while the sweep is under 640, then the right strip (quads)

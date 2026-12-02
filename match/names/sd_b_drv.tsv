@@ -1,0 +1,12 @@
+# address	name	kind	comment
+8C12E364	sd_b_cmd_buf	data	the ten set routines' commands (20 bytes each): MIDI speed, pan, pitch, volume; PSTM pan, pitch, volume; one-shot pan, pitch, volume
+8C05E13C	sdDrvMidiSeqSetSpeed	func	the MIDI sequence's speed (command 7)
+8C05E1C4	sdDrvMidiSetPan	func	the MIDI port's pan (command 6)
+8C05E23C	sdDrvMidiSetPitch	func	the MIDI port's pitch (command 8)
+8C05E2C0	sdDrvMidiSetVol	func	the MIDI port's volume (command 5)
+8C05E338	sdDrvPstmSetPan	func	the PSTM port's pan for its slots (command 0x26)
+8C05E3F8	sdDrvPstmSetPitch	func	the PSTM port's pitch for its slots (command 0x28)
+8C05E4E8	sdDrvPstmSetVol	func	the PSTM port's volume for its slots (command 0x25)
+8C05E5A8	sdDrvShotSetPan	func	the one-shot port's pan (command 0x16)
+8C05E620	sdDrvShotSetPitch	func	the one-shot port's pitch (command 0x18)
+8C05E6A4	sdDrvShotSetVol	func	the one-shot port's volume (command 0x15)

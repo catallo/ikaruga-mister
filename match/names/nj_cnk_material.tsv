@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/nj_cnk_material.c: a chunk model's material chunk)
+8C0439F8	njCnkSetMaterial	func	(head, p, diffuse, ambient, specular): the material chunk's colours as 4 floats each (a r g b, byte/255; constant material with nj_flags bits 4, 5), then the blend of the head

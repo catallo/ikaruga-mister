@@ -1,0 +1,3 @@
+8C0AEC7C	ring_place	func	a ring part's place: the ring's centre plus the point at its angle, width 7.5 * |cos(wobble)|; velocity = its last move
+8C0AED1C	ring_step	func	a ring part's step: the centre falls; hittable under 40; ends below -47.5 when culled; angle and wobble turn; area_burst_step
+8C0AEDC0	ring_make	func	(spec): six ring parts (part_b_make, extra 0x14) round the spec's place, 0x2AAA apart, wobble 0 or 0x4000 by parity; only when byte +0x3F is 0 or 8C174E18 is not 0

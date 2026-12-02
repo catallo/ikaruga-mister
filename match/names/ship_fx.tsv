@@ -1,0 +1,9 @@
+8C08976C	glow_update	func	the ship glow's update: scale 1.85 down to 0.3, then fades (0x20 a frame) and ends; drifts from the ship
+8C0896A8	glow_draw	func	the ship glow's draw: two sprites (0x10900, 0x10800), in front of the camera's distance
+8C089860	glow_create	func	a ship glow for player, drifting to side (task 8C08976C/8C0896A8, work 0x20, list 4)
+8C0898E8	charge_draw	func	the ship charge's draw: sprite 0x10901 at a swelling scale
+8C0899B8	charge_update	func	the ship charge's update: gathers at the ship; ends when the ship is out or spent
+8C089AC4	charge_create	func	a ship charge for player (task 8C0899B8/8C0898E8, work 0x18, list 2)
+8C089B2C	ring_draw	func	the ship ring's draw: sprite 0x10901, scale opening and closing with its phase
+8C089BD8	ring_update	func	the ship ring's update: phase up by 0x200 a frame; follows the ship; ends at 0x4000 or when the ship is out
+8C089C7C	ring_create	func	a ship ring for player (task 8C089BD8/8C089B2C, work 0x18, list 2)

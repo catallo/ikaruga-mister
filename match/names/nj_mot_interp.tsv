@@ -1,0 +1,11 @@
+# address	name	kind	comment   (match/src/nj_mot_interp.c: the motion interpolation the game's motions use)
+8C059034	njGetMotionFloat3	func	(out): the motion's next factor as three floats; 1, or 0 with no keys; Sega's _njGetMotionFloat3
+8C0591BA	njGetMotionSangle3	func	(out): the motion's next factor as three short angles; Sega's _njGetMotionSangle3
+8C0592F2	njMotionIntLinearF3	func	(keys, count, frame, out): three floats, linear
+8C05949A	njMotionIntLinearSA3	func	(keys, count, frame, out): three short angles, linear
+8C0595D0	njMotionIntOverhauserF3	func	(keys, count, frame, out): three floats on the Overhauser spline
+8C05916C	njGetMotionAngle3	func	(out): the motion's next factor as three angles; 1, or 0 with no keys; Sega's _njGetMotionAngle3
+8C059208	njGetMotionQuaternion	func	(out): the motion's next factor as a quaternion; 1, or 0 with no keys; Sega's _njGetMotionQuaternion
+8C059256	njGetMotionEvent	func	(out): the motion's next event bits (16-bit); 1, or 0 with no keys; Sega's _njGetMotionEvent
+8C0593C6	njMotionIntLinearA1	func	(keys, count, frame, out): one angle, linear (32-bit words)
+8C059410	njMotionIntLinearA3	func	(keys, count, frame, out): three angles, linear (32-bit words)

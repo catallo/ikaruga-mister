@@ -1,0 +1,3 @@
+8C08B864	flash_update	func	a flash's update (task 8C08B864/8C08B774, work 0x4C, list 4): brightens, holds, fades to an end; its track, size, place, speed, turn
+8C08B774	flash_draw	func	a flash's draw: its colour (draw_color_b), its sprite at its place (flag 0x10: its own, else in front of the camera)
+8C08B98C	flash_create	func	makes a flash (task 8C08B864/8C08B774, work 0x4C, list 4 or 0 with flag 0x10): brightening colour, hold time, moving on at its speed

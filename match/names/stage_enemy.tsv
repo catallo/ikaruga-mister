@@ -1,0 +1,14 @@
+8C094F84	enemy_update	func	an enemy (stage_enemy.c): its stage event; killed when started (kill_fx, sparks and bullets when motion 1, snd_shot_play), else its kind updates, moves its motion and gun, follow when fired
+8C094EA4	enemy_draw	func	an enemy's draw: model at its place, angles, obj_model_draw_motion, the mirror flag, hit list when not done
+8C095284	enemy_create	func	makes an enemy (task enemy_update, enemy_draw, list 3, work 0x94 + extra): its event (FUN_8c093c3c), state, motion, extra pointer
+8C094C5C	pod_step	func	a pod's step (work, extra): kind 1 turns to 2 when its speed's side changes, falls less, phase 0 waits 20 frames, phase 1 speeds up in x (ends when drawn), moves, aims a shot at the ship, turns by its x speed
+8C094D7C	pod_update_a	func	the first maker's pod update: pod_step, then its y angle 0x8000 minus its x speed * 4096
+8C094DC4	pod_update_b	func	the second maker's pod update: pod_step alone (a jump)
+8C094DD4	pod_spawn	func	makes a pod from a stage record (part_a_make when the tail's count is 0, else part_b_make): its step, speed, extra data
+8C095764	enemy_kind0	func	enemy kind 0's update: ends below the ground when drawn; speeds up in x, turns by it, fires a bolt in frames 16 to 32 every fourth (two ships or flag 6), moves
+8C095870	enemy_kind0_init	func	enemy kind 0's init: its x speed the record's amplitude, motion 1 or 2 by its sign, scale 0.5, motion flags 0
+8C0958A8	enemy_kind1	func	enemy kind 1's update: states 0 slow, 1 turn toward the ship and fire bolts, 2 wait 60 frames, 3 speed out and leave
+8C095B10	enemy_kind1_init	func	enemy kind 1's init: motion 1 or 2 by the side, its frame the last of motion 1, motion flags 2
+8C095B5C	enemy_kind2	func	enemy kind 2's update: x = amp * sin(phase) + off, falls slowly, fires bolts in a span of the phase, motion by the phase, frame |cos| of the last
+8C095D88	enemy_kind2_init	func	enemy kind 2's init: its phase the record's count * 256, motion 1 or 2 by the phase and the amplitude's sign, scale 0
+8C095E04	enemy_spawn	func	makes an enemy from a stage record: its kind's update and init (tables 8C0E14B4, 8C0E14A8), its speed, its extra data

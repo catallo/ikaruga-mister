@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C0B6070	wing_alt_draw_one	func	wing i's model at its place (the path's matrix in mode 0, the camera's distance in mode 1) when the wing is on; the ship's model too when the ship is in the game (state 2 or less) and not hidden
+8C0B622C	wing_alt_draw	func	the wings' task draw: both wings (wing_alt_draw_one 0 and 1)
+8C0B624C	wing_alt_place	func	wing i's place and angles: blended from start to goal by the progress (aim_lerp) under 0x8000, else the goal
+8C0B63CC	wing_alt_place_all	func	both wings' places; 1 when the progress is past 0x7FFF
+8C0B63FC	wing_alt_wave_a	func	a charge wave at a place and angles (wave_create, 31 segments, scale 0.5, the radius shrinks, alpha full); returns it
+8C0B64B4	wing_alt_wave_b	func	a burst wave at a place and angles (wave_create, 31 segments, growing, alpha steps down from frame 50); returns it

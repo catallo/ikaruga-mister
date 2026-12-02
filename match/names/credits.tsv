@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C114DA0	credits_rows	data	the credits' rows (0x14 bytes each: x, gap, flags, mode, text or sprite id), 36 and the end (x -1); the scroll walks them
+8C0D190C	credits_draw	func	(work): the credits' draw: the rows from the work's row and y, alpha in draw_color_a's low byte, text (side_pos, text_draw or sprite_text_draw) or a sprite
+8C0D1AC4	credits_update	func	(work): the credits' update: phase 0 starts (row 0, y 320); scrolls up by 0.5; at the end a fade (90) then ending_end; a press in play fades and ends too
+8C0D1C74	ending_bank_load	func	(async): the bank ENDING (bank 2) by name, bank_load_ex, a tail call
+8C0D1C94	mode12_handler	func	mode 12, the ending: its bank, the camera, FUN_8c0d1f20, the rankings unless unk_17, then the ending's task (DAT_8c174e40) or the credits' (credits_update, credits_draw, 0xC), each with its fade; returns 0

@@ -1,0 +1,6 @@
+# address	name	kind	comment   (match/src/nj_cnk_object.c: a chunk model's object tree)
+8C11EAC8	nj_cnk_matrix	data	NJS_MATRIX: the matrix kept by an object with eval flag 0x800, for a later one with 0x1000
+8C0551F4	njCnkSetRotate	func	(m): the XMTRX's 3x3 rotation elements become the matrix m's
+8C055214	njCnkTransformObject	func	(object, draw): each object and sibling: push, translate, rotate, scale by the eval flags, draw(model), the children, pop
+8C041D2E	njCnkEasyDrawObject	func	(object): njCnkTransformObject with the Easy model draw (njCnkEasyDrawModel)
+8C0423E8	njCnkEasyMultiDrawObject	func	(object): njCnkTransformObject with the Easy multi-light model draw (njCnkEasyMultiDrawModel)

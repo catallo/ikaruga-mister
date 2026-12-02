@@ -1,0 +1,8 @@
+# address	name	kind	comment
+8C0CDA34	hold_follow	func	(k, w): side k (on): its start is the ship's place while the ship's move speed is above 0; the speed down 0.025 a frame, to 0
+8C0CDAB0	hold_stow	func	(k, w): side k (on) goes back: start from its place, goal and goal angles from the tables by colour, rot to start_rot; its flares' states up by 1
+8C0CDC54	hold_wave_step	func	(k, w): side k (on): flash wave at frame 8 (38 for side 1), its colour 4 when the ship is not colour 0; at 32 (62) the fade wave, the flash ends, flares up, sound 0x11, burst flag
+8C0CDD90	hold_release	func	(k, w): side k (on) is let go: start from its place, goal (-10 or 10, -25, 0), angles (0x4000, 0, 0xFFFE0000 or 0x20000)
+8C0CE4FC	hold_make	func	makes the holding thing's task (list 2, work 0x290, update FUN_8c0cde7c, draw hold_draw); sides by play_mode and scores; ships off the controls; play_players_q 3; stage flags 0x0A
+8C11475C	hold_goal_tab	data	float[6]: the stow goal by colour (3 floats each)
+8C114774	hold_goal_rot_tab	data	Sint32[6]: the stow goal angles by colour

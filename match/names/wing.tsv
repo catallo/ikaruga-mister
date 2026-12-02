@@ -1,0 +1,13 @@
+# address	name	kind	comment
+8C0A003C	wing_draw_one	func	wing i's model at its place and angles when the wing is on; the ship's model too when the ship is in (state 2 or less) and not hidden
+8C0A0124	wing_draw	func	the wings' task draw: both wings (wing_draw_one 0 and 1)
+8C0A0144	wing_place	func	wing i's place and angles: blended from start to goal by the progress (aim_lerp) under 0x8000, else the goal
+8C0A02C4	wing_place_all	func	both wings' places; 1 when the progress has reached 0x8000
+8C0A02F4	wing_wave_a	func	the charge wave (wave_create, 31 segments, colour in the sprite); returns it
+8C0A03A4	wing_wave_b	func	the burst wave (wave_create, 31 segments, growing, alpha steps down from frame 50)
+8C0A0468	wing_setup	func	wing i's two flares (hold 30 for colour 0), start and angles from the ship, goal from the table; the ship is hidden (flags0 4)
+8C0A069C	wing_follow	func	while the ship moves its wing's start is the ship's place; the move speed falls 0.025 a frame
+8C0A0718	wing_stow	func	the wing goes back to the ship: start at its place, goal from the stow table; both flares go on a state
+8C0A088C	wing_fly	func	the wing's turn; charge wave at frame 8 (32 for colour 1), burst at 32 (flares on, sound 0x11); past progress 0x6000 the goal turns and falls by the drift
+8C0A0A54	wing_spread	func	the wing spreads: angle z turns 0x200 a frame, x rises to 0x4000, its place up by the drift; at frame 60 its goal (x -10 or 10, y -12.5)
+8C0A0BA0	wing_update	func	the wings' task update: states 0 to 6 (set up, swing out, turn, fly, spread, end turn, wait for the flares and end); each frame puts each wing's point at its matrix

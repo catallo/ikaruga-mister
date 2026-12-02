@@ -1,0 +1,65 @@
+# address	name	kind	comment   (match/src/nj_system.c: Ninja's system set-up, the vertex buffers, the globals' defaults)
+8C05B4D6	njInitDevice	func	(): the device check (0xA05F689C), Kamui's device set-up, the globals, the frame state cleared
+8C05B50E	njInitSystem	func	(mode, frame, count): the display mode, the frame's size and depth, the callbacks; -1 for a mode the video kind refuses
+8C05BC5E	njCalcVertexBufferSize	func	(pVBInfo): the bytes the passes and Kamui's work area need
+8C05BA54	njInitVertexBufferEx	func	(pVBInfo): the Kamui configuration, the pass records, the work area, the wait for vertical blank
+8C055B34	njInit3D	func	(vbuf, vn): the vertex buffer and the constant attributes and material (vn not read)
+8C05B444	njSetEORCallback	func	(pFunc): the end-of-render callback
+8C0575C2	njFogDisable	func	(): the fog off (njFogMode 0x800000)
+8C03D7A0	njClipZ	func	(n, f): the near and far clip planes, clamped and stored negated
+8C055A34	njSetBorderColor	func	(color): Kamui's border colour
+8C05B88C	njInitGlobal	func	(): the screen's defaults, the clip's far and near, the contexts, Kamui's culling, the two matrix stacks
+8C05B9BC	njInitGlobal2	func	(): the screen centre and the clip rectangle
+8C055388	njInitContext	func	(c): one context's eleven default words
+8C05BD78	njStopDisplay	func	(): the screen blanked (Kamui)
+8C05BD96	njSetWaitVsyncCount	func	(count): the wait count, Kamui's vertical blank count set
+8C02A512	nj_video_kind	func	(): the video kind from the table at 8C0D8230 when 8C0D8224 is 1; else -1 (was FUN_8c02a512)
+8C05B45C	njEORCallback	func	(): the end-of-render callback, when set
+8C05B472	njEOVCallback	func	(): the end-of-vertex callback, when set
+8C05B488	njHSyncCallback	func	(): the horizontal sync callback, when set
+8C05B4CE	njPalExtCallbackFunc	func	(p): p[1] = the palette-extension value
+8C0555DC	njFogMode	func	(mode): the fog bits (22, 23) of the parameter block's word 2
+8C05D0B0	njCalcTexture	func	(which): a texture size from Kamui's work area (0, 1), or the stored one (2)
+8C11EB08	_nj_screen_	data	NJS_SCREEN: xad yad cx cy ooxad ooyad dist ax ay aspect w h
+8C11EB38	_nj_clip_	data	NJS_CLIP: f_clip n_clip x1 x0 y1 y0 d[2]
+8C11EB60	_nj_display_mode_	data	Int: the display mode (njInitSystem's)
+8C11EB64	_nj_frame_mode_	data	Int: the frame argument (njInitSystem's)
+8C11EB68	_nj_waitvsync_count	data	Int: the wait count
+8C11EB70	_nj_frame_size_w	data	Int: the frame's width (320, 640; twice that with 0x10000)
+8C11EB74	_nj_frame_size_h	data	Int: the frame's height (240, 480 or the mode's own)
+8C11EB78	_nj_vertex_buf_	data	void *: the vertex buffer (njInit3D)
+8C11EB7C	_nj_calc_vertex_	data	Int: the frame's vertex count (cleared at the first njStartDraw)
+8C11EB80	_nj_calc_polygon_	data	Int: the frame's polygon count
+8C11EB84	_nj_draw_polygon_	data	Int: the frame's drawn polygon count
+8C11EB88	_nj_constant_attr_and_	data	Uint32: the constant attributes' AND (njInit3D)
+8C11EB8C	_nj_constant_attr_or_	data	Uint32: the constant attributes' OR (njInit3D)
+8C11EB90	_nj_constant_material_	data	NJS_ARGB: the constant material (njInit3D: 255, 0, 0, 0)
+8C11EBA4	nj_pal_ext_mode	data	Uint32: the palette-extension value (njInitSystem's mode bits 16-18)
+8C11EBA8	nj_contexts	data	six contexts of 12 words (njInitContext)
+8C11ECEC	nj_km_config	data	NjKmConfig: Kamui's system configuration (0x1F8 bytes: 14 words, then eight pass records)
+8C11EEE4	nj_blk_pp	data	two pointers to the DMA blocks below
+8C11EEEC	nj_blk_a	data	a DMA block (8 words; word 7 is read by njStartDraw)
+8C11EF0C	nj_blk_b	data	the other DMA block (8 words)
+8C11EF2C	nj_tmr_render	data	the timer's count at njRender
+8C11EF30	nj_tmr_start	data	the timer's count at the frame's first njStartDraw
+8C11EF3C	nj_punch_mode	data	the punch-through mode (njSetPunchThroughMode)
+8C11EF40	nj_dma_req	data	the DMA request njStartDraw makes (kmyRequestDMA)
+8C11EF44	nj_tiny	data	float: 1.5259e-5 (njInitGlobal)
+8C11EF80	nj_tex_calc	data	njCalcTexture(0) from njInitVertexBufferEx
+8C11EF8C	nj_dma_val	data	what the DMA's done callback stores (FUN_8c037c00's result)
+8C11EF90	nj_dma_mode	data	the CH0 DMA mode (njSetCH0DMAMode)
+8C11EF94	nj_dma_dst	data	the DMA's destination offset
+8C11EF98	nj_dma_src	data	the DMA's source
+8C11EF9C	nj_dma_count	data	the DMA's count (0: no DMA)
+8C11EFA0	nj_tex_dma_arg	data	the texture DMA's argument (kmySetTextureDMA)
+8C11EFA4	nj_frame_bpp	data	the frame's bits per pixel: 16, 24 or 32
+8C0DA6A8	nj_unk_a6a8	data	set to 0 by njInitGlobal
+8C0DA6F0	nj_inited	data	1 once njInitSystem has run (njInitDevice clears it)
+8C0DA6F4	nj_in_frame	data	1 between njStartDraw and njRender
+8C0DA6F8	nj_tex_dma_req	data	the texture DMA's request (njRender sets it)
+8C130A00	nj_mat_a	data	a matrix stack: 48 words copied from the disc; word 16 becomes 3
+8C130B20	nj_mat_b	data	the other one: 48 words; word 16 becomes 3
+8C130E80	nj_npasses	data	the vertex buffer's pass count
+8C130E84	nj_pass_cur	data	the current pass
+8C130E88	nj_pass_ptr	data	pointer to the pass sizes (nj_pass_sizes)
+8C130E8C	nj_pass_sizes	data	five sizes a pass, in bytes, for each pass

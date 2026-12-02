@@ -1,0 +1,9 @@
+# address	name	kind	comment   (match/src/nj_frame.c: Ninja's per-frame calls, passes, DMA mode, punch-through, context)
+8C05BDF4	nj_dma_done	func	(): the DMA's done callback: nj_dma_val = FUN_8c037c00() (was FUN_8c05bdf4)
+8C05BE70	njStartDraw	func	(): the frame's start: the first frame's DMA, the scene, the first pass, the context
+8C05BFB0	njRender	func	(): the frame's end: the pass's end, Kamui's render and end of scene, the texture DMA
+8C05C092	njBeginPass	func	(): the pass counter cleared, its sizes table set, kmBeginPass
+8C05C0FC	njEndPass	func	(): the punch-through off, the remaining passes continued, kmEndPass
+8C05C12E	njSetCH0DMAMode	func	(on): the CH0 DMA control bits 1, 3 and 2
+8C05C166	njSetPunchThroughMode	func	(mode): when it changes, the buffer record's words 2 and 4 swap
+8C055374	njSetCurrentContext	func	(n): nj_param = the context n (12 words)

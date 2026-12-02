@@ -1,0 +1,4 @@
+8C0ABA88	stage2_events_a	func	starts the stage events of the table at 8C0E8B00 (stage 2 script)
+8C0ABA98	stage2_events_b	func	starts the stage events of the table at 8C0E9F30 (stage 2 script)
+8C0ABAA8	stage2_events_c	func	starts the stage events of the table at 8C0EA69C (stage 2 script)
+8C0ABAB8	stage2_events_d	func	starts the stage events of the table at 8C0EDC58 (stage 2 script)

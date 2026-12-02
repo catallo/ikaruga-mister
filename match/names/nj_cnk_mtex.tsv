@@ -1,0 +1,4 @@
+# address	name	kind	comment   (match/src/nj_cnk_mtex.c: the multi-light Easy chunk model textured strips)
+8C03E334	njCnkEasyMultiTexture	func	(m0, m1, m2, m3, scale, strips, vbuf, flags, out): the textured strips as two blocks a vertex; returns the next block
+8C03E4B4	njCnkEasyMultiTextureClip	func	(same): with the near clip: the triangles behind it cut by NearClip
+8C03E734	njCnkEasyMultiTextureNearClip	func	(u0, v0, u1, v1, u2, v2, m0, r_add, g_add, b_add, a, b, c, out): one triangle cut at the near plane

@@ -1,0 +1,8 @@
+8C0D4994	wisp_fire_step	func	a fire wisp's step: 120 frames waiting, then 60 frames of shots (one every 16 at the ship's angle), then it moves on
+8C0D4A54	wisp_fire_make	func	(src): makes a fire wisp (part_b_make, room 8): its step, velocity (0, -0.25, 0), its count 0
+8C0D4A9C	wisp_x_step	func	an x wisp's step: moves on by its sideways speed; returns 0
+8C0D4AB0	wisp_x_make	func	(src): makes an x wisp (part_b_make, room 8): its step, velocity (-0.25, 0, 0), its count 0
+8C0D4AF8	wisp_rise_step	func	a rising wisp's step: 80 frames waiting, rises to 0, then 60 frames of shots, then it moves on
+8C0D4BF4	wisp_rise_make	func	(src): makes a rising wisp (part_b_make, room 8): its step, velocity (0, -0.45, 0), its count 0
+8C0D4C3C	wisp_arc_step	func	an arc wisp's step: 60 frames waiting, 90 frames of shots, its sideways speed turning; returns 1 when culled
+8C0D4D34	wisp_arc_make	func	(src): makes an arc wisp (part_b_make, room 8): its step, velocity (0, -0.6, 0), its turn +-0.002 by its x, count 0

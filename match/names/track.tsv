@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C08B248	track_start	func	a track starts at its first step (work: steps pointer, value, index, hold; 8 bytes a step)
+8C08B258	track_step	func	one frame of a track: holds its step, then moves to the next (flags 0x40000000 start over), 1 when ended

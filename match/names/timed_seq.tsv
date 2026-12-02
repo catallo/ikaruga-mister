@@ -1,0 +1,2 @@
+8C0AE3DC	timed_seq_step	func	a timed sequence's step: its records' routines called each period of their timer; the record's hold; ends after the last record (bit 7)
+8C0AE4EC	timed_seq_make	func	(kind, rec): makes a timed sequence (step timed_seq_step, 0x10 bytes) that starts at record rec

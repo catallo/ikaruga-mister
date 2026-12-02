@@ -1,0 +1,17 @@
+8C08EEA8	bonus_keep_set	func	(keep): 8C200DEC = keep: 1 keeps the boss-destroy bonus (8C1FFDDC) when a result screen opens, 0 clears it (the stage scripts call it with 0)
+8C08EEB4	bonus_reset	func	the boss-destroy bonus (8C1FFDDC, u16) to 0
+8C08EEC0	bonus_add	func	(n): the boss-destroy bonus (8C1FFDDC) up by n (the boss timer's seconds left)
+8C08EED0	banner_draw	func	a banner's draw: its text (flags 0x20000500) at its place, in the alpha of its result's work (+2)
+8C08EEF8	banner_update	func	a banner's update: it ends with its result (the owner's task dying) or when the owner's alpha is 0
+8C08EF2C	banner_create	func	(x, y, scale, owner, text): a banner (task banner_update/banner_draw, work 0x20, list 4): a text line at (x, y) as the player sees it (side_pos)
+8C08EFA4	result_rank_pick	func	(w, score): the play rank: DOT EATER (12, or 13 for both) when the ships that are in never fired (counted at stage_state_q +0x5C/+0x5D), else how many of the stage's limits (w+0x48) the score is below
+8C08F064	result_draw	func	the result screen's draw: sprites 0x11B00 and 0x11B01 (flags 0x2500000C) at (288, 96) in its alpha, while its state is below 15
+8C08F0C8	result_step	func	a frame of the result screen's state machine (17 states): the boss bonus, score, chain and play rank as banners, one at a time; returns 1 at its end after the fade out
+8C08F594	result_update	func	the result's update (task on list 0, work 0x4C): result_step once, five times while a player holds B1 or B2; at its end players_dec_26 and task_end
+8C08F630	result_create	func	(ranks): the result screen (task result_update/result_draw, work 0x4C, list 0), unless stage_state_q +0x29; holds the ships and the controls (not in scene 10); the stage scripts call it
+8C08F788	clear_bonus_update	func	the clear bonus's update (task on list 0, work 0x4C, no draw): REMAIN BONUS, PLAYER STOCK * 500000 (500000 a ship in stock), then 150 frames and a fade out
+8C08F928	clear_bonus_create	func	the clear bonus (task clear_bonus_update, work 0x4C, list 0), unless stage_state_q +0x29; holds the ships and the controls; the last stage's script calls it
+8C08F9E8	boss_timer_draw	func	the boss timer's draw: TIME and the count (flags 0x200), 24 frames in 32, unless stage_state_q +0x28 bit 1
+8C08FA48	boss_timer_update	func	the boss timer's update (list 4, work 0x34): the texts slide in; waits for *start, counts the seconds down; the seconds left go to the bonus when *end is set, or it sets *end at 0
+8C08FBA0	boss_timer_create	func	(owner, start, end, seconds): a boss timer (task boss_timer_update/boss_timer_draw, work 0x34, list 4)
+8C0E0788	rank_names	data	char *[14]: S++ S+ S A++ A+ A B++ B+ B C++ C+ C, DOT EATER!, DOT EATERS! (the result's play ranks)

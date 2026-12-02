@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0CF2C4	hold_glow	func	side k's glow j (hold_draw.c): a sprite (0x10A02) at the work's +0x158 size when +0x152 is not 0; a second (0x10900) when +0x164 is not 0
+8C0CF3E4	hold_side_draw	func	side k (k, w): its ship's model when held and in its first states, and its two glows at the stage's view (hold_draw.c)
+8C0CF5AC	hold_sides_draw	func	the holding task's draw of both sides (the task at 8C0CF994, work 0x290)

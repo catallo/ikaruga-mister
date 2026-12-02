@@ -1,0 +1,2 @@
+8C07CC20	motion_last	func	(bank << 16 | model, n): the last frame of the model's motion n, as a float: nbFrame - 1
+8C07CC64	motion_step	func	(flags, bank << 16 | model, n, float *frame, float step): frame += step (flags 2: -= step); past the last frame or below 0 it wraps (flags 1), else stays at the end and 1 is returned

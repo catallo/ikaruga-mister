@@ -1,0 +1,4 @@
+# address	name	kind	comment   (match/src/stage5_begin.c: stage 5's start and sound)
+8C0C25A4	stage5_start	func	mode 10: stage 5 starts (SFX_ST05.BIN, its script stage5_table, next scene 12)
+8C0C2598	stage5_sound	func	sound 0x3a
+8C0F78DF	s_SFX_ST05_BIN	data	the sound bank file name "SFX_ST05.BIN" (in the string pool)

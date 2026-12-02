@@ -1,0 +1,3 @@
+8C0ADCCC	drop_step	func	a falling drop's step: waits (21 frames, then hold), falls faster to its top speed; bounces off the area with sparks and a sound (ends)
+8C0ADDEC	drop_make	func	makes a drop (family C part, extra 12: count, hold, top speed, accel) from src with speed 0,-0.5,0; returns it or 0
+8C0ADE54	drop_fall	func	a drop of the usual kind (top speed -1.25, accel -0.05, no hold) from src

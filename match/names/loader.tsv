@@ -1,0 +1,15 @@
+# address	name	kind	comment   (match/src/loader.c: loading a bank from a table of files)
+8C07EA6C	bank_load_model	func	(BankLoad *): a model entry: reads its file, takes NJCM, NJTL, NMDM chunks (nuReadBinary), then its textures (nuLoadTexture[Req], or its PVM); 0 done, 1 not yet, -1 error
+8C07EF20	bank_load_sprite	func	(BankLoad *): a sprite set entry: reads its file (offset +4 made a pointer), sets the set's first texture number; 0 done, 1 not yet, -1 error
+8C07F010	bank_load_step	func	(BankLoad *): a step of a bank's loading: waits for bank_busy, does the entries, then the sprite textures (nuLoadTexture[Req]); 0 done, 1 not yet, -1 error
+8C07F2C4	bank_load_task	func	update of the task that loads a bank in the background (bank_load_step; task_end when done, the fatal error on -1)
+8C07F2FC	bank_load_cancel	func	mode_start: disc_read_cancel, nuLoadTextureReqStop and gdFsReMount if textures were being read, bank_busy = 0
+8C07F340	bank_load	func	(name, bank, LoadEntry *table, async, callback): nothing if the bank has that name; else frees it, makes its lists and loads it at once or by a task; -1 no memory
+8C07F640	bank_load_now	func	(name, bank, table): bank_load at once (screen_init: SYSDAT)
+8C07F658	bank_load_now_cb	func	(name, bank, table, callback): bank_load at once, callback after each entry
+8C07F670	bank_load_bg	func	(name, bank, table): bank_load in the background
+8C07F688	bank_load_ex	func	(async, name, bank, table): bank_load (the stage scripts' form)
+8C07F6A8	bank_state	func	(n): banks[n]'s state byte: -1 empty, 0 loaded, 1 waiting, 2 loading
+8C07F6BC	bank_free	func	(n): frees bank n's models (motions, object, texture lists, njReleaseTexture), sprite sets and textures, then dataset_clear
+8C175988	tex_req_busy	data	Uint8: 1 while nuLoadTextureReq is under way (bank_load_cancel stops it)
+8C1E3C40	bank_busy	data	Uint8: 1 while a bank is being loaded; bank_load_step waits for 0

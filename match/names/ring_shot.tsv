@@ -1,0 +1,4 @@
+# address	name	kind	comment   (match/src/ring_shot.c: the shots of a ring of eleven)
+8C0C4EB4	ring_shot_place	func	puts a shot on its circle
+8C0C4F14	ring_shot_step	func	a shot's step: its circle grows and turns; in the hit list after 16 frames
+8C0C4FB0	ring_shot_make	func	makes a shot of a ring of eleven on a centre at an angle

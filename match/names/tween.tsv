@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C07FE54	tween_int_update	func	an integer's tween (work Tween, tween.h): waits for and takes its lock, then *var from its value to the end value along half a cosine (phase += 0x8000 / frames); at the end the end value, the lock let go unless flag 0x80, task_end
+8C07FF04	tween_int_end	func	the end routine of an integer's tween made with flag 0x80: lets its lock go
+8C07FF14	tween_int_start	func	(flags, lock, Sint32 *var, to, frames): makes an integer's tween (task, work 0x18, list 5); returns the work or 0
+8C07FF88	tween_float_update	func	a float's tween, as tween_int_update; nothing written while *var is the end value already
+8C080048	tween_float_end	func	the end routine of a float's tween made with flag 0x80: lets its lock go
+8C080058	tween_float_start	func	(float to, flags, lock, Float *var, frames): makes a float's tween (task, work 0x18, list 5); returns the work or 0

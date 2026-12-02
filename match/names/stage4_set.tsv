@@ -1,0 +1,9 @@
+# address	name	kind	comment
+8C0B8148	stage4_events_a	func	stage_events_create on stage 4's first table (8C0F425C); the script calls it
+8C0B8158	stage4_events_b	func	stage_events_create on stage 4's second table (8C0F4B44)
+8C0B8168	stage4_events_c	func	stage_events_create on stage 4's third table (8C0F613C)
+8C0B8178	stage4_area_update	func	the part's area task: ends when its flag +0x2D is clear, else probes its first box at its place, and the other two when +0x2E is set
+8C0B81D0	stage4_area_make	func	makes the area task for a part (list 1, work 0x58): its place 0, its three boxes from the tables 8C0F6940, 8C0F6960, 8C0F6980
+8C0B826C	stage4_part_turn_matrix	func	the part's turn about Y (less its +0x10), its matrix kept at +0xB4
+8C0B8380	stage4_part_draw	func	the part's draw: its model 0x20001 (frame, nodes, motion), then 0x20008 and 0x20009 at their matrices when +0x3D and +0x3E are set
+8C0B8474	stage4_part_init	func	the part's start values: +0x2F to +0x31 clear, +0x3C 2, steps of FUN_8c0bc660 and FUN_8c0bca74, +0x3F 4

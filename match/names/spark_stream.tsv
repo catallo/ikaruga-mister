@@ -1,0 +1,6 @@
+# address	name	kind	comment   (match/src/spark_stream.c: the streams of sparks)
+8C0C2C48	spark_stream_make	func	an emitter of sparks from a record (task list 3, work 0x54, no draw)
+8C0C2AA4	spark_stream_update	func	an emitter's update: each batch makes parts with speeds (random, or turning), up to the limit
+8C0C2A74	spark_stream_part	func	a part of a stream made from its init record (part_a_make, 12 bytes of room) and started
+8C0C29E0	spark_stream_part_init	func	a stream part's start: its speed 0, its step, its aim angle, and its rising spark
+8C0C28B4	spark_stream_part_step	func	a stream part's step: wait, count, fly out (polar_point) and end when culled

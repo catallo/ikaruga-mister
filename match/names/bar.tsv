@@ -1,0 +1,4 @@
+8C0B21EC	bar_part_make	func	makes a bar's part (family C, 8 bytes of room: slot, bar): speed across 0, speed up the spec's, step bar_part_update
+8C0B208C	bar_part_update	func	a bar part's step: ends when its bar has ended; moves by its velocity; a hit on an area or its slot's points bursts it (kill_burst, sound) and ends it
+8C0B224C	bar_update	func	a bar's update: its points (50, -50) and last frame's edges; bursts five parts in turn every wait frames (0x30, or 0x1F); ends after 400 frames of state 2
+8C0B2558	bar_make	func	a timed sequence's routine (record 8C0F1504): makes a bar (task bar_update, draw an rts, list 3, work 0x58) with state 0, wait 0, flip 0

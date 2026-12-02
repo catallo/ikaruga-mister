@@ -1,0 +1,4 @@
+8C0C00A8	tumble_part_step	func	a tumbling part's step: waits, turns half a turn drifting sideways, waits, turns back and falls; flips its side; ends when low and culled
+8C0C022C	tumble_part_make	func	makes a tumbling part (part_c_make, room 0x10) from its record: its side and count, drift and fall, step tumble_part_step
+8C0C02B4	tumble_task_update	func	a tumble task's update: after 300 frames, a pair of parts every 6 frames (their sides by its bit), 18 pairs, then it ends
+8C0C0414	tumble_task_make	func	makes a tumble task (tumble_task_update, list 3, work 0x48): a copy of the spec at +4, count 0x14, a random bit; returns 0

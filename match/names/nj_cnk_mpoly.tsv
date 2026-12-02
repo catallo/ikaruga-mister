@@ -1,0 +1,4 @@
+# address	name	kind	comment   (match/src/nj_cnk_mpoly.c: the multi-light Easy chunk model plain strips)
+8C03DAEC	njCnkEasyMultiPolygon	func	(m0, m1, m2, m3, o0, o1, o2, strips, vbuf, flags, out): the strips as store-queue blocks, the colour times the material plus the offset; returns the next block
+8C03DC08	njCnkEasyMultiPolygonClip	func	(same): with the near clip: the triangles behind it cut by NearClip
+8C03DE04	njCnkEasyMultiPolygonNearClip	func	(m0, m1, m2, m3, o0, o1, o2, a, b, c, out): one triangle cut at the near plane, as 3 or 4 blocks

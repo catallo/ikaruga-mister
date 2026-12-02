@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C06409C	sdSndMemRead32	func	the sound memory's word at an address (a multiple of 4 below 0x800000) read into a pointer through the G2 copy
+8C064170	sdSndMemRead32Copy	func	the same as sdSndMemRead32 (the game's second copy; the byte and halfword readers use it)
+8C0640EC	sdSndMemRead8	func	the sound memory's byte at an address read into a pointer (its word read, then the byte taken)
+8C0641C0	sdSndMemRead8Copy	func	the same as sdSndMemRead8 (the game's second copy)
+8C064128	sdSndMemRead16	func	the sound memory's halfword at an address read into a pointer (the word read, then the halfword at addr & 2)

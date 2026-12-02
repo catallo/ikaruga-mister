@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/nj_cnk_mvlist.c: the multi-light Easy chunk model vertex list walker)
+8C0421D6	njCnkEasyMultiVlist	func	(list, vbuf): the vertex chunks of a list to the screen-vertex buffer by the multi-light routines of their types; returns 0

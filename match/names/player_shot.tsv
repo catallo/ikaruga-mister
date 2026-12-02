@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C088664	shot_draw_q	func	the player's shot's draw (work 0x64, list 2): flying, its sprite and object's draw; hit, its hit effects (hit_fx_create) and the end

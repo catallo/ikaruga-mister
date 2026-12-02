@@ -1,0 +1,6 @@
+8C074DF4	frexpf	func	(x, e): x = m * 2^e with 0.5 <= |m| < 1 (the C library's frexpf; the SDK names it frexp); c_errno for an infinity or NaN
+8C14B5A0	c_errno	data	the C library's errno: 0x44C (an infinity) or 0x44D (a NaN), set by frexpf and atan2f
+8C076740	in_ldexps	func	(x, n): x times 2 to the n (the C library's ldexp, float); the NaN, inf, zero and out-of-range results of the SH-4 code
+8C07664C	in_fmods	func	(x, y, q): the remainder of x by y (sign of x), the quotient as an int in *q (the C library's fmod step for atan)
+8C0D7BD4	atans_c	data	atan's polynomial: six floats (Horner from the first, in x * x), used by _app_atans
+8C0D7CEC	atans_k	data	atan's six constants: the offsets of the reductions (atans_k[5] = 1/8, the modulus of in_fmods)

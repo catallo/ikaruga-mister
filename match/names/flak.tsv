@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C0A693C	flak_draw	func	the flak's draw: its place (less the camera distance) and its angle about the ship, then its model (+8)
+8C0A69B8	flak_place	func	the flak's place from its parent's (+0xC) place and angle, its point; then its angle and point about Z
+8C0A6A5C	flak_update	func	a flak's update: ends with its parent's task; else placed, and sends a debris and a piece from its point while its mask does not match the frame and its height is above -37.5
+8C0A6B54	flak_make	func	makes a flak (task 8C0A6A5C/8C0A693C, work 0x3C, list 4) for an owner, of a kind from the table at 8C0E8608

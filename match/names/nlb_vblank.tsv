@@ -1,0 +1,14 @@
+# address	name	kind	comment
+8C0736C0	nlaOldJAMMACoinCounter	func	nlaOldJAMMACoinCounter(): the old JAMMA coin meters, one frame at a time (output port D's bits)
+8C073732	nlaVblankFunction	func	nlaVblankFunction(): each frame, the coins of the I/O boards counted, the credit service given the coins and switches, the old meters run
+8C073884	nlaUpdateSystemBackup	func	nlaUpdateSystemBackup(): outside the vertical blank, the credits written to the back-up RAM when changed; the total time every 16 frames
+8C13CA60	nla_meter_count	data	the old JAMMA meters' count-downs (4 ints)
+8C13CA70	nlaCoinSwitch1	data	the first node's switch word (the service switch in bit 4)
+8C13CA74	nlaCoinSwitch2	data	the second node's switch word, as the service bit
+8C13CA78	nla_coin_count_buffer	data	the coins counted and not yet given to the credit service (4 ints)
+8C13CA88	nla_vblank_time	data	the frames counted for the total time (written every 16)
+8C13CA8C	nlaJAMMANodes	data	the number of JAMMA I/O boards (0: the old JAMMA)
+8C13CA90	nlaJAMMAPrimaryNode	data	the node used when there are more than two boards
+8C13BACC	nlaTestMode	data	1 in the test mode, else 0
+8C13BAE8	nlaOutput6149PortD	data	the output port D byte of the NAOMI board (the old JAMMA coin meters' bits)
+8C14B588	nlaSystemBackupUpdateFlag	data	set when the credits changed and must be written to the back-up RAM

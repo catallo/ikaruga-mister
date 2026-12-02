@@ -1,0 +1,14 @@
+8C0AF408	rail_probe_update	func	the rail's probe task (list 3, work: the rail): each slot's point tested against the areas; its probe byte 1 when outside; ends with the rail
+8C0AF464	rail_probe_make	func	makes the rail's probe task (rail_probe_update, list 3) with the rail in it
+8C0AF48C	rail_path_set	func	sets a rail's path and count; works out each point's cum (path length to it) and seg (segment length, |dx| + |dy|)
+8C0AF538	rail_points	func	the rail's matrix: its place and spin; the slots' fire and hit points, and angles (+0x84); each slot a quarter turn on
+8C0AF614	rail_advance	func	moves the rail along its path by its speed; stops at a corner for 15 frames; its place is its base plus the path point
+8C0AF768	rail_draw	func	the rail's draw: its model (0x8000000, 0x80003) at its place less the camera's distance, turned about X; its draw result kept
+8C0AF7EC	rail_zap_update	func	the zap task (list 3, work 8): counts its frames; at 0 the rail's one-shot sound restarts at its place; ends with the rail
+8C0AF858	rail_zap_make	func	makes the zap task (rail_zap_update, list 3, work 8) for a rail with a count of frames
+8C0AF88C	rail_update	func	the rail's update (task rail_draw, list 1): its mover ends it; base drops; speed rises; advance, points; slots fire beams and re-arm; sounds; area
+8C0AFE0C	rail_make	func	makes a rail (rail_update, rail_draw, work 0xDC, list 1) from its spec: place, spin, probe task, mover and path by kind (0 to 3), slots armed
+8C0AFA70	rail_mover_0	func	rail's mover, kind 0 (two-point path): speed 0.1; gates open past 10, shut past 50; ends when its model is drawn
+8C0AFB24	rail_mover_1	func	rail's mover, kind 1 (six-point path): speed 0.125; gates open past 40, shut past 140; ends when drawn
+8C0AFBD8	rail_mover_2	func	rail's mover, kind 2 (seven-point path): counts 250 frames, speed 0.15; gate 2 toggled at 120, 190; ends when drawn
+8C0AFD10	rail_mover_3	func	rail's mover, kind 3 (twelve-point path): counts 15 frames, speed 0.15; gates open past 37.5, shut at 197.5; ends when drawn

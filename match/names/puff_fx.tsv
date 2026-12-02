@@ -1,0 +1,6 @@
+8C09CCAC	puff_grow_update	func	a grow puff's update (task on list 4, work 0x1C): life down 20 a frame, scale up 0.1; ends when the life is 20 or less
+8C09CC34	puff_grow_draw	func	a grow puff's draw: sprite 0x10903 at its place in front of the camera, colour its life
+8C09CCF0	puff_grow_create	func	makes a grow puff at a place: life 0xFF, scale 0.25; the flags' bank 0x87 (alt 0) or 0x84
+8C09CDF4	puff_shrink_update	func	a shrink puff's update: life down 5 a frame; ends at 0
+8C09CD7C	puff_shrink_draw	func	a shrink puff's draw: sprite 0x10A02 at its place in front of the camera, colour its life
+8C09CE18	puff_shrink_create	func	makes a shrink puff at a place: its life, scale 0.35; the flags' bank as puff_grow_create

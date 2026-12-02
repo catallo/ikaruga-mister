@@ -1,0 +1,4 @@
+8C0ADE70	drop_rain_update	func	the rain's update: every 12 frames a drop falls from the sway's place; the sway goes side to side by 6.75 (reflected at +-20.25); ends with the parent (every third drop)
+8C0ADF98	drop_rain_make	func	makes a rain task (drop_rain_update, list 3, work 0x50) for a parent: period 12, sway 0, drops from (0,40,0)
+8C0AE020	drop_seq_update	func	a rain sequence: waits for watch slot 1, pauses 30 frames, makes the rain; ends after 1151 frames
+8C0AE0B4	drop_seq_make	func	a stage event's routine (stage 3 table at 8C0F3090, due at once): makes a rain sequence (task drop_seq_update, list 3, work 4); returns it, or 0

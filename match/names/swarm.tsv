@@ -1,0 +1,15 @@
+8C098E7C	swarm_step	func	a swinging part's step: x = centre + width * sin(angle), y down by its speed; 1 (ends) below y 0 with its flag; else its step's direction and angle
+8C098F4C	swarm_init	func	a swinging part from a template: its step, centre/width/speed from the template's p, its angle and rate from the template's bytes << 8
+8C098FE0	swarm_make	func	a swinging part (FUN_8c093ed4 with 0x18 bytes of data) from a template, swarm_init; 0 with no memory
+8C099010	swarm_spawn_update	func	the swarm spawner's update (list 3): 46 frames' wait, then each 16 frames one of four steps that makes two swingers (phases 0x38 and 0xB8, flags by a random side); step 3 ends it past stage place 2150
+8C09915C	swarm_spawn_create	func	makes the swarm spawner (task swarm_spawn_update, list 3, work 0x48) with its template copied from 8C0E1958 (made by 8C096188 at stage place 2100)
+8C0991D4	swarm_step_b	func	swarm_step with a second angle: past 0x7FFF it is cleared and the swing's angle is cut to its high byte
+8C0992C8	swarm_init_b	func	swarm_init for swarm_step_b
+8C099360	swarm_make_b	func	swarm_make for swarm_step_b
+8C099390	swarm_drift_step	func	(not in Ghidra's list) a drifting part's step: a counter in its data; past 60 it ends with its flag; else it moves by its speed
+8C0993E4	swarm_init_drift	func	a drifting part from a template: its step, its speed from the template's p, its counter 0
+8C09941C	swarm_make_drift	func	a drifting part (FUN_8c093ed4 with 2 bytes of data) from a template; 0 with no memory
+8C099448	swarm_row_update	func	a row's update (list 3, work 0x4C): ends below y -40; each 48 frames makes a drifting part at its y (the flag flips after 3); its y goes on by its speed
+8C0994DC	swarm_row_create	func	(y, dy, side, n): a row of 8 drifting parts across the field, their flags by n mod 6, and its task (swarm_row_update)
+8C099610	swarm_rows_update	func	the rows' spawner's update (list 3): ends past stage place 6400; waits 31 frames, then each 49 makes a row (swarm_row_create at y 45, speed -0.2) on a side that flips
+8C0996D0	swarm_rows_create	func	(not in Ghidra's list) makes the rows' spawner (task swarm_rows_update, list 3, work 0x48)

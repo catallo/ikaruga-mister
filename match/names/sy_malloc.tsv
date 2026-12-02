@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C11B16C	sy_mall_if	data	the routines in use (SYS_MALLOC_IF *): sygMallocIF, unless syMallocChangeIF gave another
+8C11B170	sy_heap_head	data	the head of the heap's free list (a block with size 0; circular, in address order)
+8C11B190	sy_rover	data	the block the search for a free one starts after (the last allocation's predecessor)
+8C11B194	sy_heap_start	data	the heap's start (32-byte aligned)
+8C11B198	sy_heap_bytes	data	the heap's size in bytes (a multiple of 32)
+8C11B19C	sy_heap_base	data	the heap's start again: realloc's range check

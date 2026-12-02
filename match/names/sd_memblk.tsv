@@ -1,0 +1,16 @@
+# address	name	kind	comment
+8C12E430	sd_state	data	SdState *: the sound library's state (its work area: the memory blocks at +0x4C, their count at +0x54)
+8C05ECE0	sdMemBlkCheck	func	the error for a memory block handle (0 when it is one)
+8C05EDE8	sdMemBlkCreate	func	takes a free memory block handle; its state 0 and default parameters
+8C05F430	sdMemBlkGetStat	func	the handle's state into a word
+8C05FC98	sdMemBlkSetStat	func	sets the handle's state
+8C05FBB8	sdMemBlkSetRealUseAll	func	the real use's buffer, size and callback, then state 0 (not when busy)
+8C05FD80	sdMemBlkSetUserSetAll	func	the user set's buffer, size and callback, then state 0 (not when busy)
+8C05FAE8	sdMemBlkSetPrm	func	the handle's parameters: the real use, then the user set
+8C05FB88	sdMemBlkSetRealUseCallback	func	sets the real use callback and its argument
+8C05FC48	sdMemBlkSetRealUsePtr	func	sets the real use buffer
+8C05FC70	sdMemBlkSetRealUseSz	func	sets the real use size
+8C05FD50	sdMemBlkSetUserSetCallback	func	sets the user set callback and its argument
+8C05FE10	sdMemBlkSetUserSetPtr	func	sets the user set buffer
+8C05FE38	sdMemBlkSetUserSetSz	func	sets the user set size
+8C064510	sdSysErrTrap	func	the library's error trap (outside this file: Sega's)

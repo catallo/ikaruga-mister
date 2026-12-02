@@ -1,0 +1,4 @@
+# address	name	kind	comment   (match/src/ring_wave.c: three rings an object makes)
+8C0CA42C	ring_wave_a	func	a ring at the work's +0x11C spreading from radius 0 (speed fr4; change speed*4/75), sprite 0x18E0000, flags 5
+8C0CA4F4	ring_wave_b	func	a ring at the work's +0x11C shrinking from radius speed (fr4), factor 1.05, flags 7
+8C0CA5B8	ring_wave_c	func	a ring at the work's +0x68 growing from radius 12.5, sprite 0x1850000, flags 1

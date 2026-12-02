@@ -1,0 +1,41 @@
+# address	name	kind	comment   (match/src/sound.c: the game's sounds over Sega's sd2 library)
+8C07D690	snd_set_mono	func	once, if stereo: pan mode mono, master volume 13, every port's effect level -10 (from the game's settings)
+8C07D710	snd_init	func	game_init: clears the ports' states, the memory block, 44 MIDI and 20 one-shot slots, loads SFX_DEFAULT.BIN as bank file 0, opens the 8 MIDI and 20 one-shot ports
+8C07D86C	snd_close	func	stops every sound and closes the 28 ports
+8C07D8C4	snd_bank_free	func	(n): frees bank file n's tables (mode_start: 1 to 3)
+8C07DAB4	snd_port_find	func	static (its callers keep values in the registers it leaves alone). (states, first, last, id, priority, vol): the port for a new sound: a free one; else the lowest priority below the new one's (of equals the longest playing); else the longest playing of the new one's priority; else one playing the same sound; else -1
+8C07DC00	snd_midi_start	func	(pos, id): asks a MIDI port for sound id (bank file << 8 | number), with pan and volume from pos if given; the port or -1
+8C07DD44	snd_midi_play	func	(pos, id): snd_midi_start unless the sound is muted (-1)
+8C07DD68	snd_midi_wait_update	func	task: when one of the sound's ports is free, plays it and ends
+8C07DDC0	snd_midi_wait_set	func	(work, id): the waiting task's sound and its ports
+8C07DE00	snd_midi_speed	func	(port, speed, fade time): sdMidiSeqSetSpeed
+8C07DE1C	snd_midi_stop	func	(port): stops the MIDI port's sound
+8C07DE7C	snd_midi_vol	func	(port, volume, fade time): sdMidiSetVol (-127 over a time fades the music out)
+8C07DE98	snd_midi_move	func	(port, pos): the MIDI port's pan from a position
+8C07DEF8	snd_midi_pause	func	asks every MIDI port that plays or is to play to pause (the game's pause); 0
+8C07DF2C	snd_midi_resume	func	takes the pause back; 0
+8C07DF58	snd_midi_play_wait	func	(wait, id): 0 plays now (the port or -1); 1 makes the task that plays when a port is free (-1)
+8C07DFBC	snd_midi_stop_all	func	every MIDI port free, sdMidiSeqStopAll
+8C07E020	snd_pos_vol	func	(pos, vol): the volume for a position: vol + |pos->x| * 0.4, within -127..127 (vol itself in mono)
+8C07E068	snd_pos_pan	func	(pos): the pan for a position: pos->x * 2 within -127..127 (0 in mono)
+8C07E0A0	snd_shot_start	func	(pos, id): asks a one-shot port for sound id, with pan and volume from pos if given; the port or -1
+8C07E1B0	snd_shot_play	func	(pos, id): snd_shot_start unless the sound is muted (-1)
+8C07E1D4	snd_shot_stop_all	func	every one-shot port free, sdShotStopAll
+8C07E220	snd_shot_move	func	(port, pos): the one-shot port's pan and volume from a position
+8C07E2C8	snd_shot_pause	func	asks every one-shot port that plays or is to play to pause; 0
+8C07E2FC	snd_shot_resume	func	takes the pause back; 0
+8C07E328	snd_shot_stop	func	(port): stops the one-shot port's sound
+8C07E388	snd_shot_fade_update	func	task: counts its frames down, then stops the port and ends
+8C07E3B4	snd_shot_fade	func	(port, frames): fades the one-shot port out (volume -127 over frames * 16) and makes the task that stops it (list 5, level 200)
+8C07E450	snd_stop_all	func	snd_midi_stop_all, snd_shot_stop_all, MIDI port 0's speed back to 0
+8C07E47C	snd_frame	func	game_frame: each port's state: 2 starts the sound (play, volume, pan), 1 follows it (started, ended, paused), 3 waits for the pause to end
+8C07E710	snd_midi_playing	func	(port, id): the port if it holds sound id, else -1
+8C07E754	snd_shot_playing	func	(port, id): the port if it holds sound id, else -1 (nothing returned for a port of 20 or more)
+8C175464	snd_banks	data	SndBank *[4]: the loaded bank files (0 SFX_DEFAULT.BIN, 1 the scene's)
+8C175474	snd_midi	data	{SDMIDI handle; SDS_MIDI_STAT stat}[8]: the MIDI ports
+8C175574	snd_midi_state	data	SndState[8] (14 bytes each): what each MIDI port plays
+8C1755E4	snd_shot	data	{SDSHOT handle; SDS_SHOT_STAT stat}[20]: the one-shot ports
+8C175864	snd_shot_state	data	SndState[20]: what each one-shot port plays
+8C17597C	snd_memblk	data	SDMEMBLK: the memory block handle the banks are sent to the sound memory through
+8C175980	snd_stereo	data	signed byte: not 0, sounds are panned by their position (-1 at snd_init, 0 from snd_set_mono, 1 from 8C07D618)
+8C175984	snd_mute	data	byte: not 0, no sound starts (the attract with the cabinet's attract sound off)

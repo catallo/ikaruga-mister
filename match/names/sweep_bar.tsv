@@ -1,0 +1,2 @@
+8C09D588	sweep_bar_update	func	the sweep bar's update: ends past 1040; else the sweep goes on 8 a frame, the colour brightens past 320, and the strips are set (the left one while the sweep is short of 640)
+8C09D860	sweep_bar_create	func	makes a sweep bar (task sweep_bar_update, draw FUN_8c09d524, work 0x88, list 0) at sweep 0, colour 200, 145, 100

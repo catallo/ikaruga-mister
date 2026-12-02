@@ -1,0 +1,5 @@
+8C055EA4	njDrawLine2DExSetStrip	func	(vtx, ooz, count): the 2D line strip: count - 1 segments (njCalcLine2D)
+8C055EC0	njDrawLineExStart	func	(r, colour, trans): starts a run of sprite-coloured lines; r kept at 8C11EFB8
+8C055F02	njDrawLineExEnd	func	the line run ends (njEndVertex)
+8C056264	njDrawLine3DExSetStrip	func	(vtx, count): the 3D line strip (njCalcPoint3DLine, njCalcLine3D, njCalcLine3DClip)
+8C11EFB8	nj_line_r	data	Float: the line width r (njDrawLineExStart)

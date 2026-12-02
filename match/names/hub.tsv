@@ -1,0 +1,1 @@
+8C0B54B4	hub_make	func	makes a hub of the ring (task 8C0B53C4 / 8C0B533C, list 3, work 0x60) on its owner with its spin and side flag; its angle is the owner's base plus the spin

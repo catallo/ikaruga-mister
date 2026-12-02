@@ -1,0 +1,10 @@
+# address	name	kind	comment
+8C0A5F64	shot_side_reset	func	a ship's side slot (0 or 1): its place and last place copied from the shot place, its speed -6.25 (side 0) or 6.25; the rest zeroed
+8C0A6744	shot_task_start	func	makes the shot task (8C0A602C, 8C0A5748, work 0x15C, list 2) and sets the ships' and the players' flags
+8C0A68D0	hit_marker_update	func	a hit marker's update: ends it when its owner's task has ended
+8C0A6888	hit_marker_draw	func	a hit marker's draw: its matrix; its hit object goes in side 3's list when its value is in view
+8C0A68F0	hit_marker_make	func	makes a hit marker (task 8C0A68D0/8C0A6888, work 0x14, list 3) with its owner and values
+8C174E4C	play_mode	data	the players in play: bits 0 and 1 for each player; 3 when the two scores decide the shot side
+8C174E50	play_players_q	data	set to 3 by shot_task_start
+8C0A6BF8	shot_part_draw	func	a shot part's draw: its matrix at its place and angles, its object drawn with its motion at its frame and id; the result is kept in its first byte
+8C0A6CA4	shot_part_update	func	a shot part's update: a 0x30003 part with its word at +0x30 zero bursts (pieces, a chain, a bullet burst, a sound) and ends; else its step runs, then it is moved by its area and its motion

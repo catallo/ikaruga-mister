@@ -1,0 +1,4 @@
+8C09DBF8	fade_task_update	func	a fade's update: its level up by 0.0025 a frame (set to 1 and the task ended once past 1); the fog's fade set to it (task work 4, list 5)
+8C09DC38	fade_task_start	func	starts a fade: fog_mode 1, the fog's fade 0, and a fade task (fade_task_update, work 4, list 5) made at level 0
+8C09DC70	fog_task_update	func	the fog task's update: the far range set to -10000, then fog_range from the near range and that (not in functions.tsv: a label)
+8C09DCA0	fog_task_start	func	makes the fog task (fog_task_update, no draw, no work, list 5)

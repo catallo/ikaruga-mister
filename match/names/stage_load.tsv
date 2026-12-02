@@ -1,0 +1,12 @@
+8C094498	stage_clear_lists	func	the stage's lists 3-5 ended at level 0x80 (task_list_end), then collide_init
+8C09499C	stage_wipe	func	the stage's opening wipe: wipe_create 0x40000
+8C0949AC	stage_load_bg00	func	(async): stage 1's BG00 bank (4) by name, bank_load_ex
+8C0949C4	stage_load_bg01	func	(async): stage 1's BG01 bank (5)
+8C0949DC	stage_load_obj00	func	(async): stage 1's OBJ00 bank (2)
+8C0949F4	stage_load_obj01	func	(async): stage 1's OBJ01 bank (3)
+8C094A0C	stage_load_bg02	func	(async): stage 1's BG02 bank (6)
+8C094A24	stage_load_bg02b	func	(async): stage 1's BG02B bank (8)
+8C094A3C	stage_load_bg03	func	(async): stage 1's BG03 bank (7)
+8C094A54	stage_load_boss	func	(async): stage 1's boss bank (3)
+8C094A6C	stage_load_all	func	the stage's first banks: BG00 and OBJ01 at once, BG01 in the background
+8C094A94	stage_load_free	func	bank_free 4 (stage 1's BG00)

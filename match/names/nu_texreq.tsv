@@ -1,0 +1,28 @@
+# address	name	kind	comment
+8C13B258	nu_texreq_mode	data	the request's state: 0 idle, 1 start, 2 file open, 3 file read, 4 read wait, 5 file header, 6 memory header, 7 surface, 8 load, 9 load wait for DMA (nuGetLoadTextureReqMode)
+8C13B25C	nu_texreq_index	data	the texture of the list nuLoadTextureReq is at (its loop's index)
+8C13B260	nu_texreq_fd	data	GDFS: the texture file's handle (0 when none)
+8C13B264	nu_texreq_pvrh	data	NJS_PVRHEADERDATA: the texture's header (nTextureType, nWidth, nHeight)
+8C13B26C	nu_texreq_sectors	data	the texture file's size in sectors (gdFsGetFileSctSize)
+8C13B270	nu_texreq_chunk	data	the sectors one read asks for: the texture buffer's, in whole sectors
+8C13B274	nu_texreq_left	data	the file's sectors still to read
+8C13B278	nu_texreq_size	data	the bytes of the texture to load now (the block read, less the header)
+8C13B27C	nu_texreq_p	data	where the texture's data is: in the buffer, or in memory
+8C13B280	nu_texreq_dma_try	data	the DMA checks so far in state 9 (after 10 the load fails)
+8C13B284	nu_texreq_stat_try	data	the read status checks so far in state 4 (after 1000 the read fails)
+8C13B288	nu_texreq_buf	data	Sint8 *: the texture buffer (nuGetTextureBuffer)
+8C13B28C	nu_texreq_bufsize	data	the texture buffer's size in bytes
+8C13B290	nu_texreq_fn	data	the state function called last (the table's entry for the mode)
+8C13B294	nu_texreq_ret	data	what nuLoadTextureReqLN gave last (nuLoadTextureReq's result)
+8C0DAAE0	nu_texreq_more	data	1 while the state loop goes on; 0 gives control back to the caller
+8C0DAAE4	nu_texreq_keep	data	the value that keeps the loop going: 1
+8C0DAAE8	nu_texreq_halt	data	the value that ends the loop: 0
+8C0DAAEC	nu_texreq_mem	data	1 when the texture is in memory (nothing to close), 0 for a file
+8C0DAAF4	nu_texreq_list	data	NJS_TEXLIST *: the list being loaded
+8C0DAAF8	nu_texreq_tex	data	NJS_TEXNAME *: the texture being loaded (its entry in the list)
+8C0DAAFC	nu_texreq_n	data	the texture's number in the list
+8C0DAB00	nu_texreq_mng	data	the texture's manage entry number (njEntryTextureManageNum)
+8C0DAB04	nu_texreq_gi	data	Uint32: the texture's global index (-1 until one is given)
+8C0DAB08	nu_texreq_bank	data	Uint32: the texture's bank
+8C0DAB0C	nu_texreq_offset	data	the bytes of the texture loaded so far
+8C0DAB10	nu_texreq_tab	data	the state functions by mode, 10 pointers (entry 0 is empty: mode 0 is idle)

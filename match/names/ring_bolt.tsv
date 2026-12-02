@@ -1,0 +1,3 @@
+8C0CC7A0	ring_bolt_make	func	(length, top, step, kind, place, angle): a ring bolt made at place with its length, top speed and step, its hit object of team kind, its sprites by its team, its direction the angle
+8C0CC5C4	ring_bolt_update	func	a ring bolt's update: out of view ends it; hit at 0 hp ends it with a puff; hit or the stage's bit 1 ends it with debris; else its state (slows and grows, aims and shrinks, speeds up to top) and its motion
+8C0CC480	ring_bolt_draw	func	a ring bolt's draw: its sprites at its place, the first at its size with a flicker, the second at its spot size; its hit object listed unless in state 0

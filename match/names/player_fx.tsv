@@ -1,0 +1,9 @@
+# address	name	kind	comment
+8C088520	hit_fx_update	func	a hit effect's update (task, list 4, work 0x24): two frames rising, the sprite's next at the second, then the task ends
+8C0884C0	hit_fx_draw	func	a hit effect's draw: its sprite at its place (the camera's depth off z), at the current matrix
+8C088564	hit_fx_create	func	a hit effect (task on list 4, work 0x24) at a place: kind's bit 0 the side; big: the larger one with the blend
+8C0880C0	hit_spark_update	func	a ship's hit sparks' update (task on list 4, work 0x18): sparks while the timer is over 2.5, then the life ends it
+8C08802C	hit_spark_draw	func	a ship's hit sparks' draw: the sprite, its scale the timer's double, its colour's alpha the life
+8C088178	hit_spark_create	func	a ship's hit sparks (task on list 4, work 0x18) at the ship's place, and a burst of 50 sparks
+8C088228	ship_burst	func	the ship's burst when it goes: an effect set-up at its place, then hit_spark_create
+8C0884A8	player_hit_set	func	the two hit values of a ship (+0x78, +0x7C) (player_pair_q's)

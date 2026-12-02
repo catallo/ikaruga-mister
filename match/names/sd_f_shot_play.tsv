@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C063670	sdShotPlay	func	plays one-shot data of a bank on a port at a priority: the host command 0x11 through the queue

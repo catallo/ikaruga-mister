@@ -1,0 +1,11 @@
+8C094AA0	stage1_free_obj01	func	frees bank 3 (OBJ01, the boss's bank too)
+8C094AAC	stage1_load_obj01_bg01	func	stage 1's OBJ01 (bank 3) and BG01 (bank 5) at once
+8C094AC8	stage1_load_obj00_bg02	func	stage 1's OBJ00 (2), BG02 (6) and BG02B (8) in the background
+8C094AF0	stage1_free_bg01	func	frees bank 5 (BG01)
+8C094AFC	stage1_load_bg03	func	stage 1's OBJ00, BG02 and BG02B at once, then BG03 (7) in the background
+8C094B2C	stage1_free_obj00_bg02	func	frees bank 2 (OBJ00) and bank 6 (BG02)
+8C094B44	stage1_load_boss	func	stage 1's BG02B and BG03 at once, then the boss bank (3) in the background
+8C094B6C	stage1_music	func	stage 1's music: sound 0x3a (snd_midi_play, no position)
+8C094B78	stage1_start	func	mode 6, stage 1: its sound bank, the fade, the script (stage1_table), the attract demonstration or the practice flags, the music 0x10F
+8C0E1477	s_SFX_ST01_BIN	data	the sound bank file name "SFX_ST01.BIN" (in the game's string pool at 8C0E142C)
+8C0E0E34	stage1_table	data	stage 1's script (stage_begin_q)

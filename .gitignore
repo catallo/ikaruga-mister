@@ -1,0 +1,19 @@
+# the disc, the keys and everything made from them stay out
+rom/
+roms/
+work/
+build/
+wine/
+flycast/
+ghidra_proj/
+nv/
+snap/
+.venv/
+__pycache__/
+*.pyc
+# builds and trials
+port/build*/
+port/build-mister-hps/
+match/try/
+notes/
+scratch_h/

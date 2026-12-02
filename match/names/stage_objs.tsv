@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/stage_objs.c: the stage objects)
+8C0C509C	stage_objs_a	func	makes stage objects 0x50004 to 0x50006
+8C0C510C	stage_objs_b	func	makes stage objects 0x50007 to 0x50009

@@ -1,0 +1,8 @@
+8C0944C8	aim_is_second_nearer	func	(pos): 1 when the second ship is nearer to pos than the first (squared distance)
+8C094504	aim_nearest_ship	func	(pos): the ship nearer to pos
+8C094524	aim_player_index	func	(pos): the ship's index the mode gives (1 the first, 2 the second), else the nearer
+8C094550	aim_angle	func	(which, pos): the angle (16-bit) from pos to the ship which gives by the mode, atan2f * 10430.381
+8C094630	aim_turn	func	(unused, cur, step, target): target when within step of cur (angle_diff), else cur one step toward it
+8C094674	aim_turn_to	func	(which, pos, cur, step): aim_turn toward aim_angle(which, pos)
+8C0946A8	aim_lerp	func	(out, a, b, ang): out = a and b blended by (cos ang + 1) / 2; returns b's z
+8C094710	aim_beyond	func	(r, pos): 1 when pos is farther than r from the ship aim_player_index gives

@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/burst_piece.c: a burst piece)
+8C0C456C	burst_piece_update	func	a burst piece: swings in, fires bolts, sheds debris; at no hit points bursts, makes a ring and ends

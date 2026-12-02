@@ -1,0 +1,4 @@
+8C091A24	seeker_draw	func	a seeker's draw: its sprite at its place (z 1.0003 or 1.0004 by its colour), a glow, and its hit object in list 4
+8C091B84	seeker_update	func	a seeker's update: ends outside the field; a hit gives power_add, a halo and a fade; follows the ship, turns toward it (rate up then down), speeds by the turn, flies leaving puffs
+8C091FB8	seeker_create	func	makes a seeker (task seeker_update/seeker_draw, work 0xA0, list 4): low and high speeds, speed, colour, turn limit, heading; chases the nearer ship
+8C0920F0	seeker_create_a	func	seeker_create with speeds 0.625 and 0.925 and turn limit 0x400

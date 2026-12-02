@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C090040	obj_flags	func	the flags an object's draw takes: 0x10000 when bit 0 of +2 is clear, 0x4000 when it is lit (its light at its place, 8 and 16 times its scale)
+8C0900F4	obj_model_draw	func	a model drawn with the object's flags (flags, id, object): model_draw
+8C090118	obj_model_draw_motion	func	a model's motion draw at a frame with the object's flags (frame, flags, id, object, motion)
+8C09014C	obj_model_draw_nodes	func	a model drawn by its nodes with the object's flags (flags, id, object, nodes, arg)
+8C090178	obj_model_draw_nodes_motion	func	a model drawn by its nodes at a motion's frame with the object's flags (frame, flags, id, object, nodes, arg, motion)

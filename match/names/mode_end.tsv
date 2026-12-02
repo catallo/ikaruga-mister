@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C0D1760	ending_logo_draw	func	the logo's sprite 0x20200 (flags 0x4000000) at ending_logo_pos; a task's draw takes no work
+8C0D1784	ending_update	func	(w): phase 0 starts (timer 0x834) when no fade runs; phase 1 ends on a press (bits 0x3070F) or the timer, fade out 90 frames; phase 2 makes the records and goes to scene 2 (practice) or 4
+8C0D1A5C	ending_end	func	the records (game lengths of players 0 and 1, the time), then scene 4 (sound muted, DAT_8c175984 set) or 2 when the game came from the practice
+8C115084	ending_logo_pos	data	the logo's SpritePos: 320, 240, 1.0017, scale 0

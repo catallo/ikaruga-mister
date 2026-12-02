@@ -1,0 +1,30 @@
+# address	name	kind	comment   (match/src/nla_jvs.c: the NAOMI library's JVS packets to the I/O board)
+8C072898	nla_jvs_word_at_bafc	func	(): the word DAT_8c13bafc points to (no code in the program calls it: unreferenced)
+8C07309E	nla_set_up_settings	func	(): FUN_8c0711dc(8C13BD80), FUN_8c0711ea(8C13BD94), then a jump to FUN_8c072f60(the system flags' Country, 1): the set-up that reads the board (hardware)
+8C0728DC	nla_jvs_init_hooks	func	(): calls the hook (DAT_8c13bfb0), clears 8C13C8CC, registers LAB_8c071c40 as callback 31, calls the hook
+8C07291A	nlaJAMMAResetRequest	func	(): the 0x17 command with the board's port bytes (DIRC, three outputs) and the fixed 0, FF, 2, F0, D9, 0
+8C072994	nla_jvs_cmd17	func	(p1, p2, len, data *): the 0x17 command with two bytes, a count and up to 12 data bytes; the transmit's answer, -1 if len is out of 0..12
+8C072A4C	nlaJAMMAAcknowledgeRequest	func	(id): the 0x15 command: the main board's ID byte to the I/O board
+8C072A82	nla_jvs_reply_data	func	(): the last reply's data after the sixteen input bytes (+0x15), port 0's record
+8C072A94	nlaJAMMAAcknowledge2	func	(p1, p2, len, data *): the 0x33 command, sent again while busy (-1); the reply's 16 input bytes to nlaInput6149; returns the reply's data (+0x15), -1 if len is out of range
+8C072B70	nlaJAMMAAcknowledge2Double	func	(p1, p2, len, data *): the 0x35 command (no count byte), as nlaJAMMAAcknowledge2; returns the reply's data
+8C072C2A	nla_jvs_cmd13	func	(p1, len, data *): the 0x13 command: the byte, the length and the data, the packet's rest zero
+8C072CB0	nla_jvs_coin_read	func	(p1, p2, len, data *): the 0x21 command (two bytes, count, data); the transmit's answer, -1 if len is out of 0..12
+8C072D5C	nla_jvs_payout_inc	func	(): keeps the reply's 16 input bytes, sends the 0x31 command (the ports and three zeros); returns 1
+8C072DD2	nla_jvs_poll	func	(dst *): the 0x82 poll, again while busy; the hook before each try and twice after; the reply's 28 bytes at +4 and 28 at +0x24 to dst; returns 0
+8C072E80	nla_jvs_id_read	func	(): the port bytes (DIRC 0x77, outputs 0), three 0x31 commands with the hook, the poll; the I/O board's ID string to 8C13C9DC (up to its NUL)
+8C072EF6	nla_jvs_state_out	func	(): the library's 56 words (8C13BECC) to the packet buffer (DAT_8c13baf0 + 8)
+8C072F12	nla_jvs_state_in	func	(): the packet buffer's 56 words back to 8C13BECC
+8C072F2E	nla_thunk_8c0710fc	func	(): a jump to FUN_8c0710fc
+8C0730BA	nla_board_setup	func	(): the board check (8C072854), a jump to FUN_8c0710fc, FUN_8c0711dc(8C13BD80), FUN_8c0711ea(8C13BD94)
+8C0731FC	nla_tail_8c070fba	func	(p): a jump to FUN_8c070fba (what it does: not known here)
+8C073214	nla_tail_8c070f54	func	(): calls FUN_8c070f54, then a jump to FUN_8c070d8c (what they do: not known here)
+8C073222	nla_tail_8c070b62	func	(): a jump to FUN_8c070b62 (not known here)
+8C073228	nla_tail_8c070c08	func	(): a jump to FUN_8c070c08 (not known here)
+8C07322E	nla_tail_8c070fb6	func	(): a jump to FUN_8c070fb6 (not known here)
+8C13BAEB	DAT_8c13baeb	data	Uint8: the board's DIRC (0x77 by default), the first port byte of each packet
+8C13BAD8	DAT_8c13bad8	data	16 bytes: nlaInput6149, the main board's port inputs (copied from each reply)
+8C13BAF0	DAT_8c13baf0	data	Uint8 *: the packet state's buffer (its state at +8)
+8C13BECC	DAT_8c13becc	data	56 words: the library's JVS state
+8C13C9DC	DAT_8c13c9dc	data	128 bytes: the I/O board's ID string
+8C13BFB0	DAT_8c13bfb0	data	function pointer: the hook called while a JVS answer is awaited (0: none)

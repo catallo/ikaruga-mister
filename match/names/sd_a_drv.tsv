@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C05DE1C	sdDrvGetExecCounter	func	the driver's exec counter into a word (0xFFFFFFFF when the driver is not running)
+8C05DE90	sdDrvGetInfo	func	the driver's work pointers and sizes into the library state, read from the AICA RAM
+8C05DBFC	sdDrvCheckExecute	func	checks the first eight words of the driver in the AICA RAM are branches

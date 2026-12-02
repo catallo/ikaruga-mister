@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C0D087C	sprite_digits_draw	func	(flags, pos, text): the digits of text (0-9) as sprites 0x117DD + char at pos (x + 80 + 240, y - 80 + 320), 32 along a character
+8C0D1678	sprite_text_draw	func	(flags, pos, text): capitals and [ as sprites c + 0x1FFBF, digits c + 0x117D0, others nothing; 16 along an I, 24 for the rest

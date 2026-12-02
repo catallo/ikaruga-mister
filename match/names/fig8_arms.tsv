@@ -1,0 +1,2 @@
+8C0CACF4	fig8_arms_step	func	the figure-eight's arms phase: the ring turns its place up to half a turn (aim, the two sines), then a burst of arm bolts every 64 frames (count by the setting, two more a burst), ends with the controller's state
+8C0CB238	fig8_spins	func	two spins a frame at the controller's place (spin_create flags 2, a random angle and turn), its stop byte and matrix

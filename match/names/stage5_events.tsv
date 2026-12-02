@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/stage5_events.c: stage 5 events)
+8C0C5048	stage5_events_start	func	starts stage 5 events from its records

@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0D0914	mode_sel_draw	func	the mode select's draw: credit messages, title, option frames with lit marks (two or three options), the cursor, and in states 2, 3, 7, 8 the seconds counted
+8C114CA8	mode_sel_pos	data	the mode select's places (x, y, z; 12 bytes each, 18): the number, the options (2 and 3), the sprite groups, the title
+8C114D88	s_2d	data	the format "%2d" of the seconds counted

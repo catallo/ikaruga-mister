@@ -1,0 +1,7 @@
+# address	name	kind	comment   (match/src/burst_wave.c)
+8C0C525C	shape_matrix_504	func	saves the matrix at a shape +0x504 (tail-jumps to njGetMatrix)
+8C0C5270	shape_matrix_544	func	saves the matrix at a shape +0x544 (tail-jumps to njGetMatrix)
+8C0C5284	shape_matrix_584	func	saves the matrix at a shape +0x584 (tail-jumps to njGetMatrix)
+8C0C5298	shape_matrix_5c4	func	saves the matrix at a shape +0x5C4 (tail-jumps to njGetMatrix)
+8C0C5930	wave_burst_make	func	a burst at a place: a wave, a bullet, a ring of bullets, sparks
+8C0C5B60	bolt_ring_update	func	a bolt ring task: its place moves, its ring turns and puts eight bolts out

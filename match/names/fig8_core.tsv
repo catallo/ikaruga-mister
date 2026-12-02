@@ -1,0 +1,2 @@
+8C0CBFF0	fig8_core_make	func	the figure-eight core's make, when the controller ends: its task (update FUN_8c0cb290, draw fig8_core_draw, list 3, work 0x168), its hit object (team 0x35), the sound bank SFX_ST05B, and the stage's flag 0x2D
+8C0CAFCC	fig8_core_draw	func	the core's draw: its matrix (the camera's mode 0 view, or its own place and turns in mode 1), its three models, its hit object listed in mode 1, and its glow sprites

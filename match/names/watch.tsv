@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C0905E4	watch_add	func	puts a work in a watch slot (slot & 0xFF; a 0 work is not put)
+8C090618	watch_remove	func	takes the work at an index out of a slot: the later ones move down, the count goes down
+8C0906C8	watch_update	func	the reaper task (list 3): in each of the four slots the works whose task has ended (dying byte set) are taken out
+8C090740	watch_create_q	func	clears the four watch counts and makes the reaper (watch_update, list 3, work 4, level 200)
+8C09092C	watch_count	func	the number of works in a watch slot

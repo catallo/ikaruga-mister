@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/nj_cnk_clip.c: the chunk models' clip test)
+8C0416CC	njCnkModelClip	func	(model): 1 when the model's bounding sphere is off the view (centre through the XMTRX, radius), else 0

@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_td8e.c: the Simple textured D8 environment-mapped strips, not clipped)
+8C04F9C8	njCnkSimpleTextureD8Env	func	(strips, vbuf, flags, out): facing triangles, uv from the normal (scrolled when nj_flags bit 17); else the routine below
+8C04FC04	njCnkSimpleTextureD8EnvPlain	func	(strips, vbuf, flags, out): the same without the uv scroll (Ghidra and the SDK call it _njCnkSimpleTextureD8Env; the tests skip leading underscores)

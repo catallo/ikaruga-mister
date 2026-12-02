@@ -1,0 +1,6 @@
+8C0975D8	orbit_place	func	an orbit's place: on the circle of its radius (12) about its centre at its angle (orbit.c)
+8C097638	orbit_update	func	an orbit's update: follows its parent until the parent is dying, fires each 0x80 frames, then falls; its angle turns (orbit.c)
+8C09780C	orbit_make	func	makes an orbit about a parent (kind, parent, angle; task from FUN_8c09419c; orbit.c)
+8C097816	orbit_make_tail	func	the body orbit_make falls into (reads its third argument from r12; part of orbit_make, not a separate function)
+8C0978C4	orbit_arm_update	func	an arm's update (orbit_arm_make's): swings in, waits, fires wisp shots by rounds (6), then flies off sideways; returns 1 when done (orbit.c)
+8C097B4C	orbit_arm_make	func	makes an arm from a record (place at +0x18): starts at 4x x, y+100, random z, and swings in (orbit.c)

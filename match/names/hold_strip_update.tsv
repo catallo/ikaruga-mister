@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0CE8F0	hold_strip_update	func	the strip's update (task made by hold_strip_make): flies at the core's place, notes its places, sheds a piece on arriving, and makes the ribbon's corners from its history (draw: strip_3d_draw)

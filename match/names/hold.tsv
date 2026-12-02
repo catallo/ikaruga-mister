@@ -1,0 +1,7 @@
+8C0CD488	hold_draw	func	the holding thing's draw of both parts (hold_part_draw, 0 and 1)
+8C0CD628	hold_arrived	func	the holding thing's step of both parts (hold_part_step); 1 when its progress (+0x98) is past 0x7FFF
+8C0CD2CC	hold_part_draw	func	a part's draw, when on: its matrix at its place and angles (the stage path view or the flat view by the camera), the ship's model when in view (state below 3) and its flag 4
+8C0CD4A8	hold_part_step	func	a part's step, when on: below progress 0x8000 its place and angles are the aim_lerp of start and goal (angles by floats), else the goal's
+8C0CD7DC	hold_part_setup	func	a part's set-up, when on: its two flares (flare_create, hold 30 for on 0), its place and angles from the ship, its start the same, its goal by on from the tables; flags0 bit 4 set
+8C11472C	hold_setup_tab	data	float[6]: the set-up goal places by colour (3 floats each)
+8C114744	hold_setup_rot_tab	data	Sint32[6]: the set-up goal angles by colour

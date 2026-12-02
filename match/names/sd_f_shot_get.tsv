@@ -1,0 +1,10 @@
+# address	name	kind	comment
+8C062FE0	sdShotGetCurAdr	func	a one-shot port's current sample address: set to 0 (no read here)
+8C063034	sdShotGetDrctLev	func	a one-shot port's direct level, read from its record in the sound memory
+8C0630BC	sdShotGetErr	func	a one-shot port's error, the halfword in its record in the sound memory
+8C063168	sdShotGetFlg	func	a one-shot port's flags: the byte in its record, with four bits set from the port's handle
+8C063254	sdShotGetFxInLev	func	a one-shot port's FX input level, read from its record in the sound memory
+8C0632DC	sdShotGetPan	func	a one-shot port's pan, read from its record in the sound memory
+8C063364	sdShotGetPitch	func	a one-shot port's pitch, the word in its record less 0x8000
+8C0634D8	sdShotGetTotalSmpFrame	func	a one-shot port's total sample frames, the word in its record
+8C063550	sdShotGetVol	func	a one-shot port's volume, read from its record in the sound memory

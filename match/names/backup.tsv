@@ -1,0 +1,12 @@
+# address	name	kind	comment   (match/src/backup.c: the backed-up data: check, defaults, settings, play records)
+8C07F7DC	backup_check	func	0 if backup.id is "BACKUP.C Ver 1G", else -1
+8C07F814	backup_default_settings	func	the settings' defaults (backup +0x10 to +0x1A; stereo 1)
+8C07F85C	backup_default_ranks	func	the rankings' defaults: 4 x 12 rankings of 20 lines, 100000 down by 1000, name TRE
+8C07FAE0	backup_default_records	func	the play records to 0 (the shortest game to 0xFFFFFFFF)
+8C07FB6C	backup_default	func	game_init: strcpy the id, then the three defaults
+8C07FBA8	backup_stub	func	game_init, after backup_apply: does nothing
+8C07FBAC	backup_apply	func	game_init: backup_default if backup_check fails (returns -1 then); settings to 8C174E18, 8C174E1C, 8C174E10; snd_set_stereo or snd_set_mono
+8C07FC40	backup_add_time	func	adds 8C174DF8 / 60 (seconds played) to backup.time_total once (8C174DFC >= 0, then -1)
+8C07FC98	backup_add_game	func	(player): a game's length (8C174DEC[p] / 60) into the records: count, total, longest, shortest, by minutes; once (8C174DF4[p] >= 0, then -1)
+8C1E4044	backup	data	Backup (0x3C84 bytes): id, settings, rankings, play records
+8C0780E0	__strcpy	func	ALIAS of names_cwrt.tsv's ___strcpy, for the same reason

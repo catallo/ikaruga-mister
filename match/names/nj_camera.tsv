@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_camera.c: Ninja's camera routines, CameraEx)
+8C03CB76	njCameraExLookAt	func	(eye, centre, up): the view matrix looking from eye to centre, post-multiplied into the current matrix
+8C03C908	njRotateZCameraEx	func	(ang): the current matrix rolled about the view's axis (rows 0 and 1 turned), pushed as the new current matrix

@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_strip.c: the Easy chunk model's strips, not clipped)
+8C03F650	njCnkEasyPolygon	func	(strips, vbuf, flags, out): the strips of a plain strip chunk as store-queue vertex blocks; returns the next block
+8C03FE5C	njCnkEasyTexture	func	(scale, strips, vbuf, flags, out): the strips of a textured strip chunk (u, v 16-bit times scale); returns the next block

@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0626D0	sdPstmSetPan	func	the port's pan: each slot's target, moved to over the fade time, sent to the driver (a fade below 0 is PRM_OVER_RANGE)
+8C06283C	sdPstmSetPitch	func	the port's pitch: the same as the pan, with a negative fade refused first
+8C0629A8	sdPstmSetVol	func	the port's volume: the same as the pan

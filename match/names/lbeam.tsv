@@ -1,0 +1,7 @@
+8C092994	lbeam_probe_draw	func	a beam probe's draw: ends when the beam's probe count has run out; while the beam's alpha is 0xFF puts its hit object in side 4's hit list at its place
+8C092A20	lbeam_probe_update	func	a beam probe's update: ends outside the field or with the beam; hit (no hit points): power to the player, the beam told its length; in an area (itself or beside it): the beam told its length; else a step on along the beam
+8C092C98	lbeam_probe_create	func	makes a beam's probe (task 8C092A20/8C092994, work 0x5C, list 4) at the beam's place: a step, the beam, a team
+8C092D24	lbeam_reach	func	(len, player, angle, pos): the beam's length found by walking until the ship's view of the point passes 5.5 from the origin (steps of 2, then 1 halving to 0.01)
+8C092E58	lbeam_reach_none	func	(len, angle, pos): the length as it is (the beam's probe has ended)
+8C092E5C	lbeam_draw	func	a beam's draw: the glow at its start, the guide line, the strip drawn twice (a white overlay with side bit 1), a glow when wide, the glowing or flat end
+8C0935E4	lbeam_update	func	a beam's update: ends with its owner; grows (spins, glow, alpha), holds, fades; makes its probe; the end's pieces and sparks

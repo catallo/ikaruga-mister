@@ -1,0 +1,19 @@
+# address	name	kind	comment   (match/src/nj_cnk_start.c: the chunk models' PVR parameters and run starts)
+8C11EBA0	nj_cnk_blend_override	data	Uint32: the blend word a chunk model takes in place of its blend chunks' (nj_flags bit 15)
+8C0DA4A8	nj_start_tab	data	64 entries (bits, routine): the control word's bits and the run start routine by mode (njStartVertex, njStartVertexIntensity)
+8C0587F4	njSetkmCnkTextureNum	func	(tiny, id): the texture's TSP and texture words from the current list; returns the texture's type
+8C05885C	njSetkmCnkBlendMode	func	(head): the TSP word's blend bits (24-31) from a blend chunk's head, or the override
+8C0588E4	njStartVertexOpaque	func	(): the parameter block as a header in the opaque buffer; returns the next block
+8C05892C	njStartVertexTrans	func	(): the parameter block as a header in the translucent buffer
+8C058972	njStartVertex	func	(mode): the control word's bits by mode, then the mode's start routine
+8C05899C	njStartVertexIntensityOpaque	func	(c): the opaque header and the colour c in the block
+8C058A24	njStartVertexIntensityOpaqueSpec	func	(c, o): the header, then a block of the colour c and the offset colour o
+8C058AA4	njStartVertexIntensityTrans	func	(c): the translucent header and the colour c
+8C058B02	njStartVertexIntensityTransSpec	func	(c, o): the translucent header, then c and o
+8C058BA0	njStartVertexIntensity	func	(mode, c, o): the control word's bits by mode, then the mode's start routine with c and o
+8C058300	njStartVertexNonTexOpaqueIntens	func	(c): a plain opaque run with the colour c: the header (words 0 to 2, word 2 masked) and c's four words; returns the block after
+8C05834C	njStartVertexNonTexTransIntens	func	(c): a plain translucent run (buffer 2) with the colour c; returns the block after
+8C058392	njStartVertexTexOpaqueIntens	func	(c): a textured opaque run with the colour c (header words 0 to 3); returns the block after
+8C058404	njStartVertexTexTransIntens	func	(c): a textured translucent run (buffer 2) with the colour c; returns the block after
+8C05844E	njStartVertexTexOpaqueIntensH	func	(c, s): a textured opaque header, then a second block of c (words 0 to 3) and the specular s (4 to 7); returns the block after
+8C0584BC	njStartVertexTexTransIntensH	func	(c, s): the translucent form of njStartVertexTexOpaqueIntensH (buffer 2)

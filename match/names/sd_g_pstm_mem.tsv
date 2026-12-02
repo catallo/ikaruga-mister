@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C061B0C	sdPstmGetCurAdr	func	a stream slot's current position in the sound memory (the driver's word, scaled by the mode)
+8C061C20	sdPstmIsTransferWaveData	func	whether a slot's next transfer of the on-memory data is due (into a word)
+8C061D5C	sdPstmOnMemServer	func	the on-memory server: the data's transfers into the slots' blocks, the play, the positions (interrupts masked)

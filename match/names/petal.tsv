@@ -1,0 +1,4 @@
+8C0B5570	petal_move	func	a petal's place: polar_point of its radius (negated) at its hub's angle, plus the owner's place
+8C0B5514	petal_draw	func	a petal's draw (task petal_draw, list 1): its model at its radius on its hub's matrix, with the motion at its frame
+8C0B55CC	petal_update	func	a petal's update (list 1, work 0x6C): ends with its hub; bursts when the owner is done; opens its radius, waits, turns; then places its box
+8C0B5794	petal_make	func	makes a petal on a hub (task petal_update, petal_draw, list 1, work 0x6C): radius opens to from; amplitude to; box of the table's four points

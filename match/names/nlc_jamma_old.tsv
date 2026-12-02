@@ -1,0 +1,2 @@
+8C074A50	nlaJAMMAOldRead	func	nlaJAMMAOldRead(node, creditio, coinin): the old JAMMA's ports read (nlaInput6149), node 0's input made from them; the coin and service bits to creditio
+8C13BAD8	nlaInput6149	data	unsigned char[16]: the main board's port inputs (the old JAMMA reply's bytes)

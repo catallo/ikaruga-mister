@@ -1,0 +1,5 @@
+8C0AB034	boss2_near_update	func	the near piece's update: stage event; with its hit points out it bursts (kill_fx) and ends; else its step, its motion and its area probe below 37.5
+8C0AB0FC	boss2_near_make	func	makes a near piece (task boss2_near_update, draw boss2_near_draw, work 0xd4 + extra, list 1) from a spec: part, hit marker, area
+8C0AB1A8	boss2_near_fall	func	the near piece's step: ends when it is below 0 and culled; else its height goes down by its speed
+8C0AB1D4	boss2_near_init	func	sets a made near piece's fall: no sideways speed, down 0.1 a frame, its step boss2_near_fall
+8C0AB200	boss2_near_spawn	func	makes a near piece with no extra room and sets its fall (boss2_near_init)

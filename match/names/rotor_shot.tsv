@@ -1,0 +1,4 @@
+8C0B3B60	rotor_shot_draw	func	a rotor shot's draw: in the rotor's sub-model matrix turned by its angle; its object (mode 0) or its model (0x40001); the hit list (side 3)
+8C0B3BFC	rotor_shot_burst	func	(len, shot, dz): a ring of 8 bullets from the rotor's place, the shot's direction, speed recoil[2] / 100; sound 13
+8C0B3CB0	rotor_shot_update	func	a rotor shot's update: ends with the rotor; mode 0: bursts when its hit points are out, then every few frames fires a lamp and a piece from its two spots; mode 1: counts down on the rotor's sub_count and ends (with one more burst)
+8C0B4088	rotor_shot_make	func	(rotor, side, angle): makes a rotor shot (task rotor_shot_update and rotor_shot_draw, list 3, work 0x68), its object (team 0x35 or 0x36, hp 0x78)

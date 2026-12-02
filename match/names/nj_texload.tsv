@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C05CEF0	njLoadTexturePartManageNum	func	the piece of a texture file (pTexture, offset, size) loaded into manage entry texmng_no's texture memory: 1, or -1 with texerr 1 (no texture system) or 8 (the piece does not fit)

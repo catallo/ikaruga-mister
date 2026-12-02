@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C062E84	sdShotClose	func	the one-shot port closed: its sound stopped, its parameters reset, its module closed, the open count down by one; the interrupts masked meanwhile
+8C062F28	sdShotCloseAll	func	every one-shot port in use closed, the first refusal ending it; the interrupts masked meanwhile

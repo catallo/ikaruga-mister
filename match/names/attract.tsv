@@ -1,0 +1,16 @@
+# address	name	kind	comment
+8C0800D8	credit_frame	func	mode_frame's first step: each player's credit sequence (continue once played: DAT_8c174df4 != -1), nlaGetCreditData into credit_info; a coin in the attract -> g_mode 2 (title); the coin's sound (MIDI 13 coin in, 14 credit); DAT_8c174d7c 1 on a coin frame; returns 0
+8C0801BC	credit_enough	func	(player): nlaCheckCreditEnough with the player's sequence (start, or continue once played)
+8C0801D4	credit_draw	func	game_frame: the credits at the screen's foot: FREE PLAY, or each coin slot's CREDIT(S) (and coins/rate) in credit_text
+8C080370	credit_msg_draw	func	(0, 1 a player's side, 2 the middle): blinking GAME OVER / PLEASE WAIT / INSERT COIN(S) / INSERT MORE COIN(S) / PRESS START (BUTTON) / PRESS START TO SKIP (scene 11), by credit_info's Status and stage_state_q +0x24 +0x27-0x29; counts the GAME OVER frames down
+8C0DDDB0	msg_press_start_button	data	char[]: "PRESS START BUTTON"
+8C0DDDC4	msg_press_start	data	char[]: "PRESS START"
+8C0DDDD0	msg_please_wait	data	char[]: "PLEASE WAIT"
+8C0DDDDC	msg_game_over	data	char[]: "GAME OVER"
+8C0DDDE8	msg_press_start_skip	data	char[]: "PRESS START TO SKIP"
+8C0DDDFC	msg_insert_coin	data	char[]: "INSERT COIN(S)"
+8C0DDE0C	msg_insert_more	data	char[]: "INSERT MORE COIN(S)"
+8C0DDE20	credit_msg_pos	data	SpritePos[3][2]: where credit_msg_draw writes, by its argument (player 1's side, player 2's, the middle); the second of each is 0
+8C0DDE98	credit_msg_pos2	data	SpritePos[2]: credit_msg_draw's places for each coin slot's message (two slots)
+8C1E7CE8	credit_text	data	char[32]: credit_draw's line
+8C1E7D08	credit_msg	data	char *: the message credit_msg_draw chose

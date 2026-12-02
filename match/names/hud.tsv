@@ -1,0 +1,3 @@
+8C085B90	hud_draw	func	a player's HUD (draw): 'name score' or TOTAL, the lives, the power gauge's cells, the chain counter; a player out of the game shows the credit message
+8C08654C	hud_create	func	(player): the HUD's task (work 0x50C, list 5): its places by player, the gauge cells' corners and outlines
+8C0860BC	hud_update	func	the HUD's update: the gauge cells' corners and colours from the power, the chain counter's state and slide

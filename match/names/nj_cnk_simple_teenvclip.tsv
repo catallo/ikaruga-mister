@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_teenvclip.c: the Simple environment-mapped texture strips with the near clip)
+8C0527BC	njCnkSimpleTextureEnvClip	func	(ambient, strips, vbuf, flags, out): the strips of an environment texture chunk with the near clip; with the uv scroll on, scrolled coordinates
+8C052AD8	njCnkSimpleTextureEnvClipNoScroll	func	(ambient, strips, vbuf, flags, out): the same without the uv scroll (the game's name: _njCnkSimpleTextureEnvClip)

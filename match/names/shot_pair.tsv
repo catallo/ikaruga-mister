@@ -1,0 +1,7 @@
+8C0AE520	shot_pair_draw	func	a shot pair's draw: its model (kind 1-4) at (0, height + 20, -dist), turned a quarter about X
+8C0AE5BC	shot_pair_step	func	a shot pair's step: its heights go up by DAT_8c200df4 and both shots are probed by the areas; below -80 it ends
+8C0AE61C	shot_pair_spawn	func	(update, src): makes a shot pair (draw shot_pair_draw, 0x4C bytes, list 1) from the record src; its two boxes
+8C0AE6A8	shot_pair_make	func	(src): a shot pair stepped by shot_pair_step (shot_pair_spawn)
+8C0AE6BC	shot_pair_limit_step	func	a shot pair's step while the stage is on: past stage position 420 it ends, else shot_pair_step
+8C0AE6F4	shot_pair_limit_make	func	(src): a shot pair stepped by shot_pair_limit_step (shot_pair_spawn)
+8C0AE708	shot_pair_fire	func	(kind, vec, a, b): builds the record from the place vec and makes a shot pair (shot_pair_make)

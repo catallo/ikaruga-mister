@@ -1,0 +1,5 @@
+8C09DCD0	dust_puff_draw	func	a puff's draw: its sprite at its place (the camera's roll, its distance), the colour glow from its kind byte (draw_color_b)
+8C09DD6C	dust_puff_update	func	a puff's update: ends once below -100; else turns by its spin and falls by its speed (task work 0x2C, list 2)
+8C09DDA8	dust_puff_create	func	makes a puff (dust_puff_update, dust_puff_draw, work 0x2C, list 2): place, fall, scale, nearer distance, kind, sprite, angle (rand16), spin
+8C09DE9C	puff_seq_update	func	the puff sequence's update: makes puffs by its timer in four states; state 2 plays sound 0x100 and lights the light; state 3 ends at timer 0x740
+8C09E028	puff_seq_start	func	makes the puff sequence (puff_seq_update, no draw, work 4, list 2) at state 0, timer 0

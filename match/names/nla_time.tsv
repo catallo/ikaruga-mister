@@ -1,0 +1,4 @@
+# address	name	kind	comment   (match/src/nla_time.c: the NAOMI library's total time)
+8C0734CE	nlaUpdateTotalTime	func	(): the total time into the record at nla_time_ptr: the timer's count less nla_time_origin, plus the time kept (record[1])
+8C13BAFC	nla_time_ptr	data	Uint32 *: the total time record (record[0] the total, record[1] the time kept before)
+8C13CA5C	nla_time_origin	data	Uint32: the timer's count when the time started

@@ -1,0 +1,11 @@
+# address	name	kind	comment
+8C04D730	tm_loop	func	the test program's main routine: the libraries started, the test menu, the frame loop until a quit flag, the libraries closed
+8C0BA398	tm_ready	data	1 at start; the frame loop runs while tm_quit is 0 or this is 0 (nothing else in this routine sets it)
+8C0BA39C	tm_quit	data	cleared before the frame loop; set to 1 by the page routine's nonzero return, the pad 0's reset or the tray open
+8C0BA3A0	tm_peripheral	data	the peripheral of port 0 (pdGetPeripheral)
+8C0BA3A4	tm_texbuf	data	0x80000 bytes for nuInitTextureBuffer, freed at the end
+8C0BA3A8	tm_texsys	data	0x2800 bytes for njInitTextureEx (its NJS_TEXSYSTEM), freed at the end
+8C0BA3AC	tm_texmng	data	0x1800 bytes for njInitTextureEx (its NJS_TEXMANAGE), freed at the end
+8C0BA3B0	tm_vertexbuf	data	0x40000 bytes (0x1000 vertices) for njInit3D, freed at the end
+8C0BA3B4	tm_matrixbuf	data	0x800 bytes (32 matrices) for njInitMatrix, freed at the end
+8C0BA3B8	tm_vbinfo	data	the NJS_VERTEXBUFFER_INFO of njCalcVertexBufferSize and njInitVertexBufferEx; its first word is the vertex buffer, freed at the end

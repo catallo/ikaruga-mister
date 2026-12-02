@@ -1,0 +1,4 @@
+8C073D90	nlaJAMMARead	func	nlaJAMMARead(node, servsw, coinin): one board's command (its added commands) sent and its acknowledge read: the coins and the service switch; the NAOMI's version
+8C073E04	nlaJAMMAMakeDoubleCommand	func	nlaJAMMAMakeDoubleCommand(node1, node2): the two boards' added commands put together in one request (nlaJAMMADoubleCommand); its length
+8C073EBC	nlaJAMMAReadDouble	func	nlaJAMMAReadDouble(node1, servsw1, coinin1, node2, servsw2, coinin2): the two boards read in one request, each one's coins and service switch
+8C14B58C	nlaJAMMADoubleCommand	data	char[16]: the request for two boards (nlaJAMMAMakeDoubleCommand)

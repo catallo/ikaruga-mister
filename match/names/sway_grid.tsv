@@ -1,0 +1,3 @@
+8C0AEEEC	sway_place	func	a sway part's place: its ellipse about the centre, radii scaled by 1.25 + 0.5 sin(phase); velocity = its last move
+8C0AEF80	sway_step	func	a sway part's step: its centre rises, its phase turns; past the gate its z lifts down to 0 by sin; ends once culled
+8C0AF05C	sway_grid_make	func	(spec): a 3 by 3 grid of sway parts (part_b_make, extra 0x24), offsets -5, 0, 5; phase 0xC000

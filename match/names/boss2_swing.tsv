@@ -1,0 +1,3 @@
+8C0AAACC	boss2_swing_update	func	a swinging piece's update: swings across on its circle and falls; its velocity is its move and it turns about Y; ends below -37.5 once not drawn
+8C0AABC4	boss2_swing_init	func	sets a swinging piece up from the spec: no velocity, its update, its track (centre, radius, fall, angle, spin) and its place
+8C0AAC5C	boss2_swing_make	func	makes a swinging piece (part_a_make with 0x18 track bytes) from the spec and sets it up (boss2_swing_init)

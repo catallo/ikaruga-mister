@@ -1,0 +1,3 @@
+8C0C92C4	slot_seq_update	func	a slot's sequence's update: sixteen frames with sprite 0x10903 (scale 1.6 shrinking), then a ribbon of its place (ribbon_make, a sound for slot 0), then the sprite fades and it ends
+8C0C919C	slot_seq_draw	func	a slot sequence's draw: its sprite at its place (scale, angle, id), with a second swelling sprite for id 0x10903
+8C0C93E8	slot_seq_make	func	makes a slot sequence (task 0x1C, list 4): its object, slot number, mode and step

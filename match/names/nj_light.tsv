@@ -1,0 +1,24 @@
+# address	name	kind	comment   (match/src/nj_light.c: Ninja's chunk-model lights: the single lights, the multi-light sets, njCalcScreen)
+8C04173C	njCnkSetEasyLight	func	(x, y, z): the Easy single light's direction or position
+8C04174A	njCnkSetEasyLightIntensity	func	(inten, ambient): the intensity, stored negated, and the ambient
+8C041758	njCnkSetEasyLightColor	func	(r, g, b): the Easy single light's colour (_nj_lcolor_easy)
+8C0423F8	njCnkSetSimpleLight	func	(x, y, z): the Simple single light's direction or position
+8C042406	njCnkSetSimpleLightIntensity	func	(inten, ambient): the intensity, stored negated, and the ambient
+8C03D954	njCnkSetEasyMultiLight	func	(num): the Easy set's flags become the preset of num lights (0 to 6)
+8C03D976	njCnkSetEasyMultiLightSwitch	func	(light, flag): light 1 to 6 (0: all) on (flag not 0) or off, its on bit
+8C03D9AE	njCnkSetEasyMultiAmbient	func	(ar, ag, ab): the Easy set's ambient
+8C03D9BC	njCnkSetEasyMultiLightColor	func	(light, lr, lg, lb): light's colour in the Easy set
+8C03D9D4	njCnkSetEasyMultiLightVectorEx	func	(light, vx, vy, vz): light's direction, its point bit cleared
+8C03DA56	njCnkSetEasyMultiLightMatrices	func	(): the Easy set's lights up to the last on, into view space (njCalcPoint or njCalcVector)
+8C043D1C	njCnkSetSimpleMultiLight	func	(num): the Simple set's flags become the preset of num lights (0 to 6)
+8C043D3E	njCnkSetSimpleMultiLightSwitch	func	(light, flag): light 1 to 6 (0: all) on or off, its on bit
+8C043D76	njCnkSetSimpleMultiAmbient	func	(ar, ag, ab): the Simple set's ambient
+8C043D84	njCnkSetSimpleMultiLightColor	func	(light, lr, lg, lb): light's colour in the Simple set
+8C043D9C	njCnkSetSimpleMultiLightVectorEx	func	(light, vx, vy, vz): light's direction, its point bit cleared
+8C043E1E	njCnkSetSimpleMultiLightMatrices	func	(): the Simple set's lights up to the last on, into view space
+8C11EFBC	nj_cnk_easy_light	data	NJ_CNK_LIGHT: x, y, z (the direction or position), minus the intensity, the ambient
+8C11EFE0	nj_cnk_simple_light	data	NJ_CNK_LIGHT: as nj_cnk_easy_light, for the Simple model
+8C0D77A0	nj_mlight_preset_a	data	7 words: the Easy set's flags for n lights (n = 0 to 6), njCnkSetEasyMultiLight
+8C0D77BC	nj_mlight_bit_a	data	7 words: the on bit of light n (n = 1 to 6); entry 0 the six lights' bits (njCnkSetEasyMultiLightSwitch)
+8C0D77F8	nj_mlight_preset_b	data	7 words: as nj_mlight_preset_a, for the Simple set
+8C0D7814	nj_mlight_bit_b	data	7 words: as nj_mlight_bit_a, for the Simple set

@@ -1,0 +1,34 @@
+# routine	the game's against ours, run (tools/difftest.py)
+tm_assign_page	same on 25 calls
+tm_backup_clear_counts	same on 25 calls
+tm_backup_default_settings	same on 25 calls
+tm_backup_init	same on 25 calls
+tm_backup_init_table	same on 25 calls
+tm_backup_probe	same on 25 calls (calls noted, not run)
+tm_backup_wait	same on 25 calls (calls noted, not run)
+tm_bookkeeping	same on 25 calls
+tm_call_then_zero	same on 25 calls
+tm_clear_page	same on 25 calls
+tm_dirs_angle	same on 25 calls
+tm_dirs_angle_plus90	same on 25 calls
+tm_exit	same on 25 calls (calls noted, not run)
+tm_fonts_load	same on 25 calls (calls noted, not run)
+tm_game_test_menu	same on 25 calls
+tm_init	same on 25 calls (calls noted, not run)
+tm_input_test	same on 25 calls
+tm_input_update	same on 25 calls
+tm_irq_mask	same on 25 calls
+tm_loop	same on 25 calls (calls noted, not run); 2 of 383 instructions never run (8C04D86A, 8C04D86C), accepted: the way out when the sixth allocation (the 0x80000 texture buffer) gives nothing (8C04D86A, 8C04D86C): the harness's syMalloc can fail only one of a run's first five allocations (tools/difftest.py), and the five before it take the same way out and are run
+tm_menu_init	same on 25 calls (calls noted, not run); 29 of 161 instructions never run (8C04EF70, 8C04EF72, 8C04EF74, 8C04EF76 ...), accepted: the backup check fails (FUN_8c048adc returns -1) into the game's own infinite loop (8C04EFA6, a branch to itself) after the two messages: the test cannot run that loop to its end, so the path (8C04EF70 to 8C04EFA8) is not run
+tm_pad_bits	same on 25 calls
+tm_page_call	same on 25 calls (calls noted, not run)
+tm_page_load	same on 25 calls
+tm_snd_finish	same on 25 calls (calls noted, not run)
+tm_snd_init	same on 25 calls (calls noted, not run)
+tm_static_fini	same on 25 calls (calls noted, not run); 10 of 27 instructions never run (8C04D6F8, 8C04D6FA, 8C04D6FC, 8C04D6FE ...), accepted: the destructors' table is empty: its start and its end are the one address 8C052760, so the call in the loop never runs
+tm_static_init	same on 25 calls (calls noted, not run); 10 of 27 instructions never run (8C04D6B4, 8C04D6B6, 8C04D6B8, 8C04D6BA ...), accepted: the static initialisers' table is empty: its start and its end are the one address 8C052760, so the call in the loop never runs
+tm_text_draw	same on 25 calls; 6 of 337 instructions never run (8C04F3BC, 8C04F3BE, 8C04F3C0, 8C04F3D4 ...), accepted: the two fix-ups that add 2**32 to a negative float (8C04F3B8 to 8C04F3BE, 8C04F3D4 to 8C04F3D8) never run: the values converted are (c - 32) & 15 and (c - 32) >> 4 (logical), never negative
+tm_text_printf	same on 25 calls; 6 of 64 instructions never run (8C04F5AE, 8C04F5B0, 8C04F5B2, 8C04F5B4 ...), accepted: the stack pointer is always 4-aligned (the game pushes and reserves words only), so the va_list adjustment at 8C04F5AE never runs
+tm_time_dhms	same on 25 calls
+tm_time_hms	same on 25 calls
+tm_time_ms	same on 25 calls

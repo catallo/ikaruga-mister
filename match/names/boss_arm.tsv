@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C0BD010	boss_arms_update	func	the big boss's arms (task list 1, work: the boss): ends with the boss flag +0x3F0 clear; else each of the three arms on a circle of 5.5 round 8C200DFC, its area turned by the boss angle and added
+8C0BD160	boss_arms_make	func	makes the arms task for a boss (list 1, work 4 bytes holding the boss)
+8C0BD188	boss_arm_make	func	makes an arm of the big boss: its four pieces (obj_make, team 0x35 or 0x36, hp 0x50, power 1; kind 0x82), its count and angles 0
+8C0BD21C	boss_arm_draw	func	draws an arm of the big boss: count + 1 pieces (up to 3) with their models turned about X; the pieces left are hit-listed while the boss lives

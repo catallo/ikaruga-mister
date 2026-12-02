@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C084EE4	name_back	func	(work): BS: the cursor steps back, its letter is taken and the controls show (blink)
+8C084F2C	name_next	func	(work): the letter under the cursor is taken; on the controls row the name is entered (rank_enter)
+8C084F8C	name_finish	func	(work): the rest of the name is spaces and it is taken

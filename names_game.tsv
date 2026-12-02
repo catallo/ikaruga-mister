@@ -1,0 +1,154 @@
+# address	name	kind	comment
+# Ikaruga (NAOMI, GDL-0010) game names, worked out from the code. Kinds: func, data. Names are ours unless a
+# comment says where they came from; a name ending in _q is a guess not yet confirmed.
+8C021000	start	func	entry point (NAOMI header 0x420): sets up the cache and calls START_SYS (strt1)
+8C078374	main	func	called by START_SYS: Ninja2, buffers, gdFs, Manatee driver, then the frame loop
+8C07867C	snd_load_driver	func	loads MANATEE.DRV from the disc into the AICA (sdMemBlk)
+8C0786F0	snd_finish	func	stops and closes every sound and the driver's memory blocks
+8C078CA0	game_init	func	clears the game's globals, sets mode 1
+8C0789C0	sw_edges_q	func	edges of the test and service switches (bits 0x10, 0x20 of 8C13BADD) each frame
+8C0791A8	mode_frame	func	each frame: g_mode 0 runs the tasks (game_frame); any other starts that scene (mode_start with its handler); counts g_frame
+8C078E5C	mode_start	func	starts a scene: waits for loading, resets the task lists, the sounds and the screen, then g_mode = handler() (0: keep running the tasks)
+8C080904	mode01_boot	func	mode 1: boot, checks the backup (COMDAT, WARNDAT; "Can't use Backup!")
+8C082450	mode02_title	func	mode 2: the title (TITLE)
+8C0D0600	mode03_handler	func	mode 3: a short scene (at run time it went back to mode 2, the title, within 5 seconds)
+8C0D3CFC	mode04_handler	func	mode 4
+8C0D1580	mode05_modesel	func	mode 5: mode select (SFX_MDSEL.BIN)
+8C094B78	stage1_start	func	mode 6: stage 1 (SFX_ST01.BIN, stage table 8C0E0E34)
+8C0A1824	stage2_start	func	mode 7: stage 2 (SFX_ST02.BIN, stage table 8C0E7BB8)
+8C0AC6A0	stage3_start	func	mode 8: stage 3 (SFX_ST03.BIN, stage table 8C0EE46C)
+8C0B8084	stage4_start	func	mode 9: stage 4 (SFX_ST04.BIN, stage table 8C0F3F68)
+8C0C25A4	stage5_start	func	mode 10: stage 5 (SFX_ST05.BIN, stage table 8C0F762C)
+8C0D4480	mode11_handler	func	mode 11: loads SFX_ST03.BIN, stage table 8C115BA4 (which part of the game is not known yet)
+8C0D1C94	mode12_handler	func	mode 12
+8C174E28	g_mode	data	the scene to start next (mode_frame's switch), 0 while one runs; game_init sets 1
+8C174E00	g_frame	data	frames run, counted by mode_frame
+8C083988	stage_begin_q	func	every stage's start calls it with the stage's table
+8C07D8F0	sfx_bank_load_q	func	loads a sound-effect bank file (SFX_ST01.BIN ...)
+8C0E0E34	stage1_table	data	given to stage_begin_q by stage1_start
+8C0E7BB8	stage2_table	data	given to stage_begin_q by stage2_start
+8C0EE46C	stage3_table	data	given to stage_begin_q by stage3_start
+8C0F3F68	stage4_table	data	given to stage_begin_q by stage4_start
+8C0F762C	stage5_table	data	given to stage_begin_q by stage5_start
+8C115BA4	mode11_table	data	given to stage_begin_q by mode11_handler
+8C079014	game_frame	func	one frame of the tasks: lists 0-5 updated (only list 6 when paused, 8C174E3C), njStartDraw, lists 0-5 (0-6) drawn, njRender
+8C079314	task_create	func	(update, draw, work size, list): header of 0x18 bytes before the work, appended to the list; returns the work
+8C079384	task_update_list	func	runs the update routine of each task of a list
+8C0793E0	task_draw_list	func	runs the draw routine of each task of a list
+8C174E58	task_lists	data	7 lists, each {first task, last task} (8 bytes)
+8C174E3C	g_paused_q	data	1: only task list 6 is updated (the pause menu?), all are drawn
+8C174E24	g_mode_prev	data	the scene that started before this one (mode_start keeps it)
+8C0DE8EC	snd_names_sys	data	82 pointers to the names of a sound bank's sounds (sound_names.tsv)
+8C0DEA48	snd_names_mdsel	data	8 pointers to the names of a sound bank's sounds (sound_names.tsv)
+8C0DEA7C	snd_names_st1	data	29 pointers to the names of a sound bank's sounds (sound_names.tsv)
+8C0DEB04	snd_names_st2	data	41 pointers to the names of a sound bank's sounds (sound_names.tsv)
+8C0DEBBC	snd_names_st3	data	21 pointers to the names of a sound bank's sounds (sound_names.tsv)
+8C0DEC24	snd_names_st4	data	26 pointers to the names of a sound bank's sounds (sound_names.tsv)
+8C0DECA0	snd_names_st5	data	12 pointers to the names of a sound bank's sounds (sound_names.tsv)
+8C0DECE4	snd_names_st5b	data	13 pointers to the names of a sound bank's sounds (sound_names.tsv)
+8C082E4C	script_op00	func	stage script op 0x00: stop (tools/scriptdis.py)
+8C082E50	script_op01	func	stage script op 0x01: begin (loads a path: path_open_q) (tools/scriptdis.py)
+8C082E7C	script_op02	func	stage script op 0x02: count +0x26 (tools/scriptdis.py)
+8C082E94	script_op03	func	stage script op 0x03: count +0x16 unless +0x26 (tools/scriptdis.py)
+8C082EBC	script_op04	func	stage script op 0x04: wait for a flag (tools/scriptdis.py)
+8C082EDC	script_op05	func	stage script op 0x05: wait until the stage position (stage_pos) reaches n * 0.0001 (tools/scriptdis.py)
+8C082F08	script_op06	func	stage script op 0x06: count +0x15 (tools/scriptdis.py)
+8C082F28	script_op07	func	stage script op 0x07: end of the stage: g_mode = stage_next_mode (in the demo: 2) (tools/scriptdis.py)
+8C082F90	script_op08	func	stage script op 0x08: call (tools/scriptdis.py)
+8C082FA4	script_op09	func	stage script op 0x09: call, 1 argument (tools/scriptdis.py)
+8C082FB8	script_op0a	func	stage script op 0x0a: call, 2 arguments (tools/scriptdis.py)
+8C082FCC	script_op0b	func	stage script op 0x0b: call, 3 arguments (tools/scriptdis.py)
+8C082FE4	script_op0c	func	stage script op 0x0c: call, 4 arguments (tools/scriptdis.py)
+8C082FFC	script_op0d	func	stage script op 0x0d: at P: call (tools/scriptdis.py)
+8C083038	script_op0e	func	stage script op 0x0e: at P: call 1 (tools/scriptdis.py)
+8C083074	script_op0f	func	stage script op 0x0f: at P: call 2 (tools/scriptdis.py)
+8C0830B0	script_op10	func	stage script op 0x10: at P: call 3 (tools/scriptdis.py)
+8C0830EC	script_op11	func	stage script op 0x11: at P: call 4 (tools/scriptdis.py)
+8C083128	script_op12	func	stage script op 0x12: *(float *)a = n * 0.0001 (tools/scriptdis.py)
+8C083144	script_op13	func	stage script op 0x13: at P: op 0x12 (tools/scriptdis.py)
+8C083180	script_op14	func	stage script op 0x14: call14 (flag, 3 values; wait while 0) (tools/scriptdis.py)
+8C0831C4	script_op15	func	stage script op 0x15: at P: call14 (tools/scriptdis.py)
+8C083200	script_op16	func	stage script op 0x16: set (tools/scriptdis.py)
+8C08320C	script_op17	func	stage script op 0x17: at P: set (tools/scriptdis.py)
+8C083248	script_op18	func	stage script op 0x18: call18 (flag, 3 values; wait while 0) (tools/scriptdis.py)
+8C083280	script_op19	func	stage script op 0x19: at P: call18 (tools/scriptdis.py)
+8C083348	script_op1a	func	stage script op 0x1a: op1a (calls 8C0832F0) (tools/scriptdis.py)
+8C08337C	script_run	func	runs a stage script: script_ops[*pc](ctx) until one returns 0; steps pc by the words returned
+8C0E0010	script_ops	data	the 27 handlers of the stage script's ops
+8C1E7D24	stage_state_q	data	the stage script's state: counters +0x15 +0x16, flags from +0x26, +0x40 the position (stage_pos)
+8C083730	stage_task_update	func	the stage task's update (stage_begin_q makes it)
+8C079B34	path_open	func	loads a path (a script's begin op; enemies' motions)
+8C079E80	path_eval	func	position on a path at a time
+8C080880	boot_wait_create	func	the boot scene's task: waits 18000 frames (5 minutes) or for Start, then g_mode 2 (a player in state 2) or 3
+8C080830	boot_wait_update	func	the boot wait's update: counts down its work+4; Start (pad +0x10 bit 3) or 0 ends it
+8C080790	boot_wait_draw	func	the boot wait's draw
+8C080688	attract_input_q	func	game_frame's first check: in attract (g_attract_q), Start of a player in state 2 -> g_mode 2, a game button (pad +0x10 & 7) -> g_mode 4; returns 1 to skip the frame's tasks
+8C174E48	g_attract_q	data	1 while the attract (demo) runs; set by the boot wait
+8C174D70	pad1_q	data	pointer to player 1's pad state (+0x10: buttons, bit 3 Start, bits 0-2 the game's buttons); allocated in game_init
+8C174D74	pad2_q	data	player 2's
+8C174D8C	p1_state_q	data	player 1's state (2: may start, with credit?)
+8C174D9C	p2_state_q	data	player 2's
+8C1E7D64	stage_pos	data	the stage's position (float): the scripts' "at P" ops wait for it (P * 0.0001); set to 0 by each script
+8C1E7D38	stage_next_mode	data	the scene after this stage (each stageN_start sets it; script op 0x07 goes there)
+8C088294	player_create_q	func	stage_begin_q calls it for players 0 and 1; makes the ship task 8C087A38/8C086F60 (work 0x134, list 2; byte +2 the player); 2 at run time in stage 1
+8C087A38	player_update_q	func	update of player_create_q's task (list 2)
+8C086F60	player_draw_q	func	draw of player_create_q's task
+8C09EE18	obj_8c09ee18_update_q	func	list 0, work 0x14, up to 100 at once in stage 1 at run time (bullets or effects?); made by 8C09EE44
+8C0910FC	obj_8c0910fc_update_q	func	list 4, work 0x74, up to 75 at once in stage 1 (bullets?); made by 8C09120C
+8C08D6CC	obj_8c08d6cc_update_q	func	list 4, work 0x40, up to 49 at once in stage 1; made by 8C08D804
+8C09555C	obj_8c09555c_update_q	func	list 0, work 0x28, up to 42 at once in stage 1; made by 8C0956B4
+8C08A138	stage_cam_create_q	func	stage_begin_q calls it with 8C1E7E78; its task (8C08B23C, list 1) runs all stage long: the camera?
+8C08FEC8	stage_hud_create_q	func	stage_begin_q calls it; task 8C08FD34/8C08FC9C, work 200, list 5, all stage long (the HUD?)
+8C0870A8	player_input_q	func	the player's pad (pad1_q[work+2]: +8, +0xC, +0x10) to a direction byte (bits 0x10-0x80 in); turned when 8C1E7D30[player] is set (CONFIG's ROTATE?); called by player_update_q, which confirms that task is the ship
+8C1E7D30	player_rotate_q	data	per player: 1 turns the stick's directions (player_input_q)
+8C079474	task_end	func	marks the task's work as finished (header +1 = 1: ((Task *)work - 1)->dead); task_update_list frees it
+8C079524	rand_seed_set	func	rand_seed = arg (game_init: 0xA6B99CD)
+8C079530	rand16	func	rand_seed = ((s*4+2) * (s*4+3)) >> 2; returns the low 16 bits
+8C07954C	rand_f	func	(float)(unsigned long)rand16() * (2.0f / 65535.0f) - 1.0f: -1 to 1 (matched: match/src/rand.c)
+8C174E90	rand_seed	data	rand16's state
+8C0788F4	pad_read	func	player P's JVS switch bytes (jvs_switches_q + P*0x10) to the game's pad bits: pad +8 held, +0xC not held, +0x10 pressed, +0x14 released; Start 8, b3 1, b2 2, b1 4, up 0x10, down 0x20, left 0x40, right 0x80. Returns the service switch. tools/fc_play.py feeds inputs through its pool word, 8C0789B8
+8C14B8A0	jvs_switches_q	data	the JVS switch bytes of each player, 0x10 apart (byte 0: start 0x80, service 0x40, up 0x20, down 0x10, left 8, right 4, b1 2, b2 1; byte 1: b3 0x80)
+8C088A08	shot_create_q	func	the player's shot (task 8C088874/8C088664, work 0x64, list 2); only player code calls it (8C08742C). About 12 alive while fire is held (fc_play, stage 1)
+8C088874	shot_update_q	func	the player's shot's update
+8C088664	shot_draw_q	func	the player's shot's draw (it also starts 8C088564's effect, list 4)
+8C08C0BC	spark_create	func	a spark particle (task 8C08C040/8C08BFC0, work 0x2C, list 4)
+8C08C040	spark_update	func	position += velocity, velocity *= 0.95, fades by +0x28 a frame, task_end when gone
+8C08BFC0	spark_draw	func	the spark's draw
+8C08C168	sparks_burst_q	func	N sparks (last argument) in random directions, from many enemies' code: explosions
+8C0792EC	task_lists_init	func	empties the 7 task lists (game_init)
+8C079414	task_remove	func	(list, task): calls the task's end routine, unlinks and frees it; returns the task after it
+8C07947C	task_list_end	func	(list, level): marks every task of the list whose level is <= level as finished (dying = 1)
+8C0794B0	task_list_free	func	(list, level): removes at once every task whose level is <= level (mode_start: all 7 lists, 0xFF)
+8C0794F4	task_list_end_update	func	(list, update routine): marks the tasks with that update routine as finished
+8C077FC0	atan2f	func	the C library's atan2f (calls _in_atan2s, sets errno on inf/nan)
+8C079584	vec_to_angles	func	(vector, &ax, &ay): ay = atan2(-x, -z), ax = atan2(y, sqrt(x*x + z*z)), as Ninja angles
+8C0795F4	points_to_angles	func	(from, to, &ax, &ay): vec_to_angles of to - from
+8C079640	point_to_field	func	(point, out): the point's screen position in the playfield's units: ((sy-240)*30/240, (sx-320)*40/320); the screen is on its side
+8C079694	calc_point_rot	func	njCalcPointEx, then (x, y) = (-y, x): a quarter turn
+8C0796B8	translation_rot	func	njGetTranslation(0, p), then the quarter turn
+8C0796E0	polar_point	func	(float length, angle, out): (0, length, 0) rotated about Z by the angle, through the current matrix
+8C079738	screen_out	func	1 if a screen position is outside -320..960 by -240..800
+8C07977C	calc_screen	func	(point, out 2D): njCalcPointEx, njCalcScreen; returns screen_out
+8C0797B0	translation_screen	func	(out 2D): the current matrix's translation on the screen; returns screen_out
+8C0797E8	spline_steps	func	(n, t): allocates and returns h[i] = t[i+1] - t[i]
+8C079888	spline_slopes	func	(n, h, y, y's byte step, d, d's byte step): d[i] = (y[i+1] - y[i]) / h[i], and 0 after the last
+8C079900	spline_solve	func	(n, t, h, y, ystep, m, mstep): the natural cubic spline's second derivatives (Okumura's maketable); -1 without memory
+8C079B10	path_free	func	frees a path (its distances, its coefficients, itself)
+8C07A2E4	screen_init	func	the fade cleared, the four palettes (pal_0-3.pvp) loaded, the directory SYSDAT, the end-of-render callback, view_reset
+8C07A3BC	view_reset	func	njClipZ(-2, -65536), fog off
+8C07A3FC	fade_set	func	(a, r, g, b): the fade's colour at once, all four corners
+8C07A424	fade_draw	func	draws the fade's quad over the screen if its alpha is not 0 (game_frame, before njRender)
+8C07A474	color_split	func	(c0, c1, c2, c3, out[4][4]): four colours into their a, r, g, b
+8C07A504	color_lerp	func	(float t, from[4], to[4], out): the colour t of the way between, packed
+8C07A610	fade_update	func	the fade task: takes the present colours, then steps t by its step each frame until 1
+8C07A788	fade_start	func	(c0, c1, c2, c3, frames): a fade to four corner colours (task on list 0, work 0x8C); 0 if fades are locked
+8C07A81C	fade_stop	func	ends the fade task (unless locked)
+8C07A84C	fade_reset	func	fade_busy = fade_lock = 0
+8C07A860	tex_reload_flush	func	njReLoadTextureLodNumG for each queued texture (game_frame, after njRender)
+8C0DD9CC	pal_names	data	the four palette files' names
+8C0DD9DC	fade_quad	data	NJS_POLYGON_VTX[4]: the screen's corners (z 1.0018) with the fade's colour
+8C175408	fade_lock	data	byte: not 0, fade_start and fade_stop do nothing
+8C17540C	fade_busy	data	byte: a fade is running
+8C17509C	tex_reload	data	{index, texture, lod}[16]: textures to load again after the frame
+8C17515C	tex_reload_count	data	byte
+8C074D0C	sprintf	func	the C library sprintf. The SDK object (sscanf.obj, sh4nlfzn) names it sscanf, but it formats output (calls _fmtout): the game uses it as sprintf

@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C0D3260	rank_timeout_update	func	(work): state 0 counts the timer to 0xE10 frames or a press (0x3070F, either pad), then state 1 counts the count down by 15 and ends the task
+8C0D32D4	rank_timeout_make	func	the timeout task made (update 8C0D3260, draw 8C0D2CD0, work 4, list 0): state 0, count 0xFF, timer 0

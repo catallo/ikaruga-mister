@@ -1,0 +1,1 @@
+8C0A8404	part_c_flight_step	func	a flying family C part's step (part_c_flight_make): waits for its place's y to pass its extra's float, then flies (its speed and turn, culled ends it); moves by its speed; returns 1 when ended

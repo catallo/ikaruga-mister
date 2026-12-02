@@ -1,0 +1,34 @@
+8C0A1208	stage2_load_obj00	func	(async): stage 2's OBJ00 bank (2) by name, bank_load_ex
+8C0A1220	stage2_load_obj01	func	(async): stage 2's OBJ01 bank (3)
+8C0A1238	stage2_load_bg00	func	(async): stage 2's BG00 bank (4)
+8C0A1250	stage2_load_bg00b	func	(async): stage 2's BG00B bank (5)
+8C0A1268	stage2_load_bg01	func	(async): stage 2's BG01 bank (6)
+8C0A1280	stage2_load_boss	func	(async): stage 2's boss bank (4, BG00's place)
+8C0A1298	stage2_load_first	func	stage 2's first banks at once: OBJ00, BG00, BG00B, OBJ01, BG01
+8C0A12D4	stage2_free_bg00	func	frees bank 4 (BG00)
+8C0A12E0	stage2_load_bg00b_now	func	BG00B at once
+8C0A12EC	stage2_free_bg00b	func	frees bank 5 (BG00B)
+8C0A12F8	stage2_load_late	func	OBJ00, OBJ01 and BG01 at once
+8C0A1320	stage2_free_obj	func	frees banks 2 and 3 (OBJ00, OBJ01)
+8C0A1338	stage2_load_boss_bank	func	BG01 at once, then the boss bank in the background
+8C0A1354	stage2_env_start	func	stage 2's first light (angles 0xC000, 0) and fog (colour 128,180,205, range -100..-800, fade 0.5; table mode, on)
+8C0A149C	stage2_fog_dusk	func	the fog faded to colour 128,180,205, range -100..-600, over 360 frames (Ghidra splits it at 8C0A14A0)
+8C0A1500	stage2_fog_dusk_far	func	the fog faded to colour 128,180,205, range -100..-1500, over 60 frames (split at 8C0A1504)
+8C0A155C	stage2_light_dusk	func	the light faded to angles 0x9900, 0x4000 and the evening's colours over 300 frames (light_fade_to)
+8C0A15FC	stage2_fog_night	func	the fog faded to colour 128,170,205, range -100..-1500, over 300 frames (split at 8C0A1600)
+8C0A1660	stage2_env_night	func	the evening's light (angles 0x9900, 0x4000) and fog (128,170,205, range -100..-1500, fade 0.5) set at once
+8C0A17C0	stage2_music	func	stage 2's music: sound 3 (waiting, not in the attract), then 0x10B
+8C0A17F4	stage2_music_quiet	func	the music's volume down to -127 over 10000
+8C0A1808	stage2_music_boss	func	the boss's music: sound 0x3A
+8C0A1814	stage2_wipe	func	the opening wipe: wipe_create 0x40000
+8C0A1900	stage2_hud_pair_a	func	two HUD points of the stage's effects in slot i: a random one at +0xE4, (-18.75, 5, 0) at +0xFC
+8C0A1BD4	stage2_hud_pair_b	func	the same pair for the other effect: a random one at +0x64, (-3.75, 5, 0) at +0x7C
+8C0A19A8	stage2_part_a0_hit	func	part A0 (slot 0): its hit object (+0x2D4) in list 3, and its HUD pair when flag +0x94 is set
+8C0A19F4	stage2_part_a0_draw	func	part A0's draw: its matrix (+0x4E8), its place and angles when flag +0x94 is 1 or 2, its model (frame +0x150)
+8C0A1AA8	stage2_part_a1_hit	func	part A1 (slot 1): its hit object (+0x314) mirrored in list 3, and its HUD pair when flag +0x95 is set
+8C0A1B20	stage2_part_a1_draw	func	part A1's draw: its matrix (+0x528), its place and angles when flag +0x95 is 1 or 2, its model (frame +0x154)
+8C0A1C74	stage2_part_b0_hit	func	part B0: its hit object (+0x254) in list 3, and its HUD pair (the other effect) when flag +0x14 is set
+8C0A1CC0	stage2_part_b0_draw	func	part B0's draw: its matrix (+0x468), its place and angles when flag +0x14 is 1 or 2, its model (frame +0x148)
+8C0A1D70	stage2_part_b1_hit	func	part B1 (slot 1): its hit object (+0x294) mirrored in list 3, and its HUD pair when flag +0x15 is set
+8C0A1DE8	stage2_part_b1_draw	func	part B1's draw: its matrix (+0x4A8), its place and angles when flag +0x15 is 1 or 2, its model (frame +0x14C)
+8C0A10D0	stage2_wings_start	func	stage 2's wings at the start: the wing task (update 8C0A0BA0, draw wing_draw, 0x150 bytes, list 2), its sides by the scores or the practice flags; both ships' flags and direction bits; the stage flags

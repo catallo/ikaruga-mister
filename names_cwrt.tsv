@@ -1,0 +1,10 @@
+# CodeWarrior for Dreamcast run-time (MSLRuntimeDC.LIB / MSLRuntimeDCD.LIB, R2 or later: R1 places 658 bytes, R1-FC4 852,
+# R2_FC4 and SDK2.00 all 989), matched by tools/libmatch.py from archive.org item dc-gcc-cw.tar. Treasure's code calls the
+# division helpers 115 times; Sega's (SHC-built) libraries never do: the game was compiled with CodeWarrior.
+8C078010	___destroy_global_chain	func	CW run-time: staticinitialize (MSLRuntimeDC.LIB)
+8C078074	___dt__26__partial_array_destructorFv	func	CW run-time: nmwexception.o (MSLRuntimeDC.LIB)
+8C0780E0	___strcpy	func	CW run-time: strcpy.o (MSLRuntimeDCD.LIB)
+8C0780F0	__l_divs	func	CW run-time: l_divs.o (MSLRuntimeDCD.LIB)
+8C078190	__l_divu	func	CW run-time: l_divu.o (MSLRuntimeDCD.LIB)
+8C078228	__l_mods	func	CW run-time: l_mods.o (MSLRuntimeDCD.LIB)
+8C0782DC	__l_modu	func	CW run-time: l_modu.o (MSLRuntimeDCD.LIB)

@@ -1,0 +1,4 @@
+8C0756E0	app_atans	func	(x): x times the arctangent polynomial in x * x (Horner from atans_c)
+8C076410	in_atans	func	(x): the arctangent of x (reduction by in_fmods, the polynomial app_atans)
+8C0765F4	in_atan2s	func	(y, x): the arctangent of y / x in the quadrant of (x, y)
+8C077FC0	atan2f	func	(y, x): the C library's atan2f: in_atan2s; c_errno for an infinity or NaN result

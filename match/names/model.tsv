@@ -1,0 +1,24 @@
+# address	name	kind	comment
+8C07A8B0	cnk_strips_open	func	(object): finds the first strip chunk with UVs (type 0x41) in the model's polygon list; {count, strips} allocated, 0 if none
+8C07A914	cnk_strips_scroll	func	(strips, du, dv): adds to the u and v of every corner: scrolls the model's texture
+8C07A978	cnk_strips_close	func	syFree
+8C07A984	draw_fog	func	(flags): if the scene has a fog or fade (8C175418), turns it on for flag bit 30 and off without (8C175414: 0 njFog, 1 njFade)
+8C07A9FC	model_begin	func	(flags, texlist, object): Ninja's state for a model: clip test, texture, fog, njControl3D bits, the constant material; 0x3F if clipped away
+8C07AB1C	model_draw	func	(flags, bank << 16 | model): draws a bank's model at the current matrix with njCnk{Easy,EasyMulti,Simple,SimpleMulti}DrawObject (flags & 15)
+8C07AB84	model_nodes_count	func	(object): counts a tree's objects into model_node_count
+8C07ABB4	model_nodes_build	func	(nodes, object): a node (0x14 bytes) for each object of the tree
+8C07AC60	model_nodes_open	func	(bank << 16 | model): the model's tree as nodes (allocated), each with room for its own draw and before routines
+8C07ACD8	model_nodes_close	func	syFree
+8C07ACE4	model_nodes_walk	func	(node, draw, arg): draws the nodes: push, the object's translate, rotate, scale, the node's before(arg), its draw or the given one, children, pop
+8C07AD7C	model_draw_nodes	func	(flags, id, nodes, arg): model_begin, then model_nodes_walk with njCnk...DrawModel (flags & 15)
+8C07ADF4	model_nodes_walk_motion	func	as model_nodes_walk, the place of each node from njMotionTransformEx
+8C07AE70	model_draw_nodes_motion	func	(frame, flags, id, nodes, arg, motion): model_begin, njStartMotionObj(the model's motion, frame), model_nodes_walk_motion
+8C07AF18	model_draw_motion	func	(frame, flags, id, motion): model_begin, then njCnk...DrawMotion (flags & 15) of the model's motion at the frame
+8C0DD9A0	draw_material_a	data	NJS_ARGB: the constant material of models drawn with flag bit 29 (others set its alpha)
+8C0DD9B0	draw_material_b	data	NJS_ARGB: the constant material of models drawn with flag bit 28
+8C0DDA1C	model_draw_object	data	njCnkEasyDrawObject, njCnkEasyMultiDrawObject, njCnkSimpleDrawObject, njCnkSimpleMultiDrawObject
+8C0DDA2C	model_draw_model	data	njCnkEasyDrawModel, njCnkEasyMultiDrawModel, njCnkSimpleDrawModel, njCnkSimpleMultiDrawModel
+8C0DDA3C	model_draw_motion_fn	data	njCnkEasyDrawMotion, ...EasyMulti..., ...Simple..., ...SimpleMulti... (8C0439B8-8C0439E8)
+8C175160	model_node_count	data	byte: model_nodes_count's count
+8C175164	model_node_index	data	byte: model_nodes_build's next node
+8C1E3C44	banks	data	Bank[16]: the loaded banks of models, sprites and textures (model.h); a model is bank << 16 | model

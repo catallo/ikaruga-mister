@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C05D478	FUN_8c05d478	func	starts a bank's download: the simple form when it fits the state's limit, else the checked form with sdBankDownloadCallback
+8C05D5D6	sdBankDownloadSimple	func	downloads a whole bank into its sound memory block: type, header and size checked
+8C05D6BC	sdBankDownloadCallback	func	the bank download's transfer callback: the bytes taken off, the next piece started or the download finished; returns the SR

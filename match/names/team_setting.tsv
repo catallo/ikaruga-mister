@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/team_setting.c: the team byte of an object by the stage setting)
+8C0CA368	team_setting	func	sets the team byte at +4 of a work by the stage setting (0 gives 2, 1 gives 1, 2 gives 0)

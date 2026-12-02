@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C08566C	pause_init	func	(work): the pause menu's work starts: Continue Game, the menu up, no frames; repeats cleared
+8C085688	pause_press	func	(seen, pl): a player's Start while the pause is his: the press let go marks seen, the next press gives it up
+8C0856E4	pause_text	func	(s, y, x): a line of the pause menu's text at cells x, y (from the right edge), depth 1.0021
+8C085734	pause_menu	func	(work): the pause menu's task: Start toggles it, its items (Continue Game, Restart in practice, Quit), the arrow, the quad
+8C085B58	pause_menu_create	func	(): the pause menu's task (work 8, draw on list 6, level 0xFF)
+8C0E00E8	pause_quad	data	NJS_POLYGON_VTX[4]: the translucent quad behind the pause menu (colour at +12 set in pause_menu)

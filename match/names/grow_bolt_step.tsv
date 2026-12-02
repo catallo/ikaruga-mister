@@ -1,0 +1,2 @@
+8C0C9F54	grow_bolt_update	func	a grow bolt's update: out of the field (or its hit points gone) it ends; else it moves by its speed, its sprite turns, its size, and its alpha falls after its time
+8C0C9EAC	grow_bolt_draw	func	a grow bolt's draw: its matrix at its place, its sprite with its alpha (the frame), and its hit when the alpha is full

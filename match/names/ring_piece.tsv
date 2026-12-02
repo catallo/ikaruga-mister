@@ -1,0 +1,9 @@
+8C0C2D30	ring_piece_draw	func	a piece's draw: its matrix (place, z less the camera's distance, angles), its model (obj_model_draw_motion at its size and mode, the visible answer kept), the model with the team's flag, its hit object listed while not visible
+8C0C2E14	ring_piece_update	func	a piece's update: its stage event; with its hit points out a burst (kill_fx 0xC2, two bullets in mode 1) and its sound and end; else its step, and while the step gives 0 its motion, place, angles and a follow when its draw is due
+8C0C3114	ring_piece_task_make	func	makes a piece's task (0x94 + extra bytes, list 3, draw 8C0C2D30, update 8C0C2E14): its part from the owner, its state 1, spin at +0x94
+8C0C31A0	ring_piece_place	func	a ring piece's place on its ring: x = radius * sin(angle), y = radius * cos(angle)
+8C0C31E4	ring_piece_step	func	a piece's step (its spin's phases: wind up, turn on, wait 120 frames, spin out, 1 when done); its place and the change in it; a bolt every fifth frame in phase 2
+8C0C33D0	ring_piece_make	func	makes a piece of a ring at an angle (0x10000 a turn): its step 8C0C31E4, spin (turn 0x4000, radius 25), place, motion size
+8C0C3470	ring12_update	func	a ring of twelve's update: a piece that has ended leaves its slot; the ring ends with its last piece
+8C0C34C8	ring12_make	func	makes a ring of twelve (task ring12_update, list 3, work 0x34): twelve pieces a twelfth of a turn apart
+8C0C3538	ring_piece_shoot	func	a shot piece's step (its spin a PieceShot): waits 30 frames, a bolt every fourth frame from frame 4, at 60 frames its spin is zeroed and it moves on until hit (1)

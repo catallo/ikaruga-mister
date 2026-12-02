@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C09093C	debris_burst	func	a burst of hit effects at the debris (kind 7 for part kind bit 0, else 4), flying on at half its speed
+8C090D40	debris_draw	func	the debris's draw: its sprite at its place, turning, its depth wobbled by the frame, and its part in the hit list
+8C090E04	debris_update	func	the debris's update: ends off the field, or as a puff when its life is out, or bursts when it is in the area's edge; else flies on and spins
+8C090EF4	debris_create	func	makes a debris (task debris_update, debris_draw, work 0x68, list 4) at pos flying at vel, its part made with flags
+8C090FCC	debris_create_at	func	a debris at pos flying at speed in the direction angle (through a unit matrix)
+8C091028	obj74_draw	func	the draw of a 0x74-byte task (its update is at 8C0910FC): its sprite at its place (flags, id from its base and kind, scale, angle), and its part in the hit list

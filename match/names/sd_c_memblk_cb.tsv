@@ -1,0 +1,8 @@
+# address	name	kind	comment
+8C05F3B8	sdMemBlkGetRealUseSz	func	the real use's size into a word
+8C05F4A8	sdMemBlkGetUserSetCallback	func	the user set's callback and its argument into words
+8C05F530	sdMemBlkGetUserSetPtr	func	the user set's buffer into a word
+8C05F5A8	sdMemBlkGetUserSetSz	func	the user set's size into a word
+8C05F328	sdMemBlkExecuteRealUseCallback	func	runs the real use's callback, if the handle has one
+8C05F370	sdMemBlkExecuteUserSetCallback	func	runs the user set's callback, if the handle has one
+8C05F2FC	sd_memblk_exec_real_trap	func	the real use's callback run, its error trapped (no name in the game)

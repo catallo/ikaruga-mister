@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0D3308	rank_board_update	func	(work 0x21C): the ranking task's update: phases 0 to 5 (start, wait, first page, the bar slides over the lists, wait for a choice, leave)

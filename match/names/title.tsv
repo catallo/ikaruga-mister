@@ -1,0 +1,25 @@
+# address	name	kind	comment   (match/src/title.c: the title scene, its menu and the operator's pages; the players' score)
+8C0810D8	title_menu	func	(work): menu state 1: ARCADE (scene 5), PRACTICE (left/right a stage, scene 6-10), RANKING (scene 4), BOOK KEEPING, CONFIG, CRT TEST, SOUND TEST, EXIT (to the title screen, attract on)
+8C081548	option_step	func	(setting *, max): left and right step a byte setting through 0..max, round (the config's buttons)
+8C08159C	title_config	func	(work): menu state 3, the config page: screen, sound, difficulty, extend, stock, control, three buttons (the backup's 8C1E4054-8C1E405C); FUN_8c07fbac applies them
+8C081B70	time_split	func	(seconds, *d, *h, *m, *s): days, hours, minutes, seconds
+8C081BF4	title_bookkeeping	func	(work): menu state 2, the book-keeping page: games, play times, the histogram of games by minutes (the backup's 8C1E7C60 on)
+8C081E38	crt_quad	func	(colour, float x, y, w, h): one rectangle with njDrawPolygon2DExSetData, z 1.0019
+8C081EA8	title_crt	func	(work): menu state 4, the CRT test: 4 rows (white, red, green, blue) of 16 steps of 32x64
+8C081F94	title_sound	func	(work): menu state 5, the sound test: a bank file (snd_test_files, loaded when chosen), its MIDI sounds and one-shots
+8C08231C	title_draw	func	(work): the title task's draw: waits for bank 2, the credit sound (0x2C), the fade (8C080C34), then the menu state (8C1E7D14 +10): 0 title screen, 1 menu, 2-5 pages, 6-7 leaving, then g_mode = work +7
+8C082514	score_add	func	(player, n): the score (stage_state_q +0x68) and the extends (+0x70, by DAT_8c174e10: 2M each, 5M each, 15M once); an extend adds a ship (+0x02) and plays sound 0x15
+8C0825DC	players_add_06	func	(player): stage_state_q +0x06[pl] += +0x08[pl] unless 0xFF
+8C08260C	players_dec_26	func	stage_state_q +0x26 one less
+8C082624	players_hold	func	keeps DAT_8c174e4c (the players in) in DAT_8c1e7d20, clears it, FUN_8c080fd8(0)
+8C082644	players_restore	func	DAT_8c174e4c back from DAT_8c1e7d20, FUN_8c07fbac, FUN_8c080fd8 for each player in it
+8C0DE730	extend_names	data	char *[4]: NONE, TYPE 1-3 (the config's EXTEND)
+8C0DE7F0	title_menu_items	data	char *[8]: the menu's lines
+8C0DE810	config_items	data	char *[10]: the config's lines
+8C0DE838	screen_names	data	char *[2]: ROTATE, NORMAL
+8C0DE840	stereo_names	data	char *[2]: MONO, STEREO
+8C0DE848	control_names	data	char *[2]: NORMAL, ROTATE
+8C0DE850	button_names	data	char *[9]: A B C X Y Z L R S+C
+8C0DE874	bookkeeping_items	data	char *[27]: the book-keeping's lines
+8C0DE8E0	snd_test_items	data	char *[3]: FILE, MIDI, OS
+8C0DED2C	snd_test_files	data	SndTestFile *[8]: the bank files the sound test lists (SFX_DEFAULT.BIN, SFX_MDSEL.BIN, SFX_ST01-05.BIN, SFX_ST05B.BIN)

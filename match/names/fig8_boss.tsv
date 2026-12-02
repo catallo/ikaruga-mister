@@ -1,0 +1,2 @@
+8C0C7E90	fig8_end	func	the figure-eight controller's end: its model nodes (+0x604) closed, then 8C0CBFF0
+8C0C66FC	fig8_step	func	the figure-eight controller's step: its sway (angle +0x80 a frame, speed to 2.5), then its states: the sparks from each side, and the fans at frame 0x180

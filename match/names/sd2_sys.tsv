@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C064548	sdSysFinish	func	the library's finish: the driver and the ARM7 stopped, the sound memory cleared, the state cleared
+8C06461C	sdSysHostCmdOnce	func	one serving of the host command queue (sdHostCmdServer), its error to the trap
+8C06498C	sdSysInit	func	the library's start: the state set up, the memory blocks, queues and host command buffers initialised

@@ -1,0 +1,12 @@
+8C07C6A0	text_step_side	func	(pos, angle, adv, line): the step to the next character and down a line for an angle, on the screen as it stands (on its side): 16 dots; text_steps[0]
+8C07C720	text_step	func	the same on an upright screen; text_steps[1] (text_draw never takes it)
+8C07C790	text_step_side_scaled	func	as text_step_side, times the position's scale (+0xC, +0x10); text_steps[2]
+8C07C83C	text_step_scaled	func	as text_step, times the position's scale; text_steps[3] (never taken)
+8C07C8D4	text_draw	func	(flags, string, pos, angle): draws a string in the 16-dot font (texture set 0); flags as the sprites', 2 scaled, 0x300 and 0xC00 the alignment, 0x800000 the texture number in bits 16-21
+8C07CB64	side_pos	func	(mode, out, float x, float y): a position as the player sees it to the screen's (on its side): mode 0 (640 - y, x), mode 1 from the centre (320 - y, x + 240)
+8C07CBA0	text_printf	func	(float column, float line, format, ...): vsprintf into text_buf, drawn at (640 - line * 16, column * 16), z 1.0019, flags 0x4000000
+8C0DDA8C	text_steps	data	the four step routines, by flags & 3 (text_draw uses flags & 2)
+8C0DDA9C	text_widths	data	float[96]: each character's width in cells, from ' '
+8C0DDC1C	text_align	data	float[3]: 0, -0.5, -1: the alignments
+8C175168	text_w	data	float[40]: the widths of the characters of the string being drawn
+8C175208	text_buf	data	char[0x200]: text_printf's string

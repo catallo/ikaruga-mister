@@ -1,0 +1,2 @@
+8C0A9F44	boss2_shot_update	func	the second boss's spiral shot's update (its step, +0x17C): three phases (curve to the target, turn to aim at the ship, fly on); returns 1 when it has flown off the side
+8C0AA244	boss2_shot_make	func	makes a spiral shot from the spec (shot_model_make, 0x28 extra): its block (start, target, time) and two spirals by the spec's flag

@@ -1,0 +1,3 @@
+8C0AE274	turn_drop_make	func	(src): a turning drop: part_c_make (room for its TurnFx), step turn_drop_step, velocity from the record (+0x18..+0x20)
+8C0AE2C0	turn_drop_emit_step	func	the drop emitter's step: a 17-frame cycle; cycles 0-2 drop a pair (x +20 and -20, the side as kind); 21 pairs end it; the side flips after 7 cycles
+8C0AE354	turn_drop_emit_make	func	makes the drop emitter (step turn_drop_emit_step, 0x4C bytes, list 3) at (20, 40, 0), speed (0, -0.5, 0); returns it or 0

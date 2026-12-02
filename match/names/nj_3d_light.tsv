@@ -1,0 +1,4 @@
+8C03DA0C	njCnkSetEasyMultiLightPoint	func	(light, x, y, z): the Easy set light's position (nj_mat_a), its point bit on
+8C03DA3E	njCnkSetEasyMultiLightRange	func	(light, nrange, frange): the Easy set light's squared distances (nj_mat_a + 0x6C)
+8C043DD4	njCnkSetSimpleMultiLightPoint	func	(light, x, y, z): the Simple set light's position (nj_mat_b), its point bit on
+8C043E06	njCnkSetSimpleMultiLightRange	func	(light, nrange, frange): the Simple set light's squared distances (nj_mat_b + 0x6C)

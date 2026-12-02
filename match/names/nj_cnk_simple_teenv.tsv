@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_teenv.c: the Simple environment-mapped texture strips, not clipped)
+8C052358	njCnkSimpleTextureEnv	func	(ambient, strips, vbuf, flags, out): the strips of an environment texture chunk; with the uv scroll on, scrolled coordinates
+8C0525C4	njCnkSimpleTextureEnvNoScroll	func	(ambient, strips, vbuf, flags, out): the same without the uv scroll

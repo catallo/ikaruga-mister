@@ -1,0 +1,10 @@
+# address	name	kind	comment
+8C084178	rank_insert	func	(pl, name): a score into the ranking boards at the ranks DAT_8c1e7d40 gives (entries move down; date and name in), boards 0-5 or 6-11 (unk_18)
+8C084554	name_fix	func	(work): a name not allowed is changed: blanks, AAA, XXX, XX, X X become TRE; SEX becomes H !
+8C0846B0	rank_enter	func	(pl, work): the name is entered: name_fix, rank_insert, the frames cleared, the state on
+8C0846E8	name_char	func	(code): the character a name code stands for (A-Z, 0-9, ! ? @ # $ % &; a space for the rest)
+8C084764	name_code	func	(char): the name code of a character (6C, the space, for any other)
+8C0847AC	name_draw_sp	func	(flags, x, y): the label SP under the letters (S at x-8, y; P at x+8, y+16)
+8C084830	name_draw_bs	func	(flags, x, y): the label BS under the letters
+8C0848B4	name_draw_ed	func	(flags, x, y): the label ED under the letters
+8C08493C	rank_draw	func	(work, flags): the ranking's draw: the time left, each board row of the player (score, place, the (ALL) or (Cn) label), the name's three letters with the cursor, BS or ED

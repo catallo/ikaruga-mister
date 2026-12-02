@@ -1,0 +1,3 @@
+8C0AD398	boss_side_draw	func	a boss side's draw: its place (less the camera distance), its turns; a light at its hit objects' centres when in use; its model with its motion; both hit objects in side 3
+8C0AD5C4	boss_side_make	func	makes a boss side (task boss_side_draw, update FUN_8c0ac834, work 0xFC, list 3): its model tree, its place (0,-70,0), two hit objects (teams 0x35, 0x36); DAT_8c200df8 = it
+8C0AD7E4	boss_part_draw	func	a part riding on a boss side (work 0x80): its model at its place (culled kept), its hit object in side 3; a flash sprite while its side's flash byte is set

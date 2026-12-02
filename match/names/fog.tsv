@@ -1,0 +1,9 @@
+8C07CCD4	fog_off	func	fog_on = 0, then njFogDisable (fog_mode 0) or njFadeDisable (1); view_reset calls it
+8C07CD14	fog_range	func	(float near, float far): njGenerateFogTable3 into fog_table
+8C07CD24	fog_color	func	(r, g, b): njSetFogColor, alpha 0xFF
+8C07CD48	fog_eor	func	the end-of-render callback: if fog_on, njSetFogTable(fog_table) (fog_mode 0) or njExecuteFade(fog_fade) (1)
+8C07CD9C	fog_fade_set	func	(float): fog_fade, the level of Ninja's fade
+8C174E94	fog_table	data	NJS_FOG_TABLE (128 floats)
+8C175410	fog_fade	data	float: the level given to njExecuteFade in mode 1
+8C175414	fog_mode	data	byte: 0 the fog table, 1 Ninja's fade (view_reset sets 0; todo.h has it as DAT_8c175414)
+8C175418	fog_on	data	byte: not 0, fog_eor sets the fog or fade each frame

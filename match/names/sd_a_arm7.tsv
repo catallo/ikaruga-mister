@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C05D390	sdArm7ResetKeep	func	holds the sound driver's ARM7 in reset: bit 0 of the AICA control register set, every interrupt masked meanwhile
+8C05D400	sdArm7ResetRel	func	lets the ARM7 run: bit 0 of the AICA control register cleared

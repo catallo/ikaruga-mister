@@ -1,0 +1,6 @@
+8C03D378	njCalcTextureSize2	func	(pvrh): the bytes a texture takes in texture memory, from its PVR header
+8C055428	njTextureClampMode	func	(mode): the clamp bits of the current texture's TSP word
+8C05D078	njGetCurrentTexList	func	the current texture list (the texture state's)
+8C05D068	njExitTexture	func	releases all textures (njReleaseTextureAll)
+8C05CF8C	njReleaseTextureManageNum	func	(n): the manage entry n released (njReleaseTextureLN)
+8C05A898	njReLoadTextureLodNumG	func	(globalIndex, pTexture, lod): a texture loaded again at a level of detail

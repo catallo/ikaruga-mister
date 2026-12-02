@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0CEF98	hold_strip_make	func	(a, colour, flags, pos, angle): makes a strip (task FUN_8c0ce8f0 and strip_3d_draw, work 0x3C4, list 2) at a place: colour, flags (8 with colour), its angle, 16 quads at the camera's distance

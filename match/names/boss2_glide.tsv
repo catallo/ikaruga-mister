@@ -1,0 +1,3 @@
+8C0AA874	boss2_glide_draw	func	a gliding piece's draw: its model (bank 6, model 1) at its place less the camera distance, turned about X and about Y when its side is set
+8C0AA8FC	boss2_glide_update	func	a gliding piece's update: ends below -70; else its sound once when low, its speed across eases toward +-0.05, its place moves, and it is an area probe
+8C0AA9F0	boss2_glide_make	func	makes a gliding piece (task boss2_glide_update, draw boss2_glide_draw, 0x44, list 1) from the spec: its place, speeds, height, kind, side and box

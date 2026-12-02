@@ -1,0 +1,6 @@
+# address	name	kind	comment   (match/src/nj_mot_link.c: the draw of a motion on an object tree)
+8C0DA6D0	nj_motion_state	data	NjMotionState *: 8C11F0CC, whose +0xc is the model draw routine of the motion being drawn
+8C059E84	njDrawMotionLink	func	(object, motion, frame, draw): njStartMotionObj, the draw routine kept, then the tree walked (really Sega's njDrawMotion)
+8C059EA2	njPushPopMotionLink	func	(obj): each object and sibling: push, njMotionTransformEx, callback, draw, children, pop; Sega's _njPushPopMotionLink
+8C11F120	nj_cnk_motion	data	const NJS_MOTION *: the motion njCnkDrawShapeMotion was last given (set on every call)
+8C05AFE0	njCnkDrawShapeMotion	func	(object, motion, shape, frame, sframe, draw): a chunk model with a motion and a shape motion (Sega's)

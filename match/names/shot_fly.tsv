@@ -1,0 +1,9 @@
+8C0A6DF8	piece_make	func	makes a piece (task shot_part_update and shot_part_draw, work 0xF4 + extra, list 1) from the shot spec: its box, its part (part_make, model 0x30003; part_setup with 0x30005 when flag 2), its marker; returns it or 0
+8C0A6F68	piece_move	func	a piece: moves by its velocity (+0x10, +0x14); ends (1) below -45 or past 34.5 either side, when its kill byte is set
+8C0A6FC0	piece_make_fly	func	makes a piece (6DF8 task, update piece_move) with the spec's speed; returns it
+8C0A700C	piece_make_glow	func	a piece (piece_make_fly); with glow, its flak 9 and 11 on the spec's side
+8C0A715C	shot_fly_make	func	makes a flying shot (task shot_fly_update, list 3, work 0x4C) from the spec: side, speed, place, kind
+8C0A7060	shot_fly_update	func	a flying shot's update: flies down at its speed; below -50 it ends; else throws off pieces by the fire bits
+8C0A7464	shot_flares_make	func	a piece (piece_make_fly) carrying the flak of the spec's kind (1 to 9) on its side; kind 6 makes the edge sparks
+8C0A76DC	piece_make_fall	func	a falling piece (task piece_fall, which sinks 0.15 a frame): from the spec's speed, with flak 3 to 8 when the stage setting is above 1
+8C0A76C0	piece_fall	func	a falling piece's update: sinks 0.15 a frame, then piece_move

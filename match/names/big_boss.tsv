@@ -1,0 +1,17 @@
+# address	name	kind	comment
+8C0BD3B8	big_boss_point	func	the big boss's point i (of six, at +0x67C): its place by point_to_field of (0, -33, 0), z zero
+8C0BD2F4	big_boss_arm_step	func	an arm of the big boss: its next piece comes out when its hit points run out (the last one clears the boss's kind bit 0x80 and 0x02); at four, its fraction grows to 1
+8C0BD49C	big_boss_draw	func	the big boss's draw (task draw): while the core's flag 0x27 is set, its model in the core's matrix moved by its offsets, the glow when its hit object is live, its arms drawn
+8C0BD64C	big_boss_move	func	the big boss's move: the pieces of its points (flag 0x46, timer multiple of 4), its turn, offsets and pitch, the core's x, its three orbs by polar_point, its three arms stepped
+8C0BD900	big_boss_update	func	the big boss's update (task list 3, work 0x6C4): its states (the arms made, the pieces, the fight, the end); the task ends when its core is dying
+8C0BE04C	big_boss_make	func	makes the big boss for a core (task big_boss_update, draw big_boss_draw, list 3, work 0x6C4): its hit object, its six points, its circle and its arms
+8C0BD40C	big_boss_arm_scale	func	(b, i): the arm i's scale in the boss's model: njScale (1, 1, the arm's fraction)
+8C0BD430	big_boss_arm_scale_0	func	the model hook of arm 0 (the work is the argument): big_boss_arm_scale(b, 0), a tail jump
+8C0BD43C	big_boss_arm_scale_2	func	the model hook of arm 2: big_boss_arm_scale(b, 2)
+8C0BD448	big_boss_arm_scale_1	func	the model hook of arm 1: big_boss_arm_scale(b, 1)
+8C0BD454	big_boss_point_0	func	the model hook of point 0: big_boss_point(b, 0)
+8C0BD460	big_boss_point_1	func	the model hook of point 1: big_boss_point(b, 1)
+8C0BD46C	big_boss_point_2	func	the model hook of point 2: big_boss_point(b, 2)
+8C0BD478	big_boss_point_3	func	the model hook of point 3: big_boss_point(b, 3)
+8C0BD484	big_boss_point_4	func	the model hook of point 4: big_boss_point(b, 4)
+8C0BD490	big_boss_point_5	func	the model hook of point 5: big_boss_point(b, 5)

@@ -1,0 +1,10 @@
+8C0AC454	stage3_fog_a	func	the fog faded to colour 80, 120, 160, range -80 to -600, over 360 frames (its entry sets fr1 to 80; 8C0AC458 is its body with fr1 as input: not written)
+8C0AC4B8	stage3_light_a	func	the light faded to angles 0xC000, 0 and its colours over 300 frames
+8C0AC54C	stage3_fog_b	func	the fog faded to colour 80, 120, 160, range -80 to -220, over 360 frames (entry sets fr1 to 80; 8C0AC550 is the body: not written)
+8C0AC5B0	stage3_light_b	func	the light faded to angles 0xA000, 0x2000 and its colours over 300 frames
+8C0AC648	stage3_music	func	the music: wait for the port (sound 5), then sound 0x10B
+8C0AC670	stage3_music_quiet	func	the music volume down to -127 over 10000
+8C0AC684	stage3_wipe	func	the wipe: wipe_create 8 << 16
+8C0AC694	stage3_music_boss	func	the boss music: sound 0x3A
+8C0AC6A0	stage3_start	func	mode 8: stage 3 starts (SFX_ST03.BIN, fade in of 90 frames, its script, next scene 9)
+8C0EE6E8	s_SFX_ST03_BIN	data	the sound bank file name "SFX_ST03.BIN" (in the string pool at 8C0EE6B0)

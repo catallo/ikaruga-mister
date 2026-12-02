@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C05DF8C	sdDrvInit	func	starts the sound driver from the driver image in a memory block's user set: header checks, ARM7 reset, the image to the AICA, then the driver's answer

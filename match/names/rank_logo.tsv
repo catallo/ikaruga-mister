@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C0D1EBC	rank_light_init	func	the ranking's light: angles 0xF380 and 0xC000, colours 1, intensity 1, ambient 0.5, multi colour 1, multi ambient 0.5
+8C0D1E4C	rank_logo_update	func	(w): unless paused, the angle (+0) goes up 1 and wraps by the period (8C11558C); the motion (+4) steps by a frame (flags 1)
+8C0D1DBC	rank_logo_draw	func	(w): unless paused, the logo under the camera: objects 0x20000 and 0x20001 at the motion frame (+4)
+8C0D1F20	rank_logo_make	func	the ranking logo starts: the light, its task (update 8C0D1E4C, draw 8C0D1DBC, work 8, list 0), the flag at 8C1152A4 set

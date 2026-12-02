@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/homer_fire.c: a homing shot fired from a place)
+8C0CA344	homer_fire	func	fires a homing shot of a team at a place, speed (fr4), angle, toward a target (homer_create, base 2, flags 0x11)

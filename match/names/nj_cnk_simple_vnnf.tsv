@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_vnnf.c: the Simple weighted vertex list)
+8C0550B0	njCnkSimpleVertexVNNF	func	(light, head): weighted vertices blended into buffer entries by the chunk's flags; the last part makes screen vertices; returns the near count

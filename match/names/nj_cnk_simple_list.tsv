@@ -1,0 +1,8 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_list.c: the Simple chunk model's polygon list and vertex list walker)
+8C042424	njCnkSimplePlist	func	(p, near, vbuf): runs the Simple single-light polygon list: blend, texture, material and cache chunks; the strips (64 to 66) drawn by their writers when not all behind the near clip
+8C042BB6	njCnkSimpleVlist	func	(list, vbuf): the vertex chunks to the screen-vertex buffer by type through _njCnkVertexFuncTableS (VNNF for 2C); the Simple light's list record; returns nothing
+8C11EA98	nj_cnk_simple_intens	data	Uint32: the flag word of the last vertex chunk's type (1 an intensity, 0 colours); the polygon list reads it
+8C11EA9C	nj_cnk_simple_bump	data	Sint32: the texture is a bump map (1, the six words below are set; 0 otherwise); the polygon list reads it
+8C11F020	nj_cnk_simple_bump_f	data	float[6]: a bump texture's six words (over 32767); set by the tiny chunk of type 4 with bump bits
+8C0D83A0	nj_cnk_simple_diffuse	data	float[4]: the current material's diffuse colour (a r g b), set by njCnkSetMaterial (Simple)
+8C0D83C0	nj_cnk_simple_specular	data	float[4]: the current material's specular colour (a r g b)

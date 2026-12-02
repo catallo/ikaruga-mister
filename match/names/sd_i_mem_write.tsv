@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C064254	sdSndMemWrite32	func	one word written to the sound memory at an address (a multiple of 4 below 0x800000) through the G2 copy
+8C0642AC	sdSndMemWrite8	func	one byte written to the sound memory: its word read, the byte changed, the word written back

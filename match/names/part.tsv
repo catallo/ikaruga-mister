@@ -1,0 +1,10 @@
+8C093CAC	part_a_draw	func	family A part's draw: its model by nodes, the hit list (side 3), a flash sprite
+8C093E0C	part_a_update	func	family A part's update: stage bar, burst and sound when hit points are gone, the caller's step, the motion
+8C093EC8	part_a_end	func	family A part's end routine (a label inside the code): closes its nodes
+8C093ED4	part_a_make	func	(src, extra_size): makes a family A part (list 3, work 0x7C + extra), returns it or 0
+8C093F84	part_b_draw	func	family B part's draw: its model with its motion, the hit list, a flash sprite
+8C0940C8	part_b_update	func	family B part's update: stage bar, dying routine, burst and sound, the caller's step, the motion
+8C09419C	part_b_make	func	(src, extra_size): makes a family B part (list 3, work 0x7C + extra), returns it or 0
+8C09421C	part_c_draw	func	family C part's draw: its model with its motion (turned about X too), the hit list, a flash sprite
+8C094360	part_c_update	func	family C part's update: stage bar, burst and sound 11, the caller's step, the motion
+8C094414	part_c_make	func	(src, extra_size): makes a family C part (list 3, work 0x78 + extra), returns it or 0

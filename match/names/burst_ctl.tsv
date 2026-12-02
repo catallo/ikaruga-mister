@@ -1,0 +1,3 @@
+8C0A8D98	burst_ring_spawn	func	a ring burst: the spoke template (16 words) copied, twelve spokes each with its angle bytes set (a random start, 0x1555 a spoke) and their shot (8C0A8A20) made
+8C0A8E3C	burst_ctl_update	func	the burst controller's update: waits for watch slot 0 to empty, 75 frames, then a burst (even and odd bursts differ); five bursts or 900 frames and it ends
+8C0A8F0C	burst_ctl_make	func	makes a burst controller (task, list 3, work 0x48) with the template copied in; returns 0

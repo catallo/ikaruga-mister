@@ -1,0 +1,27 @@
+# address	name	kind	comment
+8C0ABAC8	stage3_grid_draw	func	the floor grid's draw: a 5 by 5 of models round the camera, the camera's model 0x40002 at its place
+8C0ABD30	stage3_grid_update	func	the grid's update: task_end once the stage is past 18000
+8C0ABD58	stage3_grid_start	func	makes the grid's task (update, draw, no room, list 0)
+8C0ABD70	stage3_grid_start_thunk	func	a jump to stage3_grid_start
+8C0ABD7C	stage3_cue_draw	func	the cue's draw: four rows of two models, the first 0x50002, the others 0x50004 past their threshold
+8C0ABEBC	stage3_cue_update	func	the cue's update: task_end past 19600; its sound once; its four risings
+8C0ABF68	stage3_cue_start	func	makes the cue's task (update, draw, 0x24 bytes) and clears its work
+8C0ABFC0	stage3_cue_start_thunk	func	a jump to stage3_cue_start
+8C0ABFCC	stage3_seg_draw	func	the segment's draw: model 0x60000 four times, the first only before 19550
+8C0AC0A4	stage3_seg_update	func	the segment's update: state 0 to 1 past 19600; in 1 its speed grows; its place wraps at 800
+8C0AC118	stage3_seg_start	func	makes the segment's task (update, draw, 0xC bytes) with place 150 and speed 0
+8C0AC158	stage3_seg_start_thunk	func	a jump to stage3_seg_start
+8C0AC164	stage3_load_bg00	func	(async): stage 3's BG00 bank (8) by name, bank_load_ex
+8C0AC17C	stage3_load_bg01	func	(async): stage 3's BG01 bank (9)
+8C0AC194	stage3_load_bg02	func	(async): stage 3's BG02 bank (10)
+8C0AC1AC	stage3_load_obj00	func	(async): stage 3's OBJ00 bank (2)
+8C0AC1C4	stage3_load_obj01	func	(async): stage 3's OBJ01 bank (3)
+8C0AC1DC	stage3_load_boss	func	(async): stage 3's BOSS bank (4)
+8C0AC1F4	stage3_load_first	func	the first banks: BG00, BG01 now; OBJ01, OBJ00 async
+8C0AC224	stage3_free_bg00	func	frees bank 8 (BG00)
+8C0AC230	stage3_load_late	func	the later banks: BG01, OBJ01, OBJ00 now; BG02, BOSS async
+8C0AC26C	stage3_load_bg02_boss_now	func	BG02 and BOSS now
+8C0AC288	stage3_free_obj	func	frees banks 2 and 3 (OBJ00, OBJ01)
+8C0AC2A0	stage3_free_bg01	func	frees bank 9 (BG01)
+8C0AC2AC	stage3_init	func	the stage's start: the light's values, the fog (near, far, colour, fade) on, not the fade
+8C0AC3F0	stage3_fog_fade	func	the fog fades over 360 frames to 160, 100, 80, -80, -220, 0 (8C0AC3F4 is its body)

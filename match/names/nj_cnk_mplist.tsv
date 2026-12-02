@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/nj_cnk_mplist.c: the multi-light Easy chunk model polygon list and model draw)
+8C041D60	njCnkEasyMultiPlist	func	(p, near, vbuf): runs the polygon list: blend, texture, material, strips by the multi-light routines
+8C042332	njCnkEasyMultiDrawModel	func	(model): the clip test, the depth queue flag, the vertex list and the polygon list
+8C11EA78	nj_cnk_multi_diffuse	data	Float[4]: the material diffuse colour of the multi-light model (a r g b)
+8C11EA88	nj_cnk_multi_ambient	data	Float[4]: its ambient colour

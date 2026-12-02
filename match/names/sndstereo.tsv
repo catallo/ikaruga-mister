@@ -1,0 +1,1 @@
+8C07D618	snd_set_stereo	func	once, if not stereo: snd_stereo = 1, pan mode stereo, master volume 15, every MIDI and one-shot port's effect level 0 (the twin of snd_set_mono, 8C07D690; it belongs in sound.c)

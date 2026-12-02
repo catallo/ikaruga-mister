@@ -1,0 +1,3 @@
+8C09C8A8	tumbler_update	func	a tumbling enemy's update (task on list 3, work 0x94): blows up when its hit points are gone or the stage flags say so; else flies on its curve, turns, counts its life; at 0 twenty pieces of debris and the blast
+8C09C658	tumbler_draw	func	a tumbler's draw: its sprite (colour 0xA0) at its place in front of the camera, two flashes, its model turned by its angles
+8C09CADC	tumbler_create	func	makes a tumbler (task on list 3, work 0x94): from, to, the angle step, the team side, the life; its hit object (team 0x35 or 0x36, hp 20, power 1)

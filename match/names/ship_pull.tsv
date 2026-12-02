@@ -1,0 +1,13 @@
+8C0C0F08	pull_follow	func	(k, w): ship k's place copied to cur (w's pos k at +0x38) while side k is on and the ship's move speed (+0x3C) is above 0; the speed down 0.025 a frame, to 0
+8C0C0F84	pull_fly	func	(k, w): ship k (side on): cur from pos, goal and velocity by side from the tables, rot to cur_rot; its two flares' state up by 1
+8C0C1128	pull_event	func	(k, w): ship k's wave made at frame 8 (side 0) or 38 (side 1), ended at 40 or 62 with both flares' state up and snd_midi_play(0, 0x11)
+8C0C1250	pull_out_a	func	(k, w): ship k (side on) leaves: cur from pos, goal (+-10, -20, 0), velocity (1.25, 0, -2 or 2 by side)
+8C0C1340	pull_update	func	the pair's update (state machine 0 to 4): the ships set up at frame 22, pushed and followed, flown out with the waves, then put at their places and freed, the task ended; the points on the path turned each frame
+8C0C174C	pull_make	func	makes the pair's task (update pull_update, draw FUN_8c0c0964, list 2, work 0x150); sides by play_mode and scores; the ships' flags, the direction bytes, the stage flags and play_players_q
+8C0C1884	pull_start	func	(k, w): ship k (side on) starts from the ship: pos and cur from its place, rot from its angles (+0x4000 on x), goal and velocity by k; the ship's flags0 bit 2 set
+8C0C1A24	pull_out_b	func	(k, w): ship k (side on) leaves: cur from pos, goal (+-16.5, -20, 0), velocity (0.25, 0, +-1 by k)
+8C0F6D04	pull_fly_goal	data	float[6]: the goal by side (0 or 1), 3 each: (0, -17.6, -60) and (26.5, -11.5, -37)
+8C0F6D1C	pull_fly_vel	data	Sint32[6]: the velocity by side, 3 each: (0x10E80, 0, -0x20800) and (0x10E80, 0, 0x20800)
+8C0F6D40	pull_start_goal	data	float[6]: the goal by ship k, 3 each: (-22.5, -16.5, -10) and (13.5, -18.4, 0)
+8C0F6D58	pull_start_vel	data	Sint32[6]: the velocity by ship k, 3 each: (0x3000, 0, 0xB000) and (0x3000, 0, -0xB000)
+# address	name	kind	comment

@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/pod_fx.c: a pod's effect at its start)
+8C0C4D50	pod_fx_end	func	the effect's end: stops its sound
+8C0C4D6C	pod_fx_make	func	makes a pod's effect on its owner: task, part, sound

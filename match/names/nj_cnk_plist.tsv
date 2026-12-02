@@ -1,0 +1,10 @@
+# address	name	kind	comment   (match/src/nj_cnk_plist.c: the Easy chunk model's polygon list and draw routine)
+8C0D8380	nj_cnk_easy_diffuse	data	float[4]: the current material's diffuse colour (a r g b), set by njCnkSetMaterial
+8C0D8390	nj_cnk_easy_specular	data	float[4]: its specular colour
+8C11EA74	nj_cnk_bump	data	Sint32: the texture of the polygon list is a bump map (the six floats below are set)
+8C11F008	nj_cnk_bump_f	data	float[6]: a bump texture's six values (16-bit over 32767)
+8C11F004	nj_cnk_vtype	data	Uint32: the head the vertex list ended with (njCnkEasyVlist's return)
+8C130C48	nj_cnk_depth	data	Sint32: how many polygon lists are kept
+8C130C4C	nj_cnk_cache	data	Sint16 *[256]: the kept polygon lists, by the flag byte of the cache chunk
+8C041768	njCnkEasyPlist	func	(p, vtype, near, vbuf): runs a polygon list: blend, tiny (texture), material, cache, strips (njCnkEasyTexture, Polygon, Bump and the Clip ones when near is not 0)
+8C041CD2	njCnkEasyDrawModel	func	(model): the clip test, the vertex list and the polygon list; -1 when clipped

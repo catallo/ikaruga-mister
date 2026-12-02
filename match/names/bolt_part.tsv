@@ -1,0 +1,6 @@
+8C0D4D9C	bolt_shot_step	func	a shot part's step: 60 frames waiting, then a bolt every 4 frames at the ship's angle for 40 frames, then it moves on
+8C0D4E5C	bolt_shot_make	func	(src): makes a shot part (FUN_8c0d4908): its step, velocity (0, -0.25, 0), its count 0
+8C0D4EA8	bolt_sway_step	func	a sway part's step: its speed sways toward its side, then it shoots bolts for 60 frames, aims at the ship, moves on
+8C0D5024	bolt_sway_make	func	(src): makes a sway part (FUN_8c0d4908): its step, velocity (0, -0.95, 0), its count 0
+8C0D5070	bolt_rise_step	func	a rising part's step: its vy goes up 0.04 a frame until 0, then it moves on
+8C0D50C8	bolt_rise_make	func	(src): makes a rising part (FUN_8c0d4908): its step, velocity (0, -1.75, 0), its count 0

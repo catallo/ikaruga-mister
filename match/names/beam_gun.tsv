@@ -1,0 +1,2 @@
+8C0B0330	beam_gun_draw	func	a beam gun's draw (task beam_gun_draw, list 3): its model at its place, turned; a gun the model does not come out of adds its hit object
+8C0B03D0	beam_gun_update	func	a beam gun's update: drifts down; fires a beam once it is above its stop height, then sounds; ends when below 0 and drawn

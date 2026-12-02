@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0CF994	side_ctl_update	func	(work): the side controller's update: 0 the camera let go and the sides taken (frame 24), 1 the sides follow their ships (glows and spins grow), 2 the spins and the burst waves, 3 the strips and the fade out, 4 the fire and the stage cleared, 5 the fades, 6 all lists freed and the stage's objects e

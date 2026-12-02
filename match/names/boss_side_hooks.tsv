@@ -1,0 +1,3 @@
+8C0AD374	boss_side_before_none	func	node 3's before routine: nothing
+8C0AD378	boss_side_turn_before	func	node 4's before: njRotateY (0, the side's +0x70 less 0x8000)
+8C0AD5AC	boss_side_end	func	the side's end: DAT_8c200df8 = 0, its model closed (model_nodes_close of +0x78)

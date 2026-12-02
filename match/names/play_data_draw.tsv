@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0D2CD0	play_data_draw	func	(work): the page after a game, "--- PLAY DATA/1-PLAYER ---": the settings (difficulty, extend, stock), the "DOT-EATER" line, the total score and each chapter's score and chain; the timeout task's count (+1) is its alpha

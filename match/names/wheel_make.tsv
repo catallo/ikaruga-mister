@@ -1,0 +1,2 @@
+8C0BB3A8	wheel_end	func	the boss wheel's end (task end): its five arms' model nodes closed (work +0x208)
+8C0BB3EC	wheel_make	func	makes the boss wheel on a core (task FUN_8c0ba398 update, FUN_8c0b9418 draw, list 1, work 0x7BC): its arms' models, end, hit object, arms, five shot boxes

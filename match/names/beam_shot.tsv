@@ -1,0 +1,2 @@
+8C0A9E7C	beam_shot_make	func	makes a beam shot from the spec (shot_model_make, 6 extra bytes; kind 0 or 1 sets its speed, fade and sound); returns it
+8C0A9CD8	beam_shot_update	func	a beam shot's update: its beam made past 100 steps, its one-shot and fade, its speed's growth

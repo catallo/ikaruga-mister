@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0CE85C	strip_3d_draw	func	the 3D strip's draw (task 8C0CE8F0, work 0x3C4): when its count (+4) is above 1, its vertices from +0xB0 with the sprite 0x10C00

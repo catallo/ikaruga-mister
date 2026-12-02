@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C09FD10	intro_draw	func	the opening's draw: the flash's glow at the place (its size swung by rand_f, three sprites with the flash's alpha), the glow of the lights from frame 270
+8C09FED0	intro_end	func	the opening's task end: its path is freed (path_free)
+8C09FEDC	intro_create	func	makes the opening's task (intro_update, intro_draw, work 0x148, list 5): the path opened and at 0, the camera's goal, the spins' matrix, the delay 60; then stage_end_set(1) and the banner

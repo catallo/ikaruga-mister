@@ -1,0 +1,3 @@
+8C0C6B44	spark_piece_make	func	a spark's piece: piece_create at the spark's +0x180 with size 1.001 and flags 7 (4 when wide), bit 0x80; the grow pair 8C114484
+8C0C6488	spark_fan_step	func	a spark's step, a fan: its arc from its side's places (sine, angle +0x80 a frame), then five wisps at each fire time (table 8C114470) at its aim, and its aim turns toward its place
+8C0C690C	spark_aim_step	func	a spark's step, an aim: its arc, then one wisp at speed 0.5 at each fire time (table 8C11447C) at its aim, turned by a random angle about 0x2800

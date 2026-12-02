@@ -1,0 +1,2 @@
+8C0AAC8C	boss2_swing_ctl_update	func	the swing controller's update (task list 3, work 0xD8): two spiral shots, then eleven swings twice, then ends at frame 0x73B
+8C0AAE58	boss2_swing_ctl_make	func	makes the swing controller (task boss2_swing_ctl_update, list 3, work 0xD8): its swing spec and two shot specs from the stage data

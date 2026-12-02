@@ -1,0 +1,8 @@
+# address	name	kind	comment
+8C08B020	area_rotate	func	turns an area's vertices by an angle into its points, then its box (area_bounds)
+8C08B0A4	area_add	func	adds an area to the probe list, at a place (x, y); 12-byte entries, count in area_count
+8C08B0DC	area_test	func	1 when a point (relative to the area's place) is inside its outline (xor flags bit 0), else 0
+8C08B1E4	area_probe	func	the first area of the list that a point is in: 1, else 0 (the shots' hit probe)
+8C08B23C	area_clear	func	empties the list of areas
+8C1FF7D8	area_entries	data	the probe list: 12-byte entries (x, y, area), up to 255
+8C1FFDD8	area_count	data	how many entries area_entries has (a byte)

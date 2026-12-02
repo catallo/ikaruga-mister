@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C062B10	sdPstmStop	func	the port stopped: each slot's stop command queued (0x22), then its work stopped; a refused command stops the rest
+8C062BC4	sdPstmStopWrk	func	the port's work stopped: the sound memory's stop when the port is on it, each slot's stop flag set and its position and count cleared

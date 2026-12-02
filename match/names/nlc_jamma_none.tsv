@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/nlc_jamma_none.c: the JAMMA information when no I/O board answers)
+8C074C94	nlaJAMMANoNodeInfo	func	(): no board answered: the output bytes cleared and DIRC set to 0x77, node 0 takes the ID string at DAT_8c13c9dc as its name, with the default switches (2, 11, 2), coin 2, analog 8

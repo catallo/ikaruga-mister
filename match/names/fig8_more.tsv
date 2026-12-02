@@ -1,0 +1,2 @@
+8C0C6BAC	fig8_shape_step	func	the figure-eight controller step in its shape phase: its sway, waves of wisps from the shape, the fans at frame 0x105, the rock of its turn and the aimed waves
+8C0C7EB4	fig8_make	func	makes the figure-eight controller: its task (update 8C0C7148, draw fig8_draw), model 0x30000 nodes with their hooks, nine hit objects, its place and turn

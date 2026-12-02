@@ -1,0 +1,8 @@
+# address	name	kind	comment   (match/src/nj_cnk_vertex.c: the Easy chunk model's vertex lists)
+8C11EFD0	nj_cnk_vlist	data	the vertex list being drawn: count, vertices, the screen-vertex buffer entry (cached address, store-queue address)
+8C04123C	njCnkEasyVertexV	func	(light): vertices x y z to screen entries x y 1/zn 1.0; returns how many have zn <= 1
+8C0412B8	njCnkEasyVertexV1	func	(light): as V, 4 floats a vertex
+8C041334	njCnkEasyVertexVD8	func	(light): x y z and a colour word; the colour is the entry's fourth word; fmac
+8C0413B0	njCnkEasyVertexVN	func	(light): x y z nx ny nz; the fourth word is the light intensity (at least the ambient); fmac
+8C041478	njCnkEasyVertexVN1	func	(light): as VN, 7 floats a vertex, no fmac
+8C041540	njCnkEasyVertexVND8	func	(light): x y z, a normal, a colour word; the colour is the fourth word; fmac

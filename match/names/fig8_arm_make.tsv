@@ -1,0 +1,1 @@
+8C0CC384	fig8_arm_make	func	(speed, kind, place, angle, turn): an arm bolt made at place (its centre there, radius 5 growing by speed a frame, angle and turn as given, sprite 0x1030C), its hit object of team kind (hp 1, power 1); the task or 0

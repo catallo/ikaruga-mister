@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C09077C	stage_event_check	func	the record at the events task's place: 0 while it is not due (its flags against the stage position and the frame counts); else the records to go on, after its routine (watched when bit 0x800 is set)
+8C090890	stage_events_update	func	the stage events' task (list 3): walks the records while they are due, ends at one with the end flag; the frame counts go up when none is due
+8C0908FC	stage_events_create	func	makes the stage events' task (list 3, work 0x10) at a table's first record

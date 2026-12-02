@@ -1,0 +1,6 @@
+8C09819C	boss_path_point	func	the boss path: the place (x, y, z -5) for t (fr4, 0 to 1): a track of 167 units, out and back (boss_move.c)
+8C098234	boss_swing_rot	func	the boss turns about x by its phase: a swing (njRotateX, 6144 at its middle; boss_move.c)
+8C098280	boss_swing_move	func	the boss moves and turns by its phase: y 0.4 f, z -6.2 f, x turn -4096 f (boss_move.c)
+8C098450	boss_pose_init	func	the boss's angles from the stage state (x negated) and its height (20 - a stage value - 5)
+8C09849C	boss_pose_timer_update	func	a boss timer: when the boss height is above its time, the boss goes on to its next part (8C098B48) and the timer ends
+8C0984D4	boss_pose_timer_make	func	makes a boss timer (task boss_pose_timer_update, list 4, work 0xC) for a boss, a kind and a time

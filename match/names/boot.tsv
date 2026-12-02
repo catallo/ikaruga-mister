@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0808B4	boot_title_draw	func	mode01_boot: the boot screen's lines: "Ikaruga Ver %s" (8C0DD98C), "(C) Treasure,2001", "Now,System is starting..." (text_printf at column 1, lines 1, 2, 4)

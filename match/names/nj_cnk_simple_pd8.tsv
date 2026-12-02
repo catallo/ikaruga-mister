@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_pd8.c: the Simple polygon strips with a diffuse colour, near clipped)
+8C049CA8	njCnkSimplePolygonD8Clip	func	(strips, vbuf, flags, out): as D8, with the near clip

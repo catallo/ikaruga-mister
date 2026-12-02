@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C060D04	sdMidiServer	func	the MIDI server, once a frame: each open port's four ramps (volume, pan, speed, pitch) step, and the driver is told when a value's high byte changes

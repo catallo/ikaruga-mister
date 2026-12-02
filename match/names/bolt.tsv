@@ -1,0 +1,7 @@
+8C0910FC	bolt_update	func	a bolt's update: ends past the field's edges (30 by 40, plus its margin), when its anim ended (FUN_8c090d34), or in an area or stage flag (FUN_8c09093c); else flies by its speed, its counter up every other frame (task bolt_create, work 0x74)
+8C09120C	bolt_create	func	makes a bolt (task bolt_update, draw FUN_8c091028, work 0x74, list 4): kind, sub, the anim's byte, place (size: its z or 1.0005), speed, param6; flags by sub and the anim byte
+8C091320	bolt_aim	func	a bolt at a place flying at a speed at an angle (polar_point through the identity matrix); the angle is also param6
+8C091394	bolt_aim_a	func	bolt_aim with kind 0x10404 and sub 0
+8C0913BC	bolt_fire	func	a bolt at a place flying at a given speed (kind 0x10508, sub 0)
+8C0913E4	bolt_aim_b	func	bolt_aim with kind 0x10508 and sub 0
+8C09140C	bolt_aim_c	func	bolt_aim with kind 0x10504 and sub 0

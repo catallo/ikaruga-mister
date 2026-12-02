@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/nj_cnk_easy_bump.c: the Easy chunk model's bump-mapped texture strips)
+8C03FF74	njCnkEasyTextureBump	func	(scale, strips, vbuf, flags, out): the bump-mapped textured strips, not clipped; returns the next block
+8C040288	njCnkEasyTextureBumpClip	func	(scale, strips, vbuf, flags, out): the same with the near clip (njCnkEasyTextureBumpNearClip)
+8C11EA6C	nj_cnk_bump_col	data	Uint32: the bump light word of the last Clip (block word 7); the near clip reads it
+8C11EA70	nj_cnk_bump_lt	data	Uint32: the colour word of the last Clip (block word 6); the near clip reads it

@@ -1,0 +1,2 @@
+8C0B53C4	rotor_blade_update	func	a rotor blade's update (task list 3, work 0x60): ends with the rotor; makes two pieces when the rotor goes, ends when it fades; angle = rotor base + offset
+8C0B533C	rotor_blade_draw	func	a rotor blade's draw: its model 0x40005 in the rotor's matrix, at (0, -4, 0), scaled by the rotor's size

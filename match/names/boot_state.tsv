@@ -1,0 +1,14 @@
+# address	name	kind	comment   (match/src/boot_state.c: the state set-up and the menus of the boot to the title)
+8C080A20	attract_on	func	the scene after a game's end: play_mode 0, g_attract_q 1, stage_state_q no_pause 0, the sound on when the coin settings say so
+8C080A58	stage_marks_reset	func	stage_state_q unk_1c (six bytes) to -1 (score.c: the ranking's state)
+8C080A74	player_join	func	(player): player_init(-95), the backup's control and buttons into the stage's, the player who joined last, 8C174DF4 1, 8C174DEC 0 (title.c, pause.c)
+8C080AF4	menu_reset	func	the title menu state reset: the stack empty (depth), the cursor and the state to 0 (mode01_boot calls it; title.c)
+8C080B04	settings_draw	func	the settings lines on the title: DIFFICULTY/, EXTEND/ (and the second line), PLAYER STOCK/, drawn by text_draw (title_fade_draw calls it)
+8C080C34	title_fade_draw	func	(work): the title's fade each frame once bank 2 is loaded: fade_now 10 a frame towards fade, fade_set, the logo sprite while not full, the settings
+8C080CF8	menu_push	func	the menu's cursor and state pushed on its stack (8C1E7D14), depth one more
+8C080D20	menu_pop	func	the menu's depth one less, the cursor and state popped from its stack
+8C080D48	menu_cursor	func	(unused, lo, hi): the pads' up (0x10) and down (0x20) move the menu cursor, wrapping; a sound each move; nothing while 0xC0 is held
+8C080DC8	game_reset	func	a new game's state: play_players_q, the stage counters cleared, player_stats_clear 0 1 2, the practice flag, 8C174DFC 1, 8C174DF8 0
+8C080E4C	title_start_input	func	(work): the title screen's Start with a credit starts the game (player_join, menu state 6); else the timer, and past 900 frames the attract demo
+8C080F6C	player_stats_clear	func	(player): the player's score, chains, chain maximum cleared (players 0 and 1), and its six play records (8 bytes each)
+8C080FD8	player_init	func	(player): its bit in play_mode (none if negative), player_stats_clear, the score from unk_06 (at most 9), the extend's next score, the stock less one, power, chains, over cleared

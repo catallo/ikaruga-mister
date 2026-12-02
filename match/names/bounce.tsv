@@ -1,0 +1,4 @@
+8C0A790C	bounce_part_make	func	makes a bouncing part (part_b, step 8C0A7810, height 30, x = +-(|along| + 5) by side, x speed 0.25 (-0.25 for side 1)); flag at its init +0x38
+8C0A79B8	bounce_task_update	func	the bounce controller's update: waits for height -46, then each 128 frames makes a set of parts (phases 0 to 8; ends at 9); height += vy
+8C0A7B18	bounce_task_start	func	starts the bounce controller (bounce_task_update, list 3, work 0x50); its vy from the caller's +0x18, span 75
+8C0A7BD0	spin_piece_make	func	makes a spinning piece (6DF8 task, update 8C0A7B9C): its speed, its spin (+0x3A << 4, negated by +0x3B) in its extra room, and its flak by kind (+0x39)

@@ -1,0 +1,5 @@
+# address	name	kind	comment
+8C0D4480	mode11_handler	func	mode 11 starts: SFX_ST03.BIN (1), fade in 90 frames, players 3, stage script 8C115BA4, next scene 6 (4 in the attract), demo header in the attract, sound 0x10B
+8C0D4120	stage_fade_out	func	the stage's end: DAT_8c175098 = 0, fade to clear at once, fade to opaque black over 90 frames
+8C0D4450	stage_snd_stop	func	the stage's end sounds: attract: one-shot port 7 stops; a game: every sound stops
+8C1160D6	s_SFX_ST03_BIN_11	data	the sound bank file name "SFX_ST03.BIN" (in the string pool at 8C1160BC)

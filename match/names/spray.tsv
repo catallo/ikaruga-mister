@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0901B4	piece_burst	func	n pieces of debris from a place spread around pos, flying out in the direction turned toward the ship on the object's side, at a speed (difficulty 1 and 2 thin them)
+8C0904D0	kill_fx	func	an enemy's kill: its chain, its bullets (FUN_8c090394), its pieces (piece_burst)
+8C090568	kill_fx_b	func	an enemy's kill with a ring of 8 bullets (bullet_burst_b), its pieces at 2.5 times the speed plus 2, and its chain

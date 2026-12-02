@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0D3CFC	mode04_handler	func	mode 4, the ranking scene's start: the set (from the backup, or the demo count), the bank RANKING, the camera, the view, the task (8C0D3308, 8C0D2188, work 0x21C) with its two rows of 21 at -268 on, the fade over 60 frames

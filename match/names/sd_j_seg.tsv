@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C05D774	FUN_8c05d774	func	starts a bank segment's transfer: the user set checked as a bank, its check sum, given to the state's handle and transferred (wait for -1)
+8C06138C	mlt_download_ex_cb	func	the MLT download's transfer callback: the bytes taken off, the next piece or segment started, or the download finished

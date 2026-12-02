@@ -1,0 +1,12 @@
+# address	name	kind	comment   (match/src/stage3_fx.c: the stage 3 script's commands and the tasks they make)
+8C0D5458	stage3_ship_make	func	the stage 3 ships' task (update 8C0D5390, draw 8C0D51F0, work 0xC, list 3): both parts' sprites not shown
+8C0D5484	stage3_ship_flag_set	func	(on): DAT_8c200e20 = on: the ships' blink (their sprite 0x50200 only in the frames with bit 1 of DAT_8c200e24 when on)
+8C0D5490	stage3_caption_draw	func	(work): a caption's draw: its alpha in draw_color_a, faded in over 15 frames and out over the last 15; its sprites id and id + 1 at its place
+8C0D550C	stage3_caption_update	func	(work): a caption's count goes up; past its frames the task ends
+8C0D5530	stage3_caption_make	func	(sprite, frames): a caption's task (update 8C0D550C, draw 8C0D5490, work 0xC, list 3): its place by the sprite (0x50300, 0x50602 and 0x50704, the others)
+8C0D55B4	stage3_pause_count	func	(work): the pause's count, in the draw (it counts while paused): at 0 pause_end is set and the task ends
+8C0D55DC	stage3_pulse_draw	func	(work): the pulse's draw: alpha in draw_color_a and the scale of DAT_8c11718c by a triangle of its frames; sprite 0x50100 there
+8C0D5678	stage3_pulse_update	func	(work): the pulse's frames go down; at 0 the task ends
+8C0D5694	stage3_fx_make	func	(kind, frames): kind 0 the pause (g_paused_q 2, count stage3_pause_count), kind 1 the pulse (stage3_pulse_update, stage3_pulse_draw); others nothing
+8C0D56F0	stage3_timer_update	func	(work): the timer's frames go down; at 0 players_dec_26 and the task ends
+8C0D571C	stage3_timer_make	func	(frames): the stage's timer: task (update 8C0D56F0, no draw, work 4, list 3)

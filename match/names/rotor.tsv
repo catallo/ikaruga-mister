@@ -1,0 +1,3 @@
+8C0B530C	rotor_make	func	makes the rotor (task FUN_8c0b42a8 and rotor_draw, list 3, work 0x154); its byte +4 0; the stage 3 script calls it
+8C0B4110	rotor_draw	func	the rotor's draw: its place less the camera's distance, turned about X; its model 0x40003 unless fading (alpha under 1 as the material); its own model 0x40002 turned by spin; its sub-model 0x40006 under 16
+8C0B4258	rotor_settle	func	the rotor's three recoil counters back to 0 by 1 on even frames (g_frame_run bit 0 clear)

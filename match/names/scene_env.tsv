@@ -1,0 +1,5 @@
+8C0D0718	scene_env_init	func	the scene's start light (angles, colours, ambient 0.3) and fog (colour 60, 70, 50, fade 0.6, fog_mode 1, on)
+8C0D081C	scene_env_make	func	the scene_env_init, then the background task (scene_env_update, scene_env_draw, work 0xC, list 0) with its model's strips
+8C0D065C	scene_env_draw	func	the background model under the camera: its two parts at its frame
+8C0D06D8	scene_env_update	func	the background: its strips scroll by (-1, 0), its frame steps 0.28
+8C0D0810	scene_env_end	func	the background task's end: its strips closed

@@ -1,0 +1,3 @@
+8C0AFFC8	gun_draw	func	a gun's draw (task gun_draw, list 3): its model at its place, turned; a gun the model does not come out of adds its hit object
+8C0B0068	gun_update	func	a gun's update: drifts down; fires sparks and debris each 16 frames while its hit point is outside the areas; bursts when shot down or in an area
+8C0B0298	gun_make	func	makes a gun (gun_update, gun_draw, work 0x84, list 3) from its spec: its parts, its velocity, set firing

@@ -1,0 +1,10 @@
+# address	name	kind	comment   (match/src/nla_flags.c: the NAOMI library's system flags)
+8C07284E	nlaGetSystemFlag	func	(): the system flags, NLA_SYSTEM_FLAG at 8C13BD80 (Sega's name; the game's credit_conf is this pointer, its SoundFlag is +4)
+8C072576	nla_sysflag_check	func	(flag *): a sound or monitor setting out of range is put back to the defaults (Japan, sound on, horizontal, 31K); returns how many were bad
+8C072692	nla_sysflag_unpack	func	(src *, flag *, country): the EEPROM's five bytes into the flags (sound and monitor in the first byte, GameID in four more; display from DIP bit 0), checked
+8C0726EC	nla_sysflag_pack	func	(flag *, dst *): the flags as five bytes (the inverse of nla_sysflag_unpack)
+8C072802	nlaSetSystemFlagForce	func	(country, soundflag, monitor, display): sets the flags by hand if they are right (0), else returns how many were bad
+8C072892	nlaCheckReleaseBootROM	func	(): the boot ROM check's flag (DAT_8c13bd78: 1 for the release ROM); set by 8C072854
+8C13BD78	DAT_8c13bd78	data	Sint32: the release boot ROM flag (1), set by the board check
+8C13BD7C	DAT_8c13bd7c	data	Uint8 nlaDIPSwitch: the DIP switches (bit 0: the display mode)
+8C13BD80	DAT_8c13bd80	data	NLA_SYSTEM_FLAG (0x14 bytes): Country, SoundFlag, MonitorType, DisplayMode, GameID[4]

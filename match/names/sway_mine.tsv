@@ -1,0 +1,2 @@
+8C0BFEEC	sway_mine_step	func	a swaying mine's step: waits, speeds its fall, sways in x by a cosine; bursts when the ship is over it (area_probe); ends when culled
+8C0C0014	sway_mine_make	func	makes a swaying mine (part_b_make, room 0x14) from the spec: its sway (base x, amp, rate, angle), timer, speed y

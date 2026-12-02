@@ -1,0 +1,9 @@
+# address	name	kind	comment
+8C1E7E88	ships_q	data	the ships' work by player: 4-byte pointers (player_create_q sets it; 8C0884A8, 8C088178 read it)
+8C087A00	player_home	func	the ship's home place: x -12.5 (player 0) or 12.5, y -40, z 0
+8C087F00	player_pair_q	func	the pair task (list 5): both ships in the game and closer than 6.25: each gets its hit values (player_hit_set) of the other, a quarter of the overlap long
+8C088004	player_pair_create	func	starts player_pair_q as a task on list 5 (work 0, state 200)
+8C0877B4	player_move	func	the ship in flight (update): the bank, the pad, the speed and drift, the clamp to the screen, the roll, and the fire when no roll runs
+8C08742C	player_fire_q	func	the ship's shots: the fire delay, the power gauge (10 a shot), the shots (one, or a pair from its sides), the special when the roll starts
+8C087A38	player_update_q	func	the ship's update by state: 0 starts, 1 comes in (sine of the angle), 2 flies (the hit probe and the burst, else player_move), 3 out 60 frames then the next life or the end of its game
+8C088294	player_create_q	func	makes the ship task of a player (update 8C087A38, draw 8C086F60, work 0x134, list 2), its state from the stage and the players in the game

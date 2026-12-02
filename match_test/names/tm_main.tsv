@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C04D528	tm_init	func	the test program's start: interrupt mask, VBlank, hardware, heap, static initialisers, frame buffer, peripherals, callbacks, file system
+8C04D624	tm_irq_mask	func	sets the SH-4's interrupt mask (SR IMASK) to the low 4 bits of its argument; returns that value shifted to bits 4-7
+8C04D644	tm_exit	func	the test program's end: the libraries closed in reverse order of tm_init, interrupt mask 15 last
+8C04D6A8	tm_static_init	func	calls the static initialisers' table (empty here), then sb_static_initializers
+8C04D6EC	tm_static_fini	func	calls the global destructors' table (empty here), then sb_destroy_global_chain
+8C04DB18	tm_snd_init	func	the sound driver's start: copies its image to a heap buffer, creates a memory block, starts the driver, sets DMA transfers

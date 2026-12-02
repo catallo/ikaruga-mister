@@ -1,0 +1,4 @@
+8C0D519C	turn_task_update	func	a turning task's update: its angle up by 1, down by 400 past 400
+8C0D5124	turn_task_draw	func	a turning task's draw: the part group (DAT_8c116e64, obj_draw_parts) at z = angle - 400, then twice at z 400
+8C0D51BC	turn_task_make	func	makes a turning task (task_create, no room, list 0) and its angle 0
+8C0D51E4	turn_task_make_jump	func	the entry the scene 11 script calls: a jump to turn_task_make

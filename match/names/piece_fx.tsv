@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C08C36C	piece_update	func	a piece: follows its parent's place (ends when the parent has), its track fades it (alpha 0x40 down, ends below 0x41), grows by 1.05
+8C08C404	piece_create	func	a piece (task piece_update, list 4, work 0x44): size, flags (kind), parent, pos, grow pair, rnd; draw by flags bit 6 or 7
+8C08C4F4	piece_spawn	func	piece_create with grow (speed, speed) and a random rnd: flags, parent, pos, speed, size
+8C08C544	shot_hit_update	func	a hit effect: its track fades it as a piece's; flies on by its velocity; grows by 1.05
+8C08C5D0	shot_hit_create	func	a hit effect at pos flying at vel (task shot_hit_update, list 4, work 0x44): kind (bit 7 the draw 8C08C2A0), scale, size

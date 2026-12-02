@@ -1,0 +1,5 @@
+8C0A9160	spark_seq_update	func	the spark sequence's update: after watch slot 1 is empty, 16 frames, then twelve sparks in two rows of six (side by side) and ends; until then its height falls 0.1 a frame
+8C0A9354	spark_seq_make	func	makes a spark sequence (task, list 3, work 0x10) at height y with its frame limit, flags and kind
+8C0A93A4	spark_seq_event_make	func	a stage event's routine (stage 2 table at 8C0EA69C, due at once): spark_seq_make at height 37.5, limit 300, flags 65, kind 0
+8C0A93C0	spark_flash_draw	func	the flash of a spark object: two sprites at each of two places, random sizes, the second in draw_color_a with top byte 0x78
+8C0A9540	spark_obj_draw	func	a spark object's draw: its model at its place (turned about X by 90 degrees), its flash and hit object while it lives, and a beam of four sprites while its length is over 0

@@ -1,0 +1,1 @@
+8C0C7148	fig8_update	func	the figure-eight controller's update: a state machine of 11 phases (arms, sides, the model's parts and shape, the bolt rings, the end blast), then its motion steps

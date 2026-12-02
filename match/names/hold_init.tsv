@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C0CF0D8	hold_side_init	func	(k, w): side k (held): its place and angles from its ship, its start, its goal and goal's angles from the tables by colour; its ship hidden
+8C114798	hold2_goal_tab	data	float[6]: the holding task's goal by colour (3 floats each)
+8C1147B0	hold2_goal_rot_tab	data	Sint32[6]: the goal's angles by colour

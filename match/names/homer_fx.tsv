@@ -1,0 +1,2 @@
+8C092114	homer_draw	func	a homing shot's draw: heading and length from its two links, its sprite stretched at its place with its hit object in list 4, then its spark
+8C0922C4	homer_update	func	a homing shot's update: ends off the field; shot it is put before the ship and gives absorbed bullets; owner gone, a hit or a stage flag burst it; else flies on, flickering, throwing sparks

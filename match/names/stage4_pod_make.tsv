@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0BCA74	stage4_pod_make	func	makes a pod of a stage 4 part (side 0 or 1: team 0x35 or 0x36; index 0 to 3, the swing's direction): task stage4_pod_update, stage4_pod_draw, 0x84, list 3; node tree 0x20006 with its start hook; hit object hp 60

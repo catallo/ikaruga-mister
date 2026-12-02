@@ -1,0 +1,3 @@
+8C07C43C	sprite_quad_plain_scaled	func	sprite_quad_plain with the scale: corners scaled and turned, at the screen position as given; returns 0; entry 15 of sprite_quads. Ghidra has it in two pieces, FUN_8c07c442 and FUN_8c07c456, and its start is 6 bytes before the first
+8C07C5F0	sprite_draw_pos	func	(flags, bank << 16 | set << 8 | sprite, pos, angle): a sprite at a position: sprite_tex, the corners from sprite_quads[flags & 0xE] with -angle, draw_blend, njDrawTexture2DEx; 1 if the corner routine says nothing to draw
+8C0DDA4C	sprite_quads	data	the 16 routines that make a sprite's corners, by flags & 15 (sprite_draw_pos takes the even ones; nothing else reads the table)

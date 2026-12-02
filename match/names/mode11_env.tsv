@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0D4160	mode11_env	func	mode 11's light and fog at its start: light angles 0xC000, 0; fog colour 128,180,205, range -100 to -800, fade 0.5; table mode, on

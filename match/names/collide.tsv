@@ -1,0 +1,33 @@
+# address	name	kind	comment
+8C08A5E4	hit_list_add	func	a hit object with hit points goes in side k's list if a bounds is in view: its node from the pool, its record (if any) placed
+8C08A71C	hit_respond	func	a hit of a on b: the power (doubled across teams) off b's hit points, the flags and team bits, the score, a place effect
+8C08A8B0	hit_pair	func	two hit nodes' places: a centre hits when both have one; else njCollisionCheckSS of the first (or centre) places
+8C08A8EC	hit_check	func	side a's nodes against side b's: pairs in range, part by part; the first touching part pair is a hit (hit_respond)
+8C08AB18	hit_frame	func	the collision frame (task, list 3): the place effect's sound, the flags cleared, the sides checked 2/3, 1/4, 4/0, 3/0
+8C08ABBC	hit_start	func	the collision's start: the frame task and the list's task made, the lists, areas and records cleared
+8C08AC44	hit_nearest	func	the hit record nearest a point (in the camera's view, mode halves x); the nearest with cost under its hit points, else the nearest; 0xFF for none
+8C1FDED8	hit_recs	data	the 200 hit records (0x20 bytes each)
+8C1E7EA4	hit_lists	data	the hit lists: side k's head at word 2k+1, its tail at 2k+2 (word 0 is the place's z)
+8C1E7ED0	hit_node_pool	data	the hit nodes (0x1C bytes each)
+8C1F5ED0	hit_node_next	data	the next free hit node
+8C1F5ED4	hit_place_pool	data	the place blocks (x, y, z, radius)
+8C1FDED4	hit_place_next	data	the next free place block
+8C1E7E94	hit_fx_wait	data	frames to wait before the next place effect's sound
+8C1E7E98	hit_fx_kind	data	the place effect waiting: 0 none, 1, 2 or 3
+8C1E7E9C	hit_fx_pos	data	the place of the waiting effect (x, y, z)
+8C0E0420	hit_last_rec	data	the hit record hit last this frame (0xFF: none)
+8C0E0424	hit_part_step	data	how far a part's place moves on, in words, by its kind (4 for kinds 0 and 1)
+8C0E0430	hit_fx_snd	data	the sound of each place effect kind (1, 2, 3)
+8C08A6E8	hit_clear_flags	func	every hit object's flag (byte 3) cleared, over the five sides' lists
+8C08AADC	collide_init	func	the sides' lists emptied, the hit node pool and the place block pool reset
+8C08ADB0	hit_bump	func	a record's cost up by 10 when its hit object's team is the side (else 0x14)
+8C08ADF0	hit_drop	func	a record's cost down by 10 (or 0x14), as hit_bump
+8C08AE30	hit_pos	func	a hit record's place (x, y, z)
+8C08AE44	hit_sweep	func	the hit records (list 3 draw): a record whose entity is dying is freed; else its flag is cleared while alive
+8C08AE9C	hit_new	func	a free hit record for work (flag and cost clear); 0xFF when all 200 are in use
+8C08AEF4	hits_create	func	the 200 records freed; the sweep task (draw hit_sweep, list 3) made
+8C08AF48	hit_live	func	a record is in use, flagged, and its hit object hittable (kind 0x80 clear)
+8C08AF8C	hit_used	func	a hit record is in use
+8C08A84C	place_fx_request	func	asks for a place effect at (two words): kind 3 always, 2 when none of 2/3 waits, 1 when none waits
+8C08AFA8	box_fit	func	a box's bounds: least and most x and y of its points (x, y pairs at pts)
+8C08B00C	box_init	func	a box of count points (pts), flags 0, its bounds fitted

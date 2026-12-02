@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_pnc.c: the Simple polygon's near clip)
+8C04D638	njCnkSimplePolygonNearClip	func	(ambient, sign, a, b, c, out): one facing triangle cut at the near plane, as 3 or 4 store-queue blocks; returns the next block

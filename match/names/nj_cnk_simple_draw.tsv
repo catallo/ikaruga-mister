@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_draw.c: the Simple chunk model's draw routines)
+8C042CDA	njCnkSimpleDrawModel	func	(model): the model draw of the Simple single-light set: off the view (clip flag and radius) returns -1; else the vertex list (njCnkSimpleVlist) and the polygon list (njCnkSimplePlist); returns 0
+8C0438F2	njCnkSimpleMultiDrawModel	func	(model): the model draw of the Simple multi-light object tree: off the view (clip flag and radius) returns -1; else the depth queue flag, the vertex list and the polygon list; returns 0
+8C0439A8	njCnkSimpleMultiDrawObject	func	(object): the object tree's draw with njCnkSimpleMultiDrawModel (njCnkTransformObject)
+8C042D30	njCnkSimpleDrawObject	func	the object tree drawn with the Simple chunk model draw (njCnkTransformObject with njCnkSimpleDrawModel)

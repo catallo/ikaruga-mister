@@ -1,0 +1,8 @@
+8C08B2BC	bullet_draw	func	an enemy bullet's draw: its place, its glow (draw_color_b), its sprite by phase (task 8C08B44C, work 0x48)
+8C08B44C	bullet_update	func	an enemy bullet's update: phases 0 to 2 (life, glow, fading out), its track, size, place, speed and turn (work 0x48, made by bullet_create)
+8C08B5FC	bullet_create	func	makes an enemy bullet (task 8C08B44C/8C08B2BC, work 0x48, list 4 or 0 with flag 0x10): flags 0x10 own place, 0x20 starts at frame 4, 0x40 effect, 0x80 fades out; track by flags & 3
+8C08BAF4	bullet_ring	func	a ring of bullets round a place: count of them, radius out, speed plus jitter along each angle, size and drag (flags to bullet_create)
+8C08BCAC	bullet_ring_a	func	the ring with flags 2 and size 1, drag 0.95 (tail-jumps to bullet_ring)
+8C08BCC8	bullet_ring_fade	func	the ring with flags 0x82: its bullets fade out (tail-jumps to bullet_ring)
+8C08BCE8	bullet_burst_a	func	a burst: a bullet with its wave, a ring of 7, 4 x 8 sparks and 40 sparks (vel may be 0)
+8C08BE38	bullet_burst_b	func	a burst with count bullets in the ring, scaled by a (wave, sparks speed) and a bullet of size 4 * size

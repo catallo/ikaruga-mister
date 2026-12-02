@@ -1,0 +1,4 @@
+# address	name	kind	comment
+8C061068	mlt_set_mode	func	sets a handle's mode (+0x68) to 0 or 1; NO_INIT without the library, HANDLE_NULL for a null handle
+8C0611AC	mlt_download_ex_work	func	the work of sdMltDownloadEx: the MLT header's segments into the state, their sound memory blocks, the first transfer
+8C061180	sdMltDownloadEx	func	the multi-unit download of a memory block's data (SDK sdMltDownloadEx); its error to the trap

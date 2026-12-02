@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C0C0B34	spread_wave_close	func	a ring at the place and angles (wave_create, 31): inner radius 20 closing by 0.8333333 a frame, alpha from 0 rising by 10; colour byte in the sprite
+8C0C0BE4	spread_wave_burst	func	a ring at the place and angles (wave_create, 31): radius 0 growing by 1.125, outer 20 growing by 0.875; alpha 255 falls by 8 after 50 frames

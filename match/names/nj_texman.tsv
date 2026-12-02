@@ -1,0 +1,10 @@
+# address	name	kind	comment
+8C11ECC8	nj_tex_state	data	NJ_TEXSTATE *: the texture state (its current texture list at +0x28, the TSP and texture words at +8 and +0xC)
+8C11ECF0	nj_tex_flags	data	the word njCreateTextureSurface tests bit 0x100 of (the small VQ area's kind)
+8C11EF48	_nj_texmanage	data	NJS_TEXMANAGE *: the manage entries (0x18 bytes each; njInitTexManage)
+8C11EF4C	_nj_texmanagesize	data	the count of manage entries
+8C11EF50	_nj_texsys	data	NJS_TEXSYSTEM *: the texture systems (0x28 bytes each; njInitTexSystem)
+8C11EF54	_nj_texsyssize	data	the count of texture systems
+8C11EF84	_nj_palette_mode_	data	the palette mode (njSetPaletteMode)
+8C11EF88	_nj_palette_bpp_	data	the palette's bits per entry: 16, or 32 for mode 6 (njSetPaletteMode)
+8C05C1B8	nj_upper_str	func	the string at p made upper case in place (letters a to z by _ctype); the end of it is given back

@@ -1,0 +1,3 @@
+8C0A7FA4	ship_part_make	func	(src, owner): a family C part made at a ship: its extra room (speed 0.75, the ship by aim_player_index of its place, that ship's place, owner, the frames from src +0x39); step 8C0A7D50; flung along the ship's heading
+8C0A7D50	ship_part_step	func	(work): a ship part's step (PartC, extra ShipPartExtra): held to its ship, turned toward it and flown; ends (1) once let go and culled; owner (task) ending lets go
+8C0A8064	part_b_spin_step	func	(work): a spinning family B part's step (PartB, extra SpinExtra): turns to the heading, flies at a wobbling speed; state 1 and 2 turn its step up then down; 1 once culled past state 0

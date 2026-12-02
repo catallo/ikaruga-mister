@@ -1,0 +1,11 @@
+8C0B258C	spoke_arm_draw	func	an arm's draw: its model at its place (flags and angles), in side 3's hit list unless culled; two flash sprites at its matrices
+8C0B27DC	spoke_arm_update	func	an arm's update: stage event; no hit points: kill burst, sound, ends; else its step, its four points, the motions (bolts and follows, flash spins, seekers and pieces), motion_step
+8C0B2DD8	spoke_arm_make	func	makes an arm (task spoke_arm_update and spoke_arm_draw, list 3, work room + 0x13C): part_make from the spec, state 0, speed 0; returns it or 0
+8C0B2EA8	spoke_arm_state	func	an arm's step (state at +0x68): falls to -15, rises, is pushed in x (side 0 to -x), then slows; ends (returns 1) once culled
+8C0B3040	spoke_arm_spec_make	func	makes an arm from a 0x40-byte spec: room 8, step spoke_arm_state, speed (0, spec +0x18, 0), extra (side +0x39, float +0x1C)
+8C0B30A4	spoke_ctl_update	func	the spoke controller's update (list 3, work 0x48): waits; aims and spawns pods once no part is left; ends by its timer
+8C0B31FC	spoke_ctl_make	func	makes a spoke controller (spoke_ctl_update, list 3, work 0x48): parts left, timer
+8C0B32AC	spoke_track	func	a spoke's place: its two orbits under the identity matrix, added to where it was made; its velocity
+8C0B336C	spoke_step	func	a spoke's step (family B): eases in, waits for its controller, flies out; ends when culled
+8C0B34B8	spoke_part_dying	func	a spoke's dying: takes one off its controller's parts left
+8C0B34D0	spoke_make	func	makes the spokes from a 16-word spec: a controller and twenty-four parts in twelve rows of two

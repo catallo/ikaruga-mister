@@ -1,0 +1,3 @@
+8C05C1A8	njTan	func	(angle): the tangent of the angle (fsca: sine over cosine), returned in fr0
+8C05ACC0	njSetPerspective	func	(ang): the screen distance and aspect (dist, xad, yad, ooxad, ooyad) for the field of view ang
+8C055B60	njControl3D	func	(flag): the mode flags (nj_flags)

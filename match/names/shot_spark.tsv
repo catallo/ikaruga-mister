@@ -1,0 +1,4 @@
+8C0A7348	edge_spark_make	func	makes an edge spark: a part (part_b_make, extra 2) at (x, y) with its flag; its speed 0.25 toward the middle and -0.1 down
+8C0A724C	edge_spark_step	func	an edge spark's step: moves on; at 11.5 it stops and falls, holds 154 frames, then goes inward; ends when culled
+8C0A73CC	shot_edge_update	func	a piece's edge sparks (work holds the piece): when the piece has gone, two sparks at x 35 and 50 (y + 11.5), else ends below -20
+8C0A7810	bounce_part_step	func	a bouncing part's step: bounces off the sides at 22.5, then when the area probe finds it bursts it (kill_burst) and makes a sound

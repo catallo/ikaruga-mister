@@ -1,0 +1,2 @@
+8C0AD954	satellite_update	func	a satellite (boss part) update: ends with its parent; its stage event; when the event starts it bursts (the parent loses one, score up); else it moves round the parent and throws homing shots while the parent fires
+8C0ADBF8	satellite_make	func	makes a satellite (update satellite_update, draw 8C0AD7E4, list 3, work 0x80) for a parent: motion, team 0x35 or 0x36 hit object (0xF0), placed by satellite_place

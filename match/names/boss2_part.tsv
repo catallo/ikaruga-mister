@@ -1,0 +1,6 @@
+8C0AA548	boss2_part_end	func	a part's end: stops its one-shot sound (+0x70) and its MIDI sound (+0x71)
+8C0AA424	boss2_part_point	func	places the part's point (place, +0x74): the constant point from the data taken through its matrix (its place, turned about Z)
+8C0AA360	boss2_part_draw	func	the part's draw: its model (motion at its frame) at its place and angles; its hit object in side 3 when drawn
+8C0AA484	boss2_part_update	func	the part's update (task boss2_part_make, list 3): stage event; burst and end when its hit points are out; else its mover, its place and its motion
+8C0AA570	boss2_part_make	func	makes a part (task boss2_part_update, draw boss2_part_draw, work 0x88 + extra, list 3) from a spec: its common part, its track block at +0x88
+8C0AA614	boss2_part_track	func	the part's mover (+0x80): runs its track (motion wind-down, sounds, the fade) and its three phases; ends when culled in phase 2

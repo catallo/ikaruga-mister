@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_bump.c: the Simple chunk model's bump-mapped texture strips, not clipped and clipped)
+8C04DC64	njCnkSimpleTextureBump	func	(ambient, scale, strips, vbuf, flags, out): the facing triangles of a bump-mapped textured strip chunk; the blocks' words 6 and 7 the bump light
+8C04E02C	njCnkSimpleTextureBumpClip	func	(ambient, scale, strips, vbuf, flags, out): as Bump, with the near clip
+8C11EAC0	nj_cnk_simple_bump_fn	data	Uint32: the bump light word of the clipped strips (block word 7; the near clip reads it)
+8C11EAC4	nj_cnk_simple_bump_lt	data	Uint32: the bump colour word of the clipped strips (block word 6; the near clip reads it)

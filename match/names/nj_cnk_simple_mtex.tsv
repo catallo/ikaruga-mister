@@ -1,0 +1,10 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_mtex.c: the Simple multi-light chunk model's textured strips)
+8C0458BC	njCnkSimpleMultiTexture	func	(scale, m0, o0, o1, o2, strips, vbuf, flags, out): the facing textured strips of the multi-light set as two blocks a vertex; returns the next block
+8C045F4C	njCnkSimpleMultiTextureDiff	func	(scale, m0, m1, m2, m3, o0, o1, o2, strips, vbuf, flags, out): the facing textured strips of the set's diffuse form as two blocks a vertex; returns the next block
+8C046744	njCnkSimpleMultiTextureDiffEnv	func	(m0, m1, m2, m3, o0, o1, o2, strips, vbuf, flags, out): the environment strips of the diffuse form; returns the next block
+8C0479E8	njCnkSimpleMultiTextureEnv	func	(m0, o0, o1, o2, strips, vbuf, flags, out): the environment strips (the uv scroll here, else _njCnkSimpleMultiTextureEnv at 8C047D18); returns the next block
+8C045B20	njCnkSimpleMultiTextureClip	func	(scale, m0, o0, o1, o2, strips, vbuf, flags, out): njCnkSimpleMultiTexture with the near clip (a triangle with a vertex not in front ends the strip; one in front and facing is cut by the game's textured NearClip); returns the next block
+8C0462CC	njCnkSimpleMultiTextureDiffClip	func	(scale, m0, m1, m2, m3, o0, o1, o2, strips, vbuf, flags, out): the Diff form with the near clip; returns the next block
+8C046AC4	njCnkSimpleMultiTextureDiffEnvClip	func	(m0, m1, m2, m3, o0, o1, o2, strips, vbuf, flags, out): the Diff environment form with the near clip; returns the next block
+8C047F54	njCnkSimpleMultiTextureEnvClip	func	(m0, o0, o1, o2, strips, vbuf, flags, out): the environment form with the near clip (the uv scroll inline, else 0.5); returns the next block
+8C047D18	njCnkSimpleMultiTextureEnvNoScroll	func	(m0, o0, o1, o2, strips, vbuf, flags, out): njCnkSimpleMultiTextureEnv's no-scroll form (nj_flags bit 17 clear), the game's _njCnkSimpleMultiTextureEnv: uv at 0.5 and the normal's; no skip words after a strip's last vertex; returns the next block

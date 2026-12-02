@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0635C8	sdShotOpen	func	opens a one-shot port: its handle from the module open, the ports open (state +0x38) counted up

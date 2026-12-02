@@ -1,0 +1,6 @@
+# address	name	kind	comment   (match/src/nj_calc_line.c: the line vertices from a line's ends)
+8C055F2C	njCalcPoint3DLine	func	(vtx, buf, count): the 3D line strip's points through the XMTRX into buf; returns the count on one side
+8C055FA4	njCalcLine3D	func	(buf, n, size): the 3D line strip's segments
+8C056060	njCalcLine3DClip	func	(buf): one 3D segment: made, cut at the near plane, or dropped
+8C055DEC	njCalcLine2D	func	(vtx, col, n, size): n segments of a 2D line strip, two blocks each (colour col in fr4)
+8C056130	njCalcLine3DNearClip	func	(v): one segment cut at the near plane, screen-mapped, two blocks

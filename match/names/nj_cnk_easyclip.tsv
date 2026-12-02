@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_easyclip.c: the Easy chunk model's strips with the near clip)
+8C03F728	njCnkEasyPolygonClip	func	(strips, vbuf, flags, out): the plain strips as triangles: those in front as they are, the others cut by njCnkEasyPolygonNearClip
+8C040A5C	njCnkEasyTextureClip	func	(scale, strips, vbuf, flags, out): the textured ones; the cut gets the u, v of the three vertices

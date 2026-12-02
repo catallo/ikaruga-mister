@@ -1,0 +1,4 @@
+8C0BFBD8	trail_spark_step	func	a trail spark's step: its speed gains its extra, it moves and turns (rot 4096 times speed x); ends when it is low and culled
+8C0BFC58	trail_spark_make	func	makes a trail spark (part_a_make, room 8) from the trail task's spec: place, speed, step trail_spark_step, extra from the spec
+8C0BFCB8	trail_task_update	func	a trail task's update: every 8 frames a spark (two at a time on every other 8 frames, to either side); its left count down, ends at 0
+8C0BFDB0	trail_task_make	func	makes a trail task (trail_task_update, list 3, work 0x44): a copy of the spec, frame 0, left count from the spec; returns 0

@@ -1,0 +1,3 @@
+# address	name	kind	comment   (match/src/nj_cnk_texclip.c: the near clip of the 3D textured strip)
+8C056E50	njTextureClip3DP	func	(buf, n, out): the strip of screen vertices as triangles: those in front as they are, those across the near clip through njTextureNearClip3DP; returns the next block
+8C056FF0	njTextureNearClip3DP	func	(a, b, c, out): a triangle cut at the near plane (colour bytes interpolated) as a strip of 3 or 4 blocks; returns the next block

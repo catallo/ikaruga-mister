@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C0D1F60	rank_text_draw	func	(flags, pos, text): the ranking's text as sprites: capitals and [ as sprites c + 0x1FFBF, digits c + 0x117D0; 16 along an I, 24 for the rest (as sprite_text_draw)

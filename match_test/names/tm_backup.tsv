@@ -1,0 +1,7 @@
+# address	name	kind	comment
+8C04F62C	tm_backup_wait	func	waits for the hardware flag (FUN_8c048afa) and returns 0
+8C04F648	tm_backup_probe	func	gives the version string and the backup area to mwPlyPreInitSofdec; 0 if it gave 0, else -1
+8C04F67C	tm_backup_default_settings	func	sets the settings bytes at 0x10 to 0x1A of the backup area
+8C04F6E0	tm_backup_init_table	func	fills the 4 x 12 x 20 table of 16-byte records at the start of the backup area
+8C04FA08	tm_backup_clear_counts	func	sets the book-keeping words at 0x3C1C to 0x3C84 of the backup area
+8C04FA74	tm_backup_init	func	copies the version string into the backup area and sets up its settings, table and counts

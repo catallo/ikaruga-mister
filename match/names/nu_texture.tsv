@@ -1,0 +1,11 @@
+# address	name	kind	comment
+8C06F218	nu_work_set	func	the PVM work buffer starts at p, and its position is there too (nu_work_base, nu_work_pos)
+8C06F224	nu_work_alloc	func	n bytes taken from the work buffer: the position before them is returned
+8C06F230	nu_work_seek	func	the work position moved by n: from the buffer start (mode 0) or the position (mode 1); other modes leave it
+8C06F250	nu_copy2	func	dst, src: two bytes copied
+8C06F25C	nu_copy4	func	dst, src: four bytes copied
+8C06F36A	nu_pvm_size	func	the size of a PVM entry from the PVMH flags (30 for the name bit, 2 per category/info/bank bit, 4 for the global index)
+8C13B250	nu_work_base	data	the PVM work buffer start (set by nu_work_set)
+8C13B254	nu_work_pos	data	the PVM work buffer position (nu_work_alloc, nu_work_seek)
+8C11EF58	_nj_tex_count	data	the texture count the texture manager has entered (nuLoadSysAreaTexture bumps it)
+8C11EF60	_nj_texerr_	data	NJS_TEXERRSTAT: the last texture load error (n, globalIndex, texerr, gdstat, gderr)

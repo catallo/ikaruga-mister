@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/shape_pts.c, loop_wrap.c, stage5_events.c, stage_objs.c)
+8C0C517C	shape_matrix_save	func	saves the matrix at a shape +0x4C4
+8C0C5190	shape_points_a	func	sixteen points of a shape from the table, z zero
+8C0C51F0	shape_points_b	func	twelve points of a shape from the table, z zero
+8C0C52AC	shape_draw	func	draws a shape with its motion at its frame

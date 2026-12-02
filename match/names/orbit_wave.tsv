@@ -1,0 +1,8 @@
+8C097C2C	orbit_wave_update	func	the arms' wave's update (list 3, 0x44): on frame 20 it makes an arm (pod_spawn) of its record, three of them, then waits for the stage to pass 1150 and turns the record to the other side (orbit_wave.c)
+8C097CCC	orbit_wave_make	func	makes the arms' wave (task orbit_wave_update, list 3, 0x44) for the ship aim_player_index gives: its record at x 20 or -20, y 40, speed (0, -0.4, 0) (orbit_wave.c)
+8C097DD0	serpent_seg_draw	func	a serpent segment's draw: its model in its serpent's matrix at its row place, its place on the field, its hit object in the list once the serpent has arrived (orbit_wave.c)
+8C097EC8	serpent_seg_update	func	a serpent segment's update: ends with its serpent; its stage bar; no hit points: its kill, the serpent loses a segment, sound 6; else its shot routine (orbit_wave.c)
+8C097F84	serpent_seg_make	func	makes a serpent segment (task serpent_seg_update/serpent_seg_draw, list 4, 0x70): its row place, its turn, its hit object (team from the serpent's, 10 hit points), its shot routine (orbit_wave.c)
+8C098030	serpent_seg_shot_a	func	a segment's first shot: past its serpent's swing in, each 16 frames a wisp shot and a piece, and the serpent's sound (orbit_wave.c)
+8C0980E4	serpent_seg_shot_b	func	a segment's second shot: as serpent_seg_shot_a, the wisp turned the other way, no sound (orbit_wave.c)
+8C098318	serpent_draw	func	a serpent's draw: its place and angles, its model with its nodes at its frame, its matrix, its model, its hit object in the list when it has arrived (orbit_wave.c)

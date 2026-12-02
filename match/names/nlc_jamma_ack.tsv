@@ -1,0 +1,22 @@
+# address	name	kind	comment
+8C073924	nlaJAMMAMakeAcknowledgeIndex	func	nlaJAMMAMakeAcknowledgeIndex(node, byte, ack, com): the offset of each command's answer in the report (the command handlers); 1 if all answered, else a REPORT error
+8C0739E6	nlaJAMMAKeepCommandHead	func	nlaJAMMAKeepCommandHead(node, bytes, com): the node's recent command is these bytes then its added commands
+8C073A48	nlaJAMMAAcknowledgeCheckSub	func	nlaJAMMAAcknowledgeCheckSub(node, inf, ack): the acknowledge checked and its report copied to the node's input; 1 if good
+8C073B28	nlaJAMMAAcknowledgeCheckSub2	func	nlaJAMMAAcknowledgeCheckSub2(node, inf, ack): the acknowledge checked (no copy); 1 if good for this node
+8C073BC4	nlaJAMMACheckCoinCount	func	nlaJAMMACheckCoinCount(node, inf, coinin): the coin counts of the node's report; the rises to coinin; 1 if there was a report
+8C073D18	nlaJAMMACheckServiceButton	func	nlaJAMMACheckServiceButton(node, inf, servsw): the service switches of the players, from the node's switch report
+8C13CA94	nlaJAMMAInfo	data	NLA_JAMMA_INFO[31] (0xAC bytes each): each I/O board's information
+8C13DF68	nlaJAMMAInput	data	nlaJAMMAInput[31][512]: each board's report
+8C141D68	nlaJAMMAAcknowledgeIndex	data	char *nlaJAMMAAcknowledgeIndex[31][256]: each command's offset in the report, or -1
+8C1499E4	nlaJAMMAAddCommand	data	nlaJAMMAAddCommand[31][32]: the commands added to the node's next request
+8C149968	nlaJAMMAAddCommandBytes	data	int nlaJAMMAAddCommandBytes[31]: the bytes of the added commands
+8C149DC4	nlaJAMMAErrorAcknowledge	data	the acknowledges counted as errors
+8C149DC8	nlaJAMMAErrorReport	data	the reports counted as errors
+8C149DCC	nlaJAMMAAcknowError	data	int [31][8]: the acknowledge errors by the ACK status
+8C14A1AC	nlaJAMMAStatusError	data	int [31][8]: the command errors by the status
+8C14A58C	nlaJAMMAAutoCommandBytes	data	int nlaJAMMAAutoCommandBytes[31]: the bytes of each node's automatic command
+8C14A608	nlaJAMMAAutoCommand	data	char nlaJAMMAAutoCommand[31][32]: each node's automatic command
+8C14A9E8	nlaJAMMARecentAutoCommand	data	char nlaJAMMARecentAutoCommand[31][64]: the commands sent to each node, the acknowledge's index is made from these
+8C14B1A8	nlaJAMMACoinOld	data	int nlaJAMMACoinOld[31][4]: the coin counts kept
+8C14B398	nlaJAMMACoinFlg	data	int nlaJAMMACoinFlg[31][4]: the coin decrement flags
+8C0DD574	nlaJAMMAAckFunctionTable	data	the command handlers' table (256 pointers)

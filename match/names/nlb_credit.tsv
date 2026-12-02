@@ -1,0 +1,11 @@
+# address	name	kind	comment
+8C073358	nlaGetCreditSound	func	nlaGetCreditSound: the next credit sound from the queue (1 coin in, 2 credit up), or 0 when the queue is empty
+8C073384	nlaChangeCreditSequence	func	nlaChangeCreditSequence(pl, sequence): the player's sequence set, and the boot service works the status out
+8C073394	nlaCheckCreditEnough	func	nlaCheckCreditEnough(pl, sequence): 1 if the player has the credits for it (taken unless free play), with the backup saved; 0 if not
+8C0734A4	nlaGetCoinMeterCount	func	nlaGetCoinMeterCount(): the old JAMMA coin meters (the state's coin_meter, +0x64)
+8C0734AA	nlaCreditServiceRoutine	func	nlaCreditServiceRoutine(coinsw, coinin): the coin switches and coins go to the boot service's credit routine (8C0711BC); returns its result
+8C0734F2	nlaUpdateCreditData	func	nlaUpdateCreditData(): the credits copied to the backup memory and saved to the back-up RAM (FUN_8c072ef6, FUN_8c0708ba)
+8C13BD94	nla_credit_conf	data	NLA_CREDIT_CONF (0x44 bytes): the coin settings (credit_conf points here)
+8C13BDD8	nla_credit_state	data	the credit service's state (NlbCreditState, 0xDC bytes): sequences, credits, the sound queue
+8C13BEB4	nla_credit_status	data	the players' status bytes (four NlbCreditStatus): status 2 is enough credit to start
+8C13BECC	nla_credit_backup	data	NLA_BACKUP_CREDIT (0xE0 bytes): the credits and the sequence counts kept for the backup memory

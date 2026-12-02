@@ -1,0 +1,3 @@
+8C0CCFE4	mark_draw	func	a stage mark's draw: its place along the stage (400 a step from 535) and turn, three or five models (three in section 2)
+8C0CD0D4	mark_update	func	a stage mark's update: waits for the stage float to pass 650, then swings (count up to 128 and down to -128 every eighth frame); its angle takes the count
+8C0CD168	mark_make	func	makes a stage mark (task mark_update, mark_draw, work 0xC, list 0), state 0

@@ -1,0 +1,3 @@
+# address	name	kind	comment
+8C05DB40	sdBankIsHeader	func	sets the flag when the data starts with a sound bank header (SFOB, SFPB, SMDB, SMPB, SMSB, SOSB) and its byte 4 is 2
+8C05DA5C	sdBankDownloadCalculateCheckSum	func	adds a downloaded bank's bytes to the library's sum; at the check word, compares it with the sum (0x9000006 when different)

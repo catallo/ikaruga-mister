@@ -1,0 +1,5 @@
+# address	name	kind	comment   (match/src/nj_cnk_simple_mlist.c: the Simple multi-light chunk model: polygon list and vertex list walker)
+8C042D6C	njCnkSimpleMultiPlist	func	(p, near, vbuf): runs the polygon list of the Simple multi-light model: blend, texture, material, cache chunks; strips by colour mode and flags
+8C043792	njCnkSimpleMultiVlist	func	(list, vbuf): the vertex chunks of the Simple multi-light list into the buffer (64 bytes an index) by type through the Simple multi vertex routines; returns 0
+8C11EAA0	nj_cnk_simple_multi_diffuse	data	Float[4]: the material diffuse colour of the Simple multi-light model (a r g b)
+8C11EAB0	nj_cnk_simple_multi_ambient	data	Float[4]: its ambient colour

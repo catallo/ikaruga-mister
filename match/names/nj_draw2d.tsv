@@ -1,0 +1,7 @@
+# address	name	kind	comment   (match/src/nj_draw2d.c: Ninja's 2D polygons and their store-queue vertices)
+8C056C44	njDrawTexture2DExStart	func	(trans): starts textured 2D vertices (opaque, or translucent): the PVR colour mode, the buffer header
+8C056C72	njDrawTexture2DExEnd	func	ends the run: njEndVertex at the next vertex block
+8C056C98	njDrawTexture2DExSetData	func	(vertices, count): count textured vertices (x y z u v colour) as 32-byte store-queue blocks, then sent (pref); count at least 2
+8C0563AC	njDrawPolygon2DExStart	func	(trans): starts plain 2D vertices: the PVR colour mode, the buffer header
+8C0563DA	njDrawPolygon2DExEnd	func	ends the run: njEndVertex at the next vertex block
+8C056400	njDrawPolygon2DExSetData	func	(vertices, count): count plain vertices (x y z colour) as 32-byte store-queue blocks, then sent; count at least 2

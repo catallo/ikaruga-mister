@@ -1,0 +1,3 @@
+8C08D6CC	spin_update	func	a spin's update: ends with its owner, its stop byte or when its life runs out; life, alpha and turn go on, its place is found
+8C08D804	spin_create	func	a spin (task spin_update/spin_draw, work 0x40, list 4) for an owner, drawn in a matrix, with a random turn
+8C08D8D0	spin_create_for	func	spin_create with the flags 4, or 6 when the player's ship has side 1

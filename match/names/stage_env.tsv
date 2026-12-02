@@ -1,0 +1,3 @@
+8C094754	stage_env_1	func	stage 1's light (angles, colours, ambient) and fog (range -2500..-8000, colour 200,145,100; table mode, on)
+8C094878	stage_light_warm	func	the light's colour 0.8, 0.56, 0.4
+8C0948A8	stage_env_2	func	the second stage's light (angles, colours, ambient colour) and fog (range -3000..-10000, colour 120; table mode, on)

@@ -1,0 +1,2 @@
+# address	name	kind	comment
+8C04DBC0	tm_snd_finish	func	the sound library closed (sdSysFinish) as the test program leaves

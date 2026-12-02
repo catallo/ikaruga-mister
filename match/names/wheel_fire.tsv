@@ -1,0 +1,9 @@
+8C0BB9F8	wheel_orb_make	func	makes one of the boss wheel's twelve orbs (task list 3, work 0x88): at radius 7.5 from the wheel at its angle, its hit object team 0x35 or 0x36, its colour and scale
+8C0BBB50	wheel_place	func	a shot's place: its velocity is its move from the last place; its place is at its radius from the parent at its angle
+8C0BBBD4	wheel_aim_step	func	an aimed shot's step (part_b): at its fire frame, when beyond 225 from the ship, a wisp aimed at the ship; moves on; ends past 0x12000 or out of the box past 0x8000
+8C0BBCD8	wheel_aim_make	func	makes an aimed shot (part_b_make, list 3): at radius r about the parent at the angle, its step wheel_aim_step, fire frame fire_at
+8C0BBDBC	wheel_spin_step	func	a spinning shot's step (part_c): its angle on by its speed, turned about Z and Y, placed; ends past 0x10000 or out of the box past 0x8000
+8C0BBE84	wheel_part_make	func	makes a shot as a part_c (part_c_make, list 3): at radius r about the parent at the angle, with a step; flag 0 makes its kill 0x42
+8C0BBF74	wheel_spin_fire	func	a spinning shot (wheel_part_make with wheel_spin_step, kill 0x42)
+8C0BBF9C	wheel_wobble_step	func	a wobbling shot's step (part_c): swings about its centre, then goes on at its speed; ends past 0x10000 or out of the box past 0x8000
+8C0BC138	wheel_wobble_fire	func	a wobbling shot (wheel_part_make with wheel_wobble_step, no kill flag): its side, centre and amplitude

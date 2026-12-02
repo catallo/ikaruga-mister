@@ -1,0 +1,8 @@
+# address	name	kind	comment   (match/src/stage4_spin.c: a stage 4 spinning part)
+8C0C1EB4	stage4_spin_parts_draw	func	a spin part's draw: its owner's matrix, then the twelve parts of 8C0F6D70
+8C0C1EF0	stage4_spin_parts_update	func	a spin part's update: ends when its owner (the spin) is dying
+8C0C1F10	stage4_spin_parts_make	func	makes a spin part (task list 5, work 4, header level 0x81) whose work is the spin
+8C0C1F48	stage4_spin_draw	func	the spin's draw: its matrix turned about Y by its angle plus 8C200E14, kept in the work
+8C0C1F8C	stage4_spin_update	func	the spin's update: its angle down by 8 a frame
+8C0C1F9C	stage4_spin_make	func	makes a spin (task list 0, work 0x44): its angle 0, and its parts
+8C0C1FD4	stage4_spin_make_jmp	func	a jump to stage4_spin_make

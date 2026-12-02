@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/sd_log10.c: the sound library's log10)
+8C074E68	sd_log10_checked	func	(x): log10 of x (in_log10s, fr4 in, fr0 out); c_errno 0x44C for an infinity, 0x44D for a NaN

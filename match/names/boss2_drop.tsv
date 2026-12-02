@@ -1,0 +1,4 @@
+8C0AB5E8	boss2_drop_update	func	a drop's far piece step: counts its frames; throws a drop at state 1 and counter 0; its height goes down by its speed; ends below 0 when culled
+8C0AB584	boss2_drop_spawn	func	throws a drop from a counter room's place (part_a of 4 bytes, step boss2_drop_child, its owner kept in its room)
+8C0AB48C	boss2_drop_child	func	a drop's step: moves by its velocity; its speed across turns toward +-0.15; ends when its owner ended, or culled below 37.5 or in an area
+8C0AB69C	boss2_drop_make	func	makes a far piece that drops (boss2_far_make, 0x44 extra) from a spec: its step, speeds and counter room

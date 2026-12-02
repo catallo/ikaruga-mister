@@ -1,0 +1,2 @@
+# address	name	kind	comment   (match/src/piece_at.c: a ring piece made at a point)
+8C0C36E0	piece_at_make	func	makes a ring piece at the point in the given work (x at +0x18, y at +0x1C): its step 8C0C3538, its previous place there

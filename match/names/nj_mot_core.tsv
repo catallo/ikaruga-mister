@@ -1,0 +1,16 @@
+# address	name	kind	comment   (match/src/nj_mot_core.c: Ninja's motion core)
+8C11F038	nj_motion_info	data	NjMotionInfo[2]: the two slots of the motion being walked
+8C11F0C8	nj_motion_cur	data	NjMotionInfo *: the slot in use
+8C0DA6B0	nj_motion_tab_f3	data	the float interpolation by motion kind (linear, spline): njMotionIntLinearF3, njMotionIntOverhauserF3
+8C0DA6B8	nj_motion_tab_a3	data	the angle interpolation (linear, linear): njMotionIntLinearA3
+8C0DA6C0	nj_motion_tab_a1	data	njMotionIntLinearA1 twice
+8C0DA6C8	nj_motion_tab_sa3	data	njMotionIntLinearSA3 twice
+8C058D78	njSetNextMotionNodeEx	func	(): the next node of the motion: its key arrays and counts, the first factor
+8C058D9C	njStartMotionEx	func	(motion, frame): starts the motion in the slot in use
+8C058E22	njSetCurMotionInfoPtr	func	(info): the slot in use is info
+8C058E28	njSetCurMotionInfoSlot	func	(slot): the slot in use is slot 0 or 1
+8C058E3E	njMotionSearchKey	func	(keys, stride, count, key): the last key not after the frame; Sega's _njMotionSearchKey
+8C058E70	njGetMotionLinearKeys	func	(frame, keys, stride, count, k0, k1, t): the two keys the frame lies between and the fraction; Sega's _njGetMotionLinearKeys
+8C058F4E	njMotionSearchKey16	func	as njMotionSearchKey, 16-bit frames; Sega's _njMotionSearchKey16
+8C058F84	njGetMotionLinearKeys16	func	as njGetMotionLinearKeys, 16-bit frames; Sega's _njGetMotionLinearKeys16
+8C059024	njSetMotionCallback	func	(func): the function called with each object of a motion drawn

@@ -1,0 +1,6 @@
+# address	name	kind	comment
+8C08FD34	stage_bar_update	func	the stage bar: state 0 sets its three quads from its start and end (the section), state 1 waits 91 frames, then the last quad is the rest of the stage
+8C08FEC8	stage_hud_create_q	func	makes the stage bar (task stage_bar_update, FUN_8c08fc9c, work 0xC8, list 5), keeps it in DAT_8c1ffde0
+8C08FF98	stage_bar_set	func	a stage event for a section (ev: section at +0xC, start at +8, end at +0xA): when it is the stage's current section, the bar takes them and starts again
+8C08FFE8	hud_point_turn	func	a HUD point turned a quarter (calc_point_rot), its depth pushed back by the camera's distance
+8C090014	hud_point_place	func	a HUD point placed through the matrix (translation_rot), its depth pushed back by the camera's distance

@@ -1,0 +1,5 @@
+8C0C9438	fig8_fan_draw	func	a fan's draw: its matrix at its place (z less the camera's distance), turned by its angles, its model (frame, motion), its hit object (side 3); its sprites by its kind (0 one glow, 1 the other, 2 both) at a random scale of 1 to 1.125
+8C0C95EC	fig8_fan_update	func	a fan's update: its controller's byte 0xB set: a burst at its place (kill_burst) and its task ends; else its count rises to 4 while the stage flag 4 is set, its step: 0 steps its motion by 0.5 and turns its spin 0x200; else its task ends
+8C0C96BC	fig8_fan_before	funca fan's model hook before its part is drawn: its matrix (njGetMatrix), its place (point_to_field of the origin), z 0
+8C0C9700	fig8_fan_end	func	a fan's end: its model nodes closed, and its sound port stopped unless it is -1
+8C0C9730	fig8_fan_make	func	makes a fan (task 0xE4 bytes, list 3, model 3:1): its owner, its hit object (team 0x35), its side and kind, its step run at once
