@@ -91,7 +91,7 @@ big_boss_point_2	same on 25 calls
 big_boss_point_3	same on 25 calls
 big_boss_point_4	same on 25 calls
 big_boss_point_5	same on 25 calls
-big_boss_update	same on 25 calls; 119 of 838 instructions never run (8C0BD98C, 8C0BD98E, 8C0BDA2A, 8C0BDA2C ...), accepted: the state byte is zero-extended first: its test below zero (8C0BD98C) never takes the branch
+big_boss_update	same on 25 calls; 87 of 838 instructions never run (8C0BD98C, 8C0BD98E, 8C0BDA2A, 8C0BDA2C ...), accepted: the state byte is zero-extended first: its test below zero (8C0BD98C) never takes the branch
 big_end	same on 25 calls (calls noted, not run)
 big_make	same on 25 calls
 big_update	same on 25 calls (calls noted, not run)

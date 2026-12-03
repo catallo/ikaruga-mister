@@ -201,6 +201,7 @@ extern int rd_feed_on;          /* rd.c: set by the back end that reads it (rd_g
 #define RD_S_GV 0x200           /* its corners are made for the GL already (the frame's gv), its triangles indices (dix) */
 #define RD_S_TESTED 0x800       /* its maker tested its triangles (facing, size, on the screen): all are drawn */
 #define RD_S_FOGGED 0x400       /* the back end's: its corners' fog coordinates are this frame's */
+#define RD_S_UVMAP 0x1000       /* the back end's: its corners' u and v are in its sheet's tile (rd_gl1's "sheets") */
 
 /* A corner as the GL takes it (rd_gl1's vertex), made when the strip comes, for the states the back end says so
    (rd_state_kind): x and y times w, z 1, w (the back end's projection matrix makes the depth from z and w, so a
@@ -253,6 +254,8 @@ typedef struct {
     uint32_t *dix, *dgix;       /* their triangles' indices; those with an offset colour */
     int ndix, maxdix, ndgix, maxdgix;
     uint8_t kind[RD_MAX_STATES];    /* each state's rd_state_kind */
+    uint8_t uvwide[RD_MAX_STATES];  /* a corner of the state's u or v outside -0.25 to 1.25 this frame (rd_gl1's
+                                       "sheets" draw a texture from a tile with a border of half its size: past it, not) */
     RD_TRI pool[RD_POOL_TRIS];
 #ifdef RD_SHARED_POOL
     int dropped;                    /* triangles past a full pool */

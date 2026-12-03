@@ -101,7 +101,7 @@ Of the 1906 routines that are near or diff, 1905 were run against the game's own
 | big_boss.c | `big_boss_point_5` | 8C0BD490 | 12 | **match** |  |
 | big_boss.c | `big_boss_draw` | 8C0BD49C | 428 | **diff** | 41% alike; run: same on 25 calls (calls noted, not run) |
 | big_boss.c | `big_boss_move` | 8C0BD64C | 656 | **diff** | 32% alike; run: same on 25 calls |
-| big_boss.c | `big_boss_update` | 8C0BD900 | 1776 | **diff** | 49% alike; computed jump: blocks not compared; run: same on 25 calls; 119 of 838 instructions never run (8C0BD98C, 8C0BD98E, 8C0BDA2A, 8C0BDA2C ...), accepted: the state byte is zero-extended first: its test below zero (8C0BD98C) never takes the branch |
+| big_boss.c | `big_boss_update` | 8C0BD900 | 1780 | **diff** | 49% alike; computed jump: blocks not compared; run: same on 25 calls; 87 of 838 instructions never run (8C0BD98C, 8C0BD98E, 8C0BDA2A, 8C0BDA2C ...), accepted: the state byte is zero-extended first: its test below zero (8C0BD98C) never takes the branch |
 | big_boss.c | `big_boss_make` | 8C0BE04C | 812 | **diff** | 26% alike; run: same on 25 calls |
 | body.c | `lbeam_make` | 8C0939E4 | 424 | **diff** | 15% alike; run: same on 25 calls |
 | body.c | `lbeam_make_full` | 8C093B60 | 40 | **near** | differs in order; run: same on 25 calls |

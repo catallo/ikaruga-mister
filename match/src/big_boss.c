@@ -409,8 +409,8 @@ void big_boss_update(void *work)
             for (i = 0; i < 3; i++) {
                 if (b->arms[i].count > 3 && b->lit[i] == 0x80) {
                     b->lit[i] = 0;
-                    lbeam_make(0.75f, 0x11, (Uint8)(Uint32)b, (Sint32)&b->orb[i], (Sint32)&b->ang[i],
-                               (Sint32)&b->lit[i], 60, 0);
+                    lbeam_make(0.75f, 1, 0x11, (Sint32)b, (Sint32)&b->orb[i], (Sint32)&b->ang[i],
+                               (Sint32)&b->lit[i], 60);
                     b->snd_port = snd_midi_play(&DAT_8c200dfc, 0x108);
                     b->snd_timer = 60;
                 }

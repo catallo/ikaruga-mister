@@ -11,8 +11,15 @@
 extern Float rand_f(void);                             /* 8C07954C: -1 to 1 */
 extern Sint32 rand16(void);                            /* 8C079530 */
 
+#ifndef __MWERKS__
+extern int ika_in_draw __attribute__((weak));       /* the port's (host/lib.c): the matrices' answers are only drawn */
+#endif
+
 /* 8C08D6CC: a spin's update: ends with its owner, when its stop byte is set or its life runs out; else the life
-   goes on, the alpha rises, the turn goes on and the place it is drawn at is found (translation_rot) */
+   goes on, the alpha rises, the turn goes on and the place it is drawn at is found (translation_rot).
+   In the port the matrix work is counted as drawing (ika_in_draw, as task_draw_list does): its one answer, pos, is
+   read only by spin_draw, and the stack is as it was after, so the MiSTer may make it in plain floats. A stage 4
+   stretch of beams had a third of its late frames' CPU in this routine's exact FTRV (measured 2026-12-02) */
 void spin_update(void *work)
 {
     Spin *s = work;
@@ -36,6 +43,9 @@ void spin_update(void *work)
         s->grow += 4;
     }
     s->az = s->az + s->daz;
+#ifndef __MWERKS__
+    if (&ika_in_draw != 0) ika_in_draw++;
+#endif
     njPushMatrixEx();
     njSetMatrix(0, s->matrix);
     if ((s->flags & 1) != 0) {
@@ -53,6 +63,9 @@ void spin_update(void *work)
     }
     translation_rot(&s->pos);
     njPopMatrixEx();
+#ifndef __MWERKS__
+    if (&ika_in_draw != 0) ika_in_draw--;
+#endif
 }
 
 /* 8C08D804: makes a spin (task spin_update/spin_draw, work 0x40, list 4) for owner, drawn in matrix; its rate and

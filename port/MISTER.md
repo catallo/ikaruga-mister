@@ -69,19 +69,23 @@ the frame rate follows. Below them are the game's:
 | 3D textures        | Sharp or Soft, in a picture of fewer lines (Soft is the lighter)                         |
 | Chain box          | Large (readable in 240 lines) or Original                                                |
 | Mipmaps            | On (the heavy stages keep their speed) or Off (as the arcade draws)                      |
-| Rotate             | Off, Left or Right: the picture turned a quarter, for a screen that lies flat           |
+| Rotate             | Off or On: the picture turned a quarter, for a screen that lies flat                    |
+| Flip               | Off or On: the picture turned upside down (with Rotate, turned the other way)            |
 | HDMI integer scale | On: the HDMI picture a whole multiple of the game's lines                                |
 | Reset game         | ends the game and starts it again                                                        |
 | Test menu          | the arcade's GAME TEST MENU (below)                                                      |
 | Game menu          | the game's own menu (practice), while the title screen shows (below)                     |
 
-The first five are read when the game starts: change them, close the OSD, then choose Reset game (or start the
+The first six are read when the game starts: change them, close the OSD, then choose Reset game (or start the
 game again). HDMI integer scale is in force as the OSD closes. All of them are kept in
 `games/ikaruga/options.txt`; the OSD's "Save settings" is not needed for them.
 
 The game is made for a monitor on its side, as the cabinet's is. On a screen that lies flat, Rotate turns the
-picture upright (Left or Right, whichever way is up for you). It turns the analog output as well as HDMI, so leave
-it Off for a CRT that is itself on its side. With Rotate, Resolution 640x480 gives the sharper picture.
+picture upright; if it comes out upside down, turn Flip on as well. It turns the analog output as well as HDMI, so
+leave it Off for a CRT that is itself on its side. With Rotate, Resolution 640x480 gives the sharper picture.
+
+Flip on its own turns the picture upside down and keeps its size: for a monitor on its side the other way round
+(or any screen mounted upside down). It works at 15 kHz too, and costs nothing.
 
 A TV with only S-Video or composite: `vga_mode=svideo` or `vga_mode=cvbs` in MiSTer.ini (with `vga_scaler=0`), and
 15 kHz in the OSD. Pinedra's core makes the colour.

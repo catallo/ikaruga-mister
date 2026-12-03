@@ -49,6 +49,7 @@ enum {
     GL_DEPTH_BUFFER_BIT = 0x0100, GL_COLOR_BUFFER_BIT = 0x4000,
     GL_UNSIGNED_BYTE = 0x1401, GL_UNSIGNED_INT = 0x1405, GL_FLOAT = 0x1406, GL_RGB = 0x1907, GL_RGBA = 0x1908,
     GL_UNSIGNED_SHORT_5_6_5 = 0x8363, GL_UNSIGNED_SHORT_4_4_4_4_REV = 0x8365, GL_UNSIGNED_SHORT_1_5_5_5_REV = 0x8366,
+    GL_UNSIGNED_SHORT_5_5_5_1 = 0x8034,
     GL_TEXTURE_MAG_FILTER = 0x2800, GL_TEXTURE_MIN_FILTER = 0x2801, GL_TEXTURE_WRAP_S = 0x2802, GL_TEXTURE_WRAP_T = 0x2803,
     GL_NEAREST = 0x2600, GL_LINEAR = 0x2601, GL_NEAREST_MIPMAP_NEAREST = 0x2700, GL_LINEAR_MIPMAP_NEAREST = 0x2701,
     GL_REPEAT = 0x2901, GL_CLAMP_TO_EDGE = 0x812F, GL_MIRRORED_REPEAT = 0x8370, GL_TEXTURE_MAX_LEVEL = 0x813D,
@@ -172,6 +173,7 @@ static int fog_unit, offset_unit;
 static int depth_bits;
 static int lod_bias_ok;
 static int tex16, upward, less, atlas, pool_on;
+static int sheets_want, sheets_on;  /* "sheets": the small opaque textures drawn from shared pages (below) */
 /* "keep16" (Ikaruga's, on Pinedra's driver): a texture stays in the GPU's memory at the 16 bits a texel the game
    has it in (the PVR's own three formats, and a palette whose colours are one of them), not at 32: the driver keeps a
    texture at its internal format's size, and what the core's texture cache misses cost goes by the bytes. The
@@ -179,6 +181,12 @@ static int tex16, upward, less, atlas, pool_on;
 static int keep16_want, keep16;
 /* "k16m=N" (to find a fault by): only the kinds of N's bits: 1 ARGB1555, 2 RGB565, 4 ARGB4444 textures, 8 palettes */
 static float keep16_mask = 15.0f;
+/* "k1555=1": ARGB1555's texels sent as 5_5_5_1 (red on top, alpha lowest) in place of 1_5_5_5_REV (alpha on top): on
+   Pinedra's driver (20261126) a texture of the REV kind kept at 16 bits (GL_RGB5_A1) loses its see-through texels (the
+   girders of stage 2 drawn solid), the REV texels into 32 bits are right; whether 5_5_5_1 is right there too. Not with
+   the atlas (its tiles are made in the REV order) */
+static float k1555_word;
+static GLenum form_type[3];          /* (below: the 16-bit forms' types, form_type[0] set by "k1555") */
 static float snap = 256.0f;         /* the GPU's grid, a pixel's parts; 0: corners sent as they are */
 /* a translucent triangle whose farthest 1/w is past deep_k times its nearest is cut at the depths of the shallow ones
    (shallow_k) its box meets */
@@ -204,13 +212,16 @@ static float win_sx = 1.0f, win_sy = 1.0f;
 static float win_ox, win_oy;
 /* the picture turned a quarter (rd_gl1_turn: 1 to the left, the game's right side up; 3 to the right), into a frame as
    wide as the game's picture is high (480 by 640 for the game's 640 by 480): for a screen that lies as a television's,
-   where the game is drawn for a monitor on its side. Drawn turned, at no cost of time; win_xy gives a corner sent in
-   window coordinates its place, the projections the others' */
+   where the game is drawn for a monitor on its side. 2: turned half way round (upside down, "Flip"), in a frame of its
+   own shape: for a monitor on its side the other way up. Drawn turned, at no cost of time; win_xy gives a corner sent
+   in window coordinates its place, the projections the others' (a turn is no mirror: the triangles keep their
+   winding, and the culling is as it was) */
 static int turn;
 #define WIN_XY(GX, GY, X, Y) do { \
         float wx_ = (X) + win_ox, wy_ = (Y) + win_oy; \
         if (turn == 0) (GX) = wx_ * win_sx, (GY) = wy_ * win_sy; \
         else if (turn == 1) (GX) = wy_ * win_sy, (GY) = (float)out_h - wx_ * win_sx; \
+        else if (turn == 2) (GX) = (float)out_w - wx_ * win_sx, (GY) = (float)out_h - wy_ * win_sy; \
         else (GX) = (float)out_w - wy_ * win_sy, (GY) = wx_ * win_sx; \
     } while (0)
 /* the level-of-detail bias for a smaller picture: by default a level sharper for each halving (240 lines: -1), so a
@@ -241,13 +252,13 @@ static void option(const char* words, const char* name, float* value) {
 void rd_gl1_size(int width, int height) {
     out_w = width > 0 ? width : RD_WIDTH;
     out_h = height > 0 ? height : RD_HEIGHT;
-    win_sx = (float)(turn ? out_h : out_w) / RD_WIDTH, win_sy = (float)(turn ? out_w : out_h) / RD_HEIGHT;
+    win_sx = (float)(turn & 1 ? out_h : out_w) / RD_WIDTH, win_sy = (float)(turn & 1 ? out_w : out_h) / RD_HEIGHT;
     win_shift();
 }
 
-/* 0: as the game draws; 1: turned a quarter to the left; 3: to the right. Before rd_gl1_size */
+/* 0: as the game draws; 1: turned a quarter to the left; 3: to the right; 2: half way round. Before rd_gl1_size */
 void rd_gl1_turn(int quarter) {
-    turn = quarter == 1 || quarter == 3 ? quarter : 0;
+    turn = quarter >= 1 && quarter <= 3 ? quarter : 0;
     rd_gl1_size(out_w, out_h);
 }
 
@@ -272,11 +283,14 @@ void rd_gl1_options(const char* words) {
     tex16 = words != NULL && strstr(words, "tex16") != NULL;
     keep16_want = words != NULL && (strstr(words, "keep16") != NULL || strstr(words, "k16m=") != NULL);
     option(words, "k16m=", &keep16_mask);
+    option(words, "k1555=", &k1555_word);
     option(words, "lod=", &lod_word);
     option(words, "hudmip=", &lod_text);
     sharp_small = words != NULL && strstr(words, "sharp") != NULL;
     win_shift();
     atlas = words != NULL && strstr(words, "atlas") != NULL;
+    form_type[0] = k1555_word != 0.0f && !atlas ? GL_UNSIGNED_SHORT_5_5_5_1 : GL_UNSIGNED_SHORT_1_5_5_5_REV;
+    sheets_want = words != NULL && strstr(words, "sheets") != NULL && strstr(words, "nosheets") == NULL;
     pool_on = words != NULL && strstr(words, "pool") != NULL;
     upward = words != NULL && strstr(words, "up") != NULL;
     less = words != NULL && strstr(words, "less") != NULL;
@@ -546,12 +560,22 @@ static uint32_t argb_to_rgba(uint32_t c) {
     return (c & 0xFF00FF00u) | (c >> 16 & 255) | (c & 255) << 16;
 }
 
+/* a palette's hash, made once a frame for each start and size: the frame's palette (rd_gl1_pal) is set as its drawing
+   begins and not changed in it, and texture() asked it at every batch with a paletted texture (~225 a frame in stage
+   4's late ones, 256 colours each) */
 static uint32_t pal_hash(const RD_TEXTURE* t, int palette) {
-    int n = t->format == RD_PAL4 ? 16 : 256, i;
+    static uint32_t memo[1024][2];
+    static uint32_t memo_frame[1024][2];
+    int n = t->format == RD_PAL4 ? 16 : 256, i, big = n == 256;
     uint32_t h = 2166136261u;
+    palette &= 1023;
+    if (memo_frame[palette][big] == frame_no && frame_no != 0) {
+        return memo[palette][big];
+    }
     for (i = 0; i < n; i++) {
         h = (h ^ rd_gl1_pal[(palette + i) & 1023]) * 16777619u;
     }
+    memo[palette][big] = h, memo_frame[palette][big] = frame_no;
     return h;
 }
 
@@ -662,19 +686,28 @@ static const void* level_texels(const RD_TEXTURE* t, int k) {
 }
 
 static const GLenum form_format[3] = { GL_RGBA, GL_RGB, GL_RGBA };
-static const GLenum form_type[3] = { GL_UNSIGNED_SHORT_1_5_5_5_REV, GL_UNSIGNED_SHORT_5_6_5,
+static GLenum form_type[3] = { GL_UNSIGNED_SHORT_1_5_5_5_REV, GL_UNSIGNED_SHORT_5_6_5,
                                      GL_UNSIGNED_SHORT_4_4_4_4_REV };
 static const GLenum form_kept[3] = { GL_RGB5_A1, GL_RGB565, GL_RGBA4 };
 
 /* the internal format for texels sent as format and type: their own 16 bits where they are kept so (keep16) */
 static GLint stored_as(GLenum format, GLenum type) {
     if (keep16 && type != GL_UNSIGNED_BYTE) {
-        int form = type == GL_UNSIGNED_SHORT_1_5_5_5_REV ? 0 : type == GL_UNSIGNED_SHORT_5_6_5 ? 1 : 2;
+        int form = type == form_type[0] ? 0 : type == GL_UNSIGNED_SHORT_5_6_5 ? 1 : 2;
         if ((int)keep16_mask >> form & 1) {
             return (GLint)form_kept[form];
         }
     }
     return format == GL_RGB ? GL_RGB : GL_RGBA;
+}
+
+/* ARGB1555's texels in GL_RGBA's 1_5_5_5_REV order (red lowest, alpha on top) to 5_5_5_1's ("k1555") */
+static void rev_to_5551(uint16_t* p, int n) {
+    int i;
+    for (i = 0; i < n; i++) {
+        uint32_t x = p[i];
+        p[i] = (uint16_t)((x & 31) << 11 | (x >> 5 & 31) << 6 | (x >> 10 & 31) << 1 | x >> 15);
+    }
 }
 
 /* level k's texels as GL takes them: format and type; a palette format's in form, -1 RGBA8 */
@@ -697,12 +730,18 @@ static const void* level_data(const RD_TEXTURE* t, int k, int palette, int form,
             return src;
         }
         rd_gl1_swap16(src, (int)n, t->format, (uint16_t*)conv);
+        if (t->format == 0 && form_type[0] == GL_UNSIGNED_SHORT_5_5_5_1) {
+            rev_to_5551((uint16_t*)conv, (int)n);
+        }
         *format = form_format[t->format];
         *type = form_type[t->format];
         return conv;
     }
     if (is_pal(t) && form >= 0) {
         rd_gl1_expand16(src, (int)n, t, palette, form, (uint16_t*)conv);
+        if (form == 0 && form_type[0] == GL_UNSIGNED_SHORT_5_5_5_1) {
+            rev_to_5551((uint16_t*)conv, (int)n);
+        }
         *format = form_format[form];
         *type = form_type[form];
         return conv;
@@ -1011,6 +1050,251 @@ static void tiles(void) {
             }
         }
     }
+}
+
+/* ---- "sheets" (Ikaruga's, 2026-12-02): the small opaque textures drawn from shared pages ----
+   A frame of stage 4's pinwheel section draws ~165 opaque batches for ~150 textures, most of them 16 to 64 texels a
+   side, clamped both ways, without mip levels of their own: a batch, a set_state and a glDrawElements, each. Here such
+   a texture is a tile in a 512 by 512 RGBA page, and the states that differ only by their tile are one GL state (one
+   batch, "merge" sorting the runs by it). A tile is drawn in an aligned square slot twice its size, the rest its edge
+   texels carried out (half the tile's size each way): the filter at its edge reads its own edge, as the clamp did, and
+   the mip levels Pinedra's driver makes of a page (PND_MIPMAPS) take each slot apart from the others, as a level's
+   texel lies in one aligned slot. A state is one only when every corner of it this frame has its u and v within
+   -0.25 to 1.25 (rd.c's uvwide); the filtered and the unfiltered have pages of their own (the driver makes a texture
+   again when its filter changes). A page's slots come from 128-texel blocks, each block of one slot size. */
+#define SH_PAGE 512
+#define SH_BLK 128
+#define SH_NB (SH_PAGE / SH_BLK)
+#define SH_PAGES 8
+#define SH_TILES 2048
+#define SH_HASH 4096
+typedef struct {
+    GTEX g;
+    int bil;
+    uint8_t cls[SH_NB * SH_NB];         /* a block's slot size, 0 free */
+    uint64_t used[SH_NB * SH_NB];       /* its slots given */
+} SHPAGE;
+typedef struct {
+    const RD_TEXTURE* t;                /* NULL: free */
+    int palette, bil, w, h;
+    uint32_t serial, ph, used;
+    int page, x, y, slot;
+} SHTILE;
+static SHPAGE sh_pages[SH_PAGES];
+static int sh_npages;
+static SHTILE sh_tiles[SH_TILES];
+static int16_t sh_hash[SH_HASH];        /* tile + 1, 0 empty: open addressing, made again when a tile is let go */
+static int* sh_page;                    /* each state's page this frame, -1 none */
+static float* sh_uv;                    /* and its u0, du, v0, dv */
+static int room_shp, room_shuv, sh_states;
+static uint32_t* sh_buf;
+static int sh_buf_room;
+
+static int sheet_state(const RD_STATE* s) {
+    const RD_TEXTURE* t = s->tex;
+    return s->list == RD_OPAQUE && t != NULL && t->texels != NULL && t->levels == 0 && t->width <= 64 && t->height <= 64 &&
+           t->width >= 4 && t->height >= 4 && (s->uv_mode & 15) == 3 && s->fog != RD_FOG_TABLE2;
+}
+
+static unsigned sh_hash_of(const RD_TEXTURE* t, int palette, int bil) {
+    return ((((unsigned)((uintptr_t)t >> 4) ^ (unsigned)palette * 40503u) + (unsigned)bil * 0x9E3779B1u) * 2654435761u) >> 20 &
+           (SH_HASH - 1);
+}
+
+static SHTILE* sh_find(const RD_TEXTURE* t, int palette, int bil) {
+    unsigned h = sh_hash_of(t, palette, bil);
+    for (; sh_hash[h]; h = (h + 1) & (SH_HASH - 1)) {
+        SHTILE* e = &sh_tiles[sh_hash[h] - 1];
+        if (e->t == t && e->palette == palette && e->bil == bil) {
+            return e;
+        }
+    }
+    return NULL;
+}
+
+static void sh_insert(int i) {
+    unsigned h = sh_hash_of(sh_tiles[i].t, sh_tiles[i].palette, sh_tiles[i].bil);
+    while (sh_hash[h]) {
+        h = (h + 1) & (SH_HASH - 1);
+    }
+    sh_hash[h] = (int16_t)(i + 1);
+}
+
+static void sh_rehash(void) {
+    int i;
+    memset(sh_hash, 0, sizeof sh_hash);
+    for (i = 0; i < SH_TILES; i++) {
+        if (sh_tiles[i].t != NULL) {
+            sh_insert(i);
+        }
+    }
+}
+
+static int sh_new_page(int bil) {
+    SHPAGE* p;
+    if (sh_npages == SH_PAGES) {
+        return -1;
+    }
+    p = &sh_pages[sh_npages];
+    memset(p, 0, sizeof *p);
+    p->bil = bil;
+    glGenTextures(1, &p->g.name);
+    bind(0, p->g.name);
+    active(0);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAX_LEVEL, 0);
+    glTexImage2D(GL_TEXTURE_2D, 0, stored_as(GL_RGBA, GL_UNSIGNED_BYTE), SH_PAGE, SH_PAGE, 0, GL_RGBA, GL_UNSIGNED_BYTE, NULL);
+    p->g.w = p->g.h = SH_PAGE;
+    p->g.form = -1;
+    p->g.own = 1;
+    p->g.pool = -1;
+    return sh_npages++;
+}
+
+/* a slot of this size in a page of this filter: 0 none (every page full) */
+static int sh_alloc(int bil, int slot, int* page, int* x, int* y) {
+    int c = SH_BLK / slot, n = c * c, pass, pi, b;
+    uint64_t full = n == 64 ? ~(uint64_t)0 : ((uint64_t)1 << n) - 1;
+    for (pass = 0; pass < 3; pass++) {
+        for (pi = 0; pi < sh_npages; pi++) {
+            SHPAGE* p = &sh_pages[pi];
+            if (p->bil != bil) {
+                continue;
+            }
+            for (b = 0; b < SH_NB * SH_NB; b++) {
+                int k;
+                if (pass == 0 ? p->cls[b] != slot || p->used[b] == full : p->cls[b] != 0) {
+                    continue;
+                }
+                p->cls[b] = (uint8_t)slot;
+                for (k = 0; k < n && (p->used[b] >> k & 1); k++) {
+                }
+                p->used[b] |= (uint64_t)1 << k;
+                *page = pi;
+                *x = (b % SH_NB) * SH_BLK + (k % c) * slot;
+                *y = (b / SH_NB) * SH_BLK + (k / c) * slot;
+                return 1;
+            }
+        }
+        if (pass == 1 && sh_new_page(bil) < 0) {
+            return 0;
+        }
+    }
+    return 0;
+}
+
+static void sh_free(SHTILE* e) {
+    SHPAGE* p = &sh_pages[e->page];
+    int b = e->x / SH_BLK + e->y / SH_BLK * SH_NB, c = SH_BLK / e->slot;
+    int k = (e->x % SH_BLK) / e->slot + (e->y % SH_BLK) / e->slot * c;
+    p->used[b] &= ~((uint64_t)1 << k);
+    if (p->used[b] == 0) {
+        p->cls[b] = 0;
+    }
+    e->t = NULL;
+}
+
+/* the tiles not drawn for a second let go; how many */
+static int sh_evict(void) {
+    int i, n = 0;
+    for (i = 0; i < SH_TILES; i++) {
+        if (sh_tiles[i].t != NULL && frame_no - sh_tiles[i].used > 60) {
+            sh_free(&sh_tiles[i]);
+            n++;
+        }
+    }
+    if (n) {
+        sh_rehash();
+    }
+    return n;
+}
+
+/* its texels into its slot, the edges carried out to the slot's sides; 0 when they could not be made */
+static int sh_send(SHTILE* e, const RD_TEXTURE* t, int palette) {
+    GLenum format, type;
+    const uint32_t* src = (const uint32_t*)level_data(t, 0, palette, -1, t->width, t->height, &format, &type);
+    int bx = (e->slot - t->width) / 2, by = (e->slot - t->height) / 2, sx, sy;
+    if (src == NULL || format != GL_RGBA || type != GL_UNSIGNED_BYTE ||
+        !grow((void**)&sh_buf, &sh_buf_room, e->slot * e->slot, sizeof *sh_buf)) {
+        return 0;
+    }
+    for (sy = 0; sy < e->slot; sy++) {
+        int ty = sy - by < 0 ? 0 : sy - by >= t->height ? t->height - 1 : sy - by;
+        const uint32_t* row = &src[ty * t->width];
+        uint32_t* out = &sh_buf[sy * e->slot];
+        for (sx = 0; sx < e->slot; sx++) {
+            int tx = sx - bx < 0 ? 0 : sx - bx >= t->width ? t->width - 1 : sx - bx;
+            out[sx] = row[tx];
+        }
+    }
+    bind(0, sh_pages[e->page].g.name);
+    active(0);
+    glTexSubImage2D(GL_TEXTURE_2D, 0, e->x, e->y, e->slot, e->slot, GL_RGBA, GL_UNSIGNED_BYTE, sh_buf);
+    rd_gl1_stats.uploads++;
+    rd_gl1_stats.upload_bytes += (uint32_t)(e->slot * e->slot * 4);
+    return 1;
+}
+
+/* each state's sheet this frame (after tiles(): the frame's states made, none of its batches yet) */
+static void sheets_states(void) {
+    int n = fr->nstates, i;
+    sh_states = 0;
+    if (!grow((void**)&sh_page, &room_shp, n + 1, sizeof *sh_page) || !grow((void**)&sh_uv, &room_shuv, 4 * (n + 1), sizeof *sh_uv)) {
+        sheets_on = 0;
+        return;
+    }
+    for (i = 0; i < n; i++) {
+        const RD_STATE* s = &fr->states[i];
+        const RD_TEXTURE* t = s->tex;
+        int bil = s->bilinear != 0, palette, slot;
+        uint32_t ph;
+        SHTILE* e;
+        sh_page[i] = -1;
+        if (!sheet_state(s) || fr->uvwide[i]) {
+            continue;
+        }
+        palette = is_pal(t) ? s->palette & 1023 : 0;
+        slot = 2 * (t->width > t->height ? t->width : t->height);
+        ph = is_pal(t) ? pal_hash(t, palette) : 0;
+        e = sh_find(t, palette, bil);
+        if (e != NULL && (e->w != t->width || e->h != t->height)) {     /* (its RD_TEXTURE a texture of another size now) */
+            sh_free(e);
+            sh_rehash();
+            e = NULL;
+        }
+        if (e == NULL) {
+            int k, page, x, y;
+            for (k = 0; k < SH_TILES && sh_tiles[k].t != NULL; k++) {
+            }
+            if (k == SH_TILES || (!sh_alloc(bil, slot, &page, &x, &y) && !(sh_evict() && sh_alloc(bil, slot, &page, &x, &y)))) {
+                continue;
+            }
+            for (k = 0; k < SH_TILES && sh_tiles[k].t != NULL; k++) {    /* (sh_evict may have freed one before) */
+            }
+            e = &sh_tiles[k];
+            e->t = t, e->palette = palette, e->bil = bil, e->w = t->width, e->h = t->height;
+            e->page = page, e->x = x, e->y = y, e->slot = slot;
+            e->serial = t->serial + 1;              /* (not sent yet) */
+            sh_insert(k);
+        }
+        if (e->serial != t->serial || e->ph != ph) {
+            if (!sh_send(e, t, palette)) {
+                continue;
+            }
+            e->serial = t->serial, e->ph = ph;
+        }
+        e->used = frame_no;
+        sh_page[i] = e->page;
+        sh_uv[4 * i] = (float)(e->x + (slot - t->width) / 2) / SH_PAGE;
+        sh_uv[4 * i + 1] = (float)t->width / SH_PAGE;
+        sh_uv[4 * i + 2] = (float)(e->y + (slot - t->height) / 2) / SH_PAGE;
+        sh_uv[4 * i + 3] = (float)t->height / SH_PAGE;
+        sh_states++;
+    }
+}
+
+/* a state's sheet tile's u, v map, NULL when it has none */
+static const float* sh_map(int st) {
+    return sheets_on && sh_page[st] >= 0 ? &sh_uv[4 * st] : NULL;
 }
 
 /* ---- the frame's depth layout ---- */
@@ -1698,6 +1982,28 @@ static int same_gl_state(const RD_STATE* a, const RD_STATE* b) {
            a->tex == b->tex && a->palette == b->palette;
 }
 
+/* two of the frame's states the GL draws alike: as same_gl_state, and with "sheets" two drawn from one page alike
+   whatever their tiles (the texture and palette aside) */
+static int same_gl_st(int a, int b) {
+    const RD_STATE *x = &fr->states[a], *y = &fr->states[b];
+    int pa, pb;
+    if (a == b) {
+        return 1;
+    }
+    pa = sheets_on ? sh_page[a] : -1, pb = sheets_on ? sh_page[b] : -1;
+    if (pa != pb) {
+        return 0;
+    }
+    if (pa < 0) {
+        return same_gl_state(x, y);
+    } else {
+        uint32_t w[4], v[4];
+        memcpy(w, x, 16);
+        memcpy(v, y, 16);
+        return w[0] == v[0] && w[1] == v[1] && ((w[2] ^ v[2]) & 0xFF00FFFFu) == 0 && ((w[3] ^ v[3]) & 0x0000FFFFu) == 0;
+    }
+}
+
 /* a 1/w in the 3D triangles' range, on its bits */
 static int in_3d(uint32_t u) {
     return u - lo3b <= hi3b - lo3b;
@@ -1838,6 +2144,14 @@ static void put_tri(int list, const RD_TRI* t, int check) {
         corner(&tri[1], &v[1], w1, s->use_alpha ? c1 : c1 | 0xFF000000u);
         corner(&tri[2], &v[2], w2, s->use_alpha ? c2 : c2 | 0xFF000000u);
     }
+    {
+        const float* q = sh_map(t->state);
+        if (q != NULL) {
+            for (k = 0; k < 3; k++) {
+                tri[k].u = q[0] + tri[k].u * q[1], tri[k].v = q[2] + tri[k].v * q[3];
+            }
+        }
+    }
     if (atlas && st_at[t->state] >= 0) {
         float ax = (float)(st_at[t->state] % RD_ATLAS), ay = (float)(st_at[t->state] / RD_ATLAS);
         for (k = 0; k < 3; k++) {
@@ -1878,11 +2192,15 @@ static void put_tri(int list, const RD_TRI* t, int check) {
         }
     }
     b = nbatches > 0 ? &batches[nbatches - 1] : NULL;
-    if (b == NULL || b->count >= 3 * BATCH_TRIS || b->list != list || b->offset != off || b->fog != fog ||
+    /* (b->direct: a batch of the frame's own corners and indices, drawn from rd.c's arrays, is never one put_tri's
+       triangles continue: theirs are in verts and ix. It was not asked, and with "direct" a sky triangle after a direct
+       strip of its state went into that batch's count, drawn from the direct arrays: the black band of stage 1's sky) */
+    if (b == NULL || b->direct || b->count >= 3 * BATCH_TRIS || b->list != list || b->offset != off || b->fog != fog ||
         (atlas ? st_key[b->state] != st_key[t->state]
-               : b->state != t->state && !same_gl_state(&fr->states[b->state], s))) {
+               : !same_gl_st(b->state, t->state))) {
         if (b != NULL) {        /* (the frame-time log's count of what began it) */
-            if (b->count >= 3 * BATCH_TRIS) rd_gl1_stats.brk_full++;
+            if (b->direct) rd_gl1_stats.brk_off++;
+            else if (b->count >= 3 * BATCH_TRIS) rd_gl1_stats.brk_full++;
             else if (b->list != list) rd_gl1_stats.brk_list++;
             else if (b->offset != off) rd_gl1_stats.brk_off++;
             else if (b->fog != fog) rd_gl1_stats.brk_fog++;
@@ -2919,7 +3237,9 @@ static void set_state(const BATCH* b) {
     int list = b->list, fog = b->fog, table2 = s->fog == RD_FOG_TABLE2, offset = b->offset != 0;
     GTEX* e = NULL;
     if (s->tex != NULL && !table2) {
-        e = atlas && st_at[b->state] >= 0 ? &pages[st_form[b->state]] : texture(s->tex, s->palette, sampler(s));
+        e = atlas && st_at[b->state] >= 0 ? &pages[st_form[b->state]]
+            : sheets_on && sh_page[b->state] >= 0 ? &sh_pages[sh_page[b->state]].g
+            : texture(s->tex, s->palette, sampler(s));
     }
     if (e != NULL) {
         unit_on(0, 1);
@@ -2966,7 +3286,8 @@ static void set_state(const BATCH* b) {
 }
 
 /* the projection's x and y: the game's picture (x to the right, y down) to the frame's two units each way; turned, the
-   game's x up the frame (to the left: its right side up) or down it (to the right), its y across */
+   game's x up the frame (to the left: its right side up) or down it (to the right), its y across; half way round, its
+   x to the left and its y up */
 static void proj_xy(float* m) {
     float kx = 2.0f / RD_WIDTH, ky = 2.0f / RD_HEIGHT, up = upward ? -1.0f : 1.0f;
     if (turn == 0) {
@@ -2974,6 +3295,11 @@ static void proj_xy(float* m) {
         m[5] = -ky * up;
         m[12] = -1.0f + kx * win_ox;
         m[13] = (1.0f - ky * win_oy) * up;
+    } else if (turn == 2) {                 /* frame x = its width less x, frame y (down) = its height less y */
+        m[0] = -kx;
+        m[5] = ky * up;
+        m[12] = 1.0f - kx * win_ox;
+        m[13] = (-1.0f + ky * win_oy) * up;
     } else if (turn == 1) {                 /* frame x = y, frame y (down) = its height less x */
         m[4] = ky;
         m[1] = kx * up;
@@ -3158,8 +3484,13 @@ static int group_of_state(int st) {
     h = (h ^ w[1]) * 0x85EBCA6Bu;
     h = (h ^ (w[2] & 0xFF00FFFFu)) * 0xC2B2AE35u;
     h = (h ^ (w[3] & 0x0000FFFFu)) * 0x27D4EB2Fu;
-    h = (h ^ (uint32_t)(uintptr_t)fr->states[st].tex) * 0x165667B1u;
-    h = (h ^ fr->states[st].palette) * 0x9E3779B1u;
+    if (sheets_on && sh_page[st] >= 0) {     /* ("sheets": the page, not the tile) */
+        h = (h ^ (uint32_t)(uintptr_t)&sh_pages[sh_page[st]]) * 0x165667B1u;
+        h = (h ^ 0xFFFFu) * 0x9E3779B1u;
+    } else {
+        h = (h ^ (uint32_t)(uintptr_t)fr->states[st].tex) * 0x165667B1u;
+        h = (h ^ fr->states[st].palette) * 0x9E3779B1u;
+    }
     h ^= h >> 15;
     for (i = h & (GROUP_SLOTS - 1);; i = (i + 1) & (GROUP_SLOTS - 1)) {
         if (slot_frame[i] != frame_no) {            /* a class not seen this frame */
@@ -3168,7 +3499,7 @@ static int group_of_state(int st) {
             slot_group[i] = ngroups++;
             break;
         }
-        if (same_gl_state(&fr->states[slot_state[i]], &fr->states[st])) {
+        if (same_gl_st(slot_state[i], st)) {
             break;
         }
     }
@@ -3402,6 +3733,13 @@ static int state_kind(const RD_STATE* s) {
 /* a strip whose corners and indices rd.c made: into the batch before it when it follows that one's in the frame's
    arrays, else a batch of its own; nothing of it is read but its record (and its corners' w, once, in a frame with
    fog, for the ramp's coordinate) */
+/* a direct batch's indices, gathered (its strips' own, copied from rd.c's dix and dgix): its strips need not lie next
+   to each other in the frame's arrays, so the opaque list's runs of one GL state ("merge") are one draw as on the
+   lists' own path. It was the arrays' order: with "direct" stage 4's pinwheel frame went from 230 draws to 544, the
+   corners made once and the draws more than doubled (2026-12-02, the PC's GL). Emptied with verts and ix. */
+static GLuint *xdix, *xdgix;
+static int nxdix, maxxdix, nxdgix, maxxdgix;
+
 static void put_direct(int list, RD_STRIP* r) {
     const RD_STATE* s = &fr->states[r->state];
     int fog = st_fogged[r->state];
@@ -3413,6 +3751,17 @@ static void put_direct(int list, RD_STRIP* r) {
         int k;
         for (k = 0; k < r->n; k++) {
             g[k].z = (float)(z3_b + z3_a * (double)g[k].w);
+        }
+    }
+    {   /* ("sheets": its corners' u and v into its tile, once) */
+        const float* q = sh_map(r->state);
+        if (q != NULL && !(r->flags & RD_S_UVMAP)) {
+            GV* g = &fr->gv[r->first];
+            int k;
+            for (k = 0; k < r->n; k++) {
+                g[k].u = q[0] + g[k].u * q[1], g[k].v = q[2] + g[k].v * q[3];
+            }
+            r->flags |= RD_S_UVMAP;
         }
     }
     if (fog) {
@@ -3434,13 +3783,12 @@ static void put_direct(int list, RD_STRIP* r) {
     }
     r->flags |= RD_S_FOGGED;        /* (its corners are this frame's now) */
     b = nbatches > 0 ? &batches[nbatches - 1] : NULL;
-    if (b == NULL || !b->direct || b->first + b->count != r->ifirst || b->vend != r->first ||
-        b->gfirst + b->gcount != r->gfirst || (b->count > 0 && b->count + r->icount > 3 * BATCH_TRIS) || b->list != list ||
-        b->fog != fog || (b->state != r->state && !same_gl_state(&fr->states[b->state], s))) {
+    if (b == NULL || !b->direct || (b->count > 0 && b->count + r->icount > 3 * BATCH_TRIS) || b->list != list ||
+        b->fog != fog || !same_gl_st(b->state, r->state)) {
         if (b != NULL) {        /* (the frame-time log's count of what began it) */
             if (b->list != list) rd_gl1_stats.brk_list++;
             else if (b->fog != fog) rd_gl1_stats.brk_fog++;
-            else if (b->state != r->state && !same_gl_state(&fr->states[b->state], s)) rd_gl1_stats.brk_state++;
+            else if (!same_gl_st(b->state, r->state)) rd_gl1_stats.brk_state++;
             else if (b->direct && b->count + r->icount > 3 * BATCH_TRIS) rd_gl1_stats.brk_full++;
             else rd_gl1_stats.brk_off++;        /* (not next to it in the arrays) */
         }
@@ -3457,9 +3805,16 @@ static void put_direct(int list, RD_STRIP* r) {
         b->direct = 1;
         draw_batches(nbatches - 1);
         b = &batches[nbatches - 1];
-        b->first = r->ifirst;       /* (after draw_batches, which puts an empty last batch at its arrays' start) */
-        b->gfirst = r->gfirst;
+        b->first = nxdix;           /* (after draw_batches, which empties the gathered arrays when all before are drawn) */
+        b->gfirst = nxdgix;
     }
+    if (!grow((void**)&xdix, &maxxdix, nxdix + r->icount, sizeof *xdix) ||
+        !grow((void**)&xdgix, &maxxdgix, nxdgix + r->gcount, sizeof *xdgix)) {
+        return;
+    }
+    memcpy(&xdix[nxdix], &fr->dix[r->ifirst], (size_t)r->icount * sizeof *xdix);
+    memcpy(&xdgix[nxdgix], &fr->dgix[r->gfirst], (size_t)r->gcount * sizeof *xdgix);
+    nxdix += r->icount, nxdgix += r->gcount;
     b->count += r->icount;
     b->gcount += r->gcount;
     b->vend = r->first + r->n;
@@ -3506,6 +3861,7 @@ static void put_strip_slow(int list, const RD_STRIP* r) {
 static void put_strip_all(int list, const RD_STRIP* r, const RD_STATE* s, const RD_VTX* v, int n, int glow) {
     int kept_n = n - 2, fog = st_fogged[r->state], i, k, other, wide = vstride == (int)sizeof(GV);
     int gl = glow && (r->flags & RD_S_OFFSET);
+    const float* q = sh_map(r->state);
     uint32_t opaque = s->use_alpha ? 0 : 0xFF000000u;
     uint32_t off_and = list == RD_TRANS && s->use_alpha ? 0xFF000000u : 0, off_or = ~off_and & 0xFF000000u;
     BATCH* b;
@@ -3520,11 +3876,11 @@ static void put_strip_all(int list, const RD_STRIP* r, const RD_STATE* s, const 
     }
     b = nbatches > 0 ? &batches[nbatches - 1] : NULL;
     other = b != NULL && b->state != r->state && group_of_state(b->state) != group_of_state(r->state);
-    if (b == NULL || (b->count > 0 && b->count + 3 * kept_n > 3 * BATCH_TRIS) || b->list != list || b->offset != 0 ||
-        b->fog != fog || other) {
+    if (b == NULL || b->direct || (b->count > 0 && b->count + 3 * kept_n > 3 * BATCH_TRIS) || b->list != list ||
+        b->offset != 0 || b->fog != fog || other) {   /* (b->direct: as put_tri's) */
         if (b != NULL) {        /* (the frame-time log's count of what began it) */
             if (b->list != list) rd_gl1_stats.brk_list++;
-            else if (b->offset != 0) rd_gl1_stats.brk_off++;
+            else if (b->offset != 0 || b->direct) rd_gl1_stats.brk_off++;
             else if (b->fog != fog) rd_gl1_stats.brk_fog++;
             else if (other) rd_gl1_stats.brk_state++;
             else rd_gl1_stats.brk_full++;
@@ -3564,6 +3920,9 @@ static void put_strip_all(int list, const RD_STRIP* r, const RD_STATE* s, const 
         }
         o->x = c->x * w, o->y = c->y * w, o->z = z, o->w = w;
         o->u = c->u, o->v = c->v;
+        if (q != NULL) {
+            o->u = q[0] + o->u * q[1], o->v = q[2] + o->v * q[3];
+        }
         o->rgba = argb_to_rgba(c->base | opaque);
         o->off = gl ? argb_to_rgba((c->base & off_and) | off_or | (c->offset & 0xFFFFFFu)) : 0;
         if (wide) {
@@ -3588,6 +3947,8 @@ static void put_strip_all(int list, const RD_STRIP* r, const RD_STATE* s, const 
     rd_gl1_stats.tris += kept_n;
     last_tri = NULL;
 }
+
+
 
 static void put_strip(int list, const RD_STRIP* r) {
     static uint8_t* keep;
@@ -3665,11 +4026,11 @@ static void put_strip(int list, const RD_STRIP* r) {
     }
     b = nbatches > 0 ? &batches[nbatches - 1] : NULL;
     other = b != NULL && b->state != r->state && group_of_state(b->state) != group_of_state(r->state);
-    if (b == NULL || (b->count > 0 && b->count + 3 * kept_n > 3 * BATCH_TRIS) || b->list != list || b->offset != 0 ||
-        b->fog != fog || other) {
+    if (b == NULL || b->direct || (b->count > 0 && b->count + 3 * kept_n > 3 * BATCH_TRIS) || b->list != list ||
+        b->offset != 0 || b->fog != fog || other) {   /* (b->direct: as put_tri's) */
         if (b != NULL) {        /* (the frame-time log's count of what began it) */
             if (b->list != list) rd_gl1_stats.brk_list++;
-            else if (b->offset != 0) rd_gl1_stats.brk_off++;
+            else if (b->offset != 0 || b->direct) rd_gl1_stats.brk_off++;
             else if (b->fog != fog) rd_gl1_stats.brk_fog++;
             else if (other) rd_gl1_stats.brk_state++;
             else rd_gl1_stats.brk_full++;
@@ -3695,6 +4056,7 @@ static void put_strip(int list, const RD_STRIP* r) {
         (glow && !grow((void**)&gix, &maxgix, ngix + 3 * kept_n, sizeof *gix))) {
         return;
     }
+    const float* qs = sh_map(r->state);      /* ("sheets": its tile's u, v map) */
     for (k = 0; k < n; k++) {
         at[k] = 0xFFFFFFFFu;
     }
@@ -3737,6 +4099,9 @@ static void put_strip(int list, const RD_STRIP* r) {
                         w = depth_w(u, &g.z);
                     }
                     corner(&g, c, w, col);
+                }
+                if (qs != NULL) {
+                    g.u = qs[0] + g.u * qs[1], g.v = qs[2] + g.v * qs[3];
                 }
                 g.off = 0;
                 if (glow && (r->flags & RD_S_OFFSET)) {
@@ -3984,7 +4349,7 @@ static int late_ok(void) {
 static void glow_elements(const BATCH* b) {
     if (b->direct) {
         glColorPointer(4, GL_UNSIGNED_BYTE, (GLsizei)sizeof(GV), &fr->gv[0].off);
-        glDrawElements(GL_TRIANGLES, b->gcount, GL_UNSIGNED_INT, &fr->dgix[b->gfirst]);
+        glDrawElements(GL_TRIANGLES, b->gcount, GL_UNSIGNED_INT, &xdgix[b->gfirst]);
         glColorPointer(4, GL_UNSIGNED_BYTE, (GLsizei)sizeof(GV), &fr->gv[0].rgba);
     } else {
         glColorPointer(4, GL_UNSIGNED_BYTE, vstride, &verts[0].off);
@@ -4097,7 +4462,7 @@ static void draw_batches(int upto) {
         }
         set_state(&batches[drawn]);
         glDrawElements(GL_TRIANGLES, batches[drawn].count, GL_UNSIGNED_INT,
-                       batches[drawn].direct ? &fr->dix[batches[drawn].first] : &ix[batches[drawn].first]);
+                       batches[drawn].direct ? &xdix[batches[drawn].first] : &ix[batches[drawn].first]);
         if (batches[drawn].gcount > 0) {
             draw_glow(&batches[drawn]);
         }
@@ -4108,6 +4473,7 @@ static void draw_batches(int upto) {
         sent_verts += nverts;
         nverts = nix = 0;
         ngix = 0;
+        nxdix = nxdgix = 0;
         batches[drawn].gfirst = 0;
         batch_vbase = 0;
         batches[drawn].first = 0;
@@ -4143,6 +4509,14 @@ void rd_gl1_draw_frame(RD_FRAME* f, const uint32_t* palette, const RD_FOG* fog_o
     scan();
     vstride = any_fogged ? (int)sizeof(GV) : (int)offsetof(GV, s);
     tiles();
+    sheets_on = sheets_want && !atlas && !tex16;
+    {
+        extern int rd_uvwide_on;     /* (rd.c: its corners' u and v looked at only for the sheets) */
+        rd_uvwide_on = sheets_on;
+    }
+    if (sheets_on) {
+        sheets_states();
+    }
     nverts = nix = nbatches = drawn = sent_verts = 0;
     ngix = 0;
     batch_vbase = 0;
@@ -4571,13 +4945,19 @@ int rd_gl1_init(RD_GL_PROC proc) {
         clut_on = clut_want && e != NULL && strstr(e, "GL_EXT_paletted_texture") != NULL && glColorTableEXT != NULL;
         {   /* (GL_RGB565 is no internal format of OpenGL 1.x: Pinedra's driver takes it) */
             const char* v = (const char*)glGetString(GL_VERSION);
-            keep16 = keep16_want && v != NULL && strstr(v, "Pinedra") != NULL;
+            /* (IKA_KEEP16_ANY=1, a test's: on another driver too, the PC's GL to check the 16-bit forms by) */
+            keep16 = keep16_want && v != NULL && (strstr(v, "Pinedra") != NULL ||
+                                                   (getenv("IKA_KEEP16_ANY") != NULL && atoi(getenv("IKA_KEEP16_ANY")) != 0));
             if (keep16) {
                 tex16 = 1;
             }
             if (keep16_want) {
                 fprintf(stderr, "rd_gl1: textures kept at their 16 bits: %s\n", keep16 ? "on" : "off (not Pinedra's driver)");
             }
+        }
+        {
+            extern int rd_uvwide_on;     /* (from the first frame; rd_gl1_draw_frame keeps it to sheets_on after) */
+            rd_uvwide_on = sheets_want;
         }
         rd_strips_on = strips_want && ord_on && rd_feed_on;
         direct_on = direct_want && rd_strips_on && !winall_want;

@@ -35,7 +35,8 @@ typedef struct {
 	uint32_t opt_width, opt_lines;   // the picture the core draws: 640, 512, 480, 400 or 320 by 240 or 480
 	uint32_t opt_soft;               // the 3D textures in a picture of fewer lines: 0 sharp, 1 soft
 	uint32_t opt_chain;              // the chain's box in a picture of fewer lines: 1 large, 0 as the game has it
-	uint32_t opt_rotate;             // the picture turned a quarter, in a frame on end: 0 not, 1 to the left, 3 to the right
+	uint32_t opt_rotate;             // the picture's turn in quarters: 0 not, 1 to the left and 3 to the right (in a frame on
+	                                 // end: the OSD's Rotate, and Rotate with Flip), 2 half way round (Flip alone)
 } MisterJoyShm;
 
 #endif

@@ -86,6 +86,26 @@ typedef struct {
 static CTEX ctex[NCTEX];
 static unsigned ctex_epoch = 1;     /* moved on by ika_ta_frame at each render */
 
+/* the entries in use by their key's hash, chained (index + 1; 0 ends a chain): get_texture's search. It was a table of
+   the 1,024 last found by hash, and on a miss a walk of all 1,024 entries: 9% of the drawing's time in stage 4's late
+   frames on the DE10 (2026-12-02). An entry joins at its making and leaves when ctex_slot takes its slot; a key is in
+   at most one entry, so the one found is the one the walk found */
+#define NCHASH 2048
+static uint16_t chash_head[NCHASH], chash_next[NCTEX];
+static unsigned chash_of(uint32_t k0, uint32_t k1) { return ((k0 ^ k1 * 0x9E3779B1u) * 0x85EBCA6Bu) >> 21; }
+static void chash_add(CTEX *c)
+{
+    unsigned h = chash_of(c->key[0], c->key[1]);
+    chash_next[c - ctex] = chash_head[h];
+    chash_head[h] = (uint16_t)(c - ctex + 1);
+}
+static void chash_remove(CTEX *c)
+{
+    uint16_t *p = &chash_head[chash_of(c->key[0], c->key[1])], me = (uint16_t)(c - ctex + 1);
+    while (*p && *p != me) p = &chash_next[*p - 1];
+    if (*p) *p = chash_next[me - 1];
+}
+
 extern int ika_tex_live(uint32_t off, uint32_t n);
 static void free_later(void *p);     /* texels freed once the frame drawing them is done */      /* kamui.c: the n bytes at off are in an allocated texture block */
 
@@ -104,6 +124,7 @@ static CTEX *ctex_slot(void)
         if (pick < 0 || c->epoch < ctex[pick].epoch) pick = i;
     }
     if (pick < 0) return NULL;
+    chash_remove(&ctex[pick]);
     free_later(ctex[pick].t.texels);
     memset(&ctex[pick], 0, sizeof ctex[pick]);
     return &ctex[pick];
@@ -139,7 +160,7 @@ static const RD_TEXTURE *get_texture(uint32_t tcw, uint32_t tsp)
     int w = 8 << (tsp >> 3 & 7), h = 8 << (tsp & 7);
     int pf = tcw >> 27 & 7, mm = tcw >> 31 & 1, vq = tcw >> 30 & 1, nontw = tcw >> 26 & 1;
     uint32_t addr = (tcw & 0x1FFFFF) * 8, key[3];
-    int i, x, y;
+    int x, y;
     CTEX *c = NULL;
     uint8_t *out;
     size_t npx = (size_t)w * h, esz;
@@ -149,17 +170,16 @@ static const RD_TEXTURE *get_texture(uint32_t tcw, uint32_t tsp)
     key[0] = tcw & 0xFFFFFFFFu;
     key[1] = (uint32_t)(w | h << 16);
     key[2] = 0;
-    {   /* the one asked for last, most often (a model's strips share a texture); else one of the 1,024 last found, by
-           the key's hash; else the table's search (stage 4's 1,200 polygon headers a frame take turns with 300
-           textures: with 64 remembered the search was still 2 ms of a late frame on the DE10) */
-        static CTEX *last, *quick[1024];
-        unsigned q = ((key[0] ^ key[1] * 0x9E3779B1u) * 0x85EBCA6Bu) >> 22;
+    {   /* the one asked for last, most often (a model's strips share a texture); else the key's chain (chash_head:
+           stage 4's 1,200 polygon headers a frame take turns with 300 textures) */
+        static CTEX *last;
         if (last && last->inuse && last->key[0] == key[0] && last->key[1] == key[1]) c = last;
-        else if (quick[q] && quick[q]->inuse && quick[q]->key[0] == key[0] && quick[q]->key[1] == key[1]) c = quick[q];
-        else
-            for (i = 0; i < NCTEX; i++)
-                if (ctex[i].inuse && ctex[i].key[0] == key[0] && ctex[i].key[1] == key[1]) { c = &ctex[i]; break; }
-        if (c) last = c, quick[q] = c;
+        else {
+            unsigned e = chash_head[chash_of(key[0], key[1])];
+            for (; e; e = chash_next[e - 1])
+                if (ctex[e - 1].key[0] == key[0] && ctex[e - 1].key[1] == key[1]) { c = &ctex[e - 1]; break; }
+        }
+        if (c) last = c;
     }
     if (c) c->epoch = ctex_epoch;
     if (c && c->gen == vram_gen) return &c->t;
@@ -173,6 +193,7 @@ static const RD_TEXTURE *get_texture(uint32_t tcw, uint32_t tsp)
         c->inuse = 1;
         c->epoch = ctex_epoch;
         c->key[0] = key[0]; c->key[1] = key[1];
+        chash_add(c);
         c->addr = addr;
         c->t.texels = malloc(npx * 2);
         c->t.width = w; c->t.height = h; c->t.format = pf;

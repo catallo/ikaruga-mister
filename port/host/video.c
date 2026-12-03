@@ -324,7 +324,10 @@ void ika_video_render(void)
 #ifdef IKA_MISTER
     mister_gl_draw();                   /* the lists drawn by the Pinedra core's GL (port/mister), shown at the vblank */
 #else
-    rd_end_frame(frame, RD_WIDTH);
+    {   /* IKA_PCGL=1: the MiSTer's renderer on a GL of the PC's (host/gl_pc.c), for checking it; else rd_soft */
+        extern int ika_pcgl_on(void), ika_pcgl_draw(void);
+        if (!(ika_pcgl_on() && ika_pcgl_draw())) rd_end_frame(frame, RD_WIDTH);
+    }
 #endif
     ika_stat_part(ST_REND);
     ika_video_renders++;
@@ -390,6 +393,12 @@ void ika_video_frame(int index)
     capture_at(index);
 #ifdef IKA_MISTER
     if (shot_wanted((unsigned)index)) mister_gl_read(frame);     /* the drawn frame, before it is shown */
+#else
+    {
+        extern int ika_pcgl_on(void);
+        extern void ika_pcgl_read(uint32_t *argb);
+        if (ika_pcgl_on() && shot_wanted((unsigned)index)) ika_pcgl_read(frame);
+    }
 #endif
     if (shot_wanted((unsigned)index)) {
         char name[256];

@@ -294,14 +294,15 @@ static int joy_open(void) {
 }
 
 /* the OSD's options (mister_pinedra.c reads them as the game starts): the picture's width and lines, the 3D textures
-   soft, the chain's box large, the picture turned a quarter (1 left, 3 right). Returns their count (0: none, an older wrapper or no wrapper) */
+   soft, the chain's box large, the picture's turn in quarters (the OSD's Rotate 1, its Flip 2: 0 none, 1 a quarter to the
+   left, 2 half way round, 3 a quarter to the right). Returns their count (0: none, an older wrapper or no wrapper) */
 unsigned mister_options(int* width, int* lines, int* soft, int* chain, int* rotate) {
     unsigned seq;
     if (!joy_open() || joy->version < 3 || (seq = joy->opt_seq) == 0) {
         return 0;
     }
     *width = (int)joy->opt_width, *lines = (int)joy->opt_lines, *soft = joy->opt_soft != 0, *chain = joy->opt_chain != 0;
-    *rotate = joy->opt_rotate == 1 || joy->opt_rotate == 3 ? (int)joy->opt_rotate : 0;
+    *rotate = joy->opt_rotate <= 3 ? (int)joy->opt_rotate : 0;
     return seq;
 }
 

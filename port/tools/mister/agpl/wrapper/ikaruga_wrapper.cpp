@@ -193,7 +193,8 @@ const char g_items[] =
 	"O[44],3D textures,Sharp,Soft;"
 	"O[45],Chain box,Large,Original;"
 	"O[46],Mipmaps,On,Off;"
-	"O[49:48],Rotate,Off,Left,Right;"
+	"O[48],Rotate,Off,On;"
+	"O[49],Flip,Off,On;"
 	"O[50],HDMI integer scale,Off,On;"
 	"R[47],Reset game;"
 	"R[51],Test menu;"
@@ -206,7 +207,9 @@ bool g_run_test;    // the test program is what runs (the game ended with 20: it
 
 struct Options
 {
-	int lines = 240, width = 640, soft = 0, chain = 1, mipmaps = 1, rotate = 0;   // rotate: 0, 1 left, 3 right
+	// rotate: the picture's turn in quarters, the OSD's Rotate (1: a quarter to the left, in a frame on end) and Flip (2:
+	// half way round): 0, 1 left, 2 upside down, 3 right
+	int lines = 240, width = 640, soft = 0, chain = 1, mipmaps = 1, rotate = 0;
 	int scale = 0;   // the HDMI picture's size: 0 as MiSTer.ini's vscale_mode says, 1 whole multiples of its lines
 	bool operator==(const Options &o) const
 	{
@@ -238,7 +241,14 @@ void options_load()
 			else if (!strncmp(line, "chain=", 6)) g_opt.chain = strncmp(line + 6, "original", 8) != 0;
 			else if (sscanf(line, "mipmaps=%d", &v) == 1) g_opt.mipmaps = v != 0;
 			else if (sscanf(line, "hdmi_scale=%d", &v) == 1) g_opt.scale = v == 1;
-			else if (!strncmp(line, "rotate=", 7)) g_opt.rotate = !strncmp(line + 7, "left", 4) ? 1 : !strncmp(line + 7, "right", 5) ? 3 : 0;
+			// (rotate=left and rotate=right are the OSD's of before, with Left and Right: right is Rotate and Flip)
+			else if (!strncmp(line, "rotate=", 7))
+			{
+				const char *v = line + 7;
+				if (!strncmp(v, "right", 5)) g_opt.rotate = 3;
+				else g_opt.rotate = (g_opt.rotate & 2) | (!strncmp(v, "on", 2) || !strncmp(v, "left", 4) ? 1 : 0);
+			}
+			else if (!strncmp(line, "flip=", 5)) g_opt.rotate = (g_opt.rotate & 1) | (!strncmp(line + 5, "on", 2) ? 2 : 0);
 		}
 		fclose(f);
 		return;
@@ -262,9 +272,9 @@ void options_save()
 	snprintf(tmp, sizeof(tmp), "%s.new", kOptions);
 	FILE *f = fopen(tmp, "we");
 	if (!f) return;
-	fprintf(f, "lines=%d\nwidth=%d\ntextures=%s\nchain=%s\nmipmaps=%d\nrotate=%s\nhdmi_scale=%d\n", g_opt.lines,
+	fprintf(f, "lines=%d\nwidth=%d\ntextures=%s\nchain=%s\nmipmaps=%d\nrotate=%s\nflip=%s\nhdmi_scale=%d\n", g_opt.lines,
 		g_opt.width, g_opt.soft ? "soft" : "sharp", g_opt.chain ? "large" : "original", g_opt.mipmaps,
-		g_opt.rotate == 1 ? "left" : g_opt.rotate == 3 ? "right" : "off", g_opt.scale);
+		g_opt.rotate & 1 ? "on" : "off", g_opt.rotate & 2 ? "on" : "off", g_opt.scale);
 	fclose(f);
 	rename(tmp, kOptions);
 }
@@ -301,7 +311,8 @@ void options_start()
 	user_io_status_set("[44]", g_opt.soft);
 	user_io_status_set("[45]", !g_opt.chain);
 	user_io_status_set("[46]", !g_opt.mipmaps);
-	user_io_status_set("[49:48]", g_opt.rotate == 1 ? 1 : g_opt.rotate == 3 ? 2 : 0);
+	user_io_status_set("[48]", g_opt.rotate & 1);
+	user_io_status_set("[49]", g_opt.rotate >> 1 & 1);
 	user_io_status_set("[50]", g_opt.scale);
 	if (g_opt.scale) cfg.vscale_mode = (uint8_t)g_opt.scale;   // (put on the mode as the game opens its picture: the mode changes)
 	for (int b = kOptFirst; b <= kOptLast; b++) user_io_status_trigger_bit(b);
@@ -321,8 +332,7 @@ bool options_poll()
 	o.soft = user_io_status_get("[44]") != 0;
 	o.chain = !user_io_status_get("[45]");
 	o.mipmaps = !user_io_status_get("[46]");
-	uint32_t r = user_io_status_get("[49:48]");
-	o.rotate = r == 1 ? 1 : r == 2 ? 3 : 0;
+	o.rotate = (user_io_status_get("[48]") ? 1 : 0) | (user_io_status_get("[49]") ? 2 : 0);
 	o.scale = user_io_status_get("[50]") != 0;
 	if (!(o == g_opt))
 	{

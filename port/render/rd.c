@@ -176,6 +176,7 @@ static __attribute__((section(".text.nlhot"))) int add_state(const RD_STATE* s) 
     rd_frame->seen[rd_frame->nstates] = 0;
 #endif
     rd_frame->kind[rd_frame->nstates] = (uint8_t)(rd_frame->by_strips && rd_state_kind != NULL ? rd_state_kind(s) : 0);
+    rd_frame->uvwide[rd_frame->nstates] = 0;
     return rd_frame->nstates++;
 }
 
@@ -373,6 +374,18 @@ int rd_strips_on;
 int rd_strip_tested;        /* set around rd_strip by a front end whose strip's triangles are all to be drawn (RD_S_TESTED) */
 int (*rd_state_kind)(const RD_STATE* s);
 int rd_direct_test;     /* a test's: 1 no strip with a corner far off the screen made direct, 2 none past any edge */
+/* rd_uvwide_on: uvwide wanted (rd_gl1's "sheets", the one that reads it). Off, its four float comparisons a corner are
+   not made: the Cortex-A9 stalls on each, and strip_store asks them of every corner */
+int rd_uvwide_on;
+
+/* a corner's u and v within -0.25 to 1.25, on the floats' bits (not a number: not within, as the comparisons had it):
+   up to 1.25's bits with no sign, or with the sign up to 0.25's */
+static uint32_t uv_in(float u, float v) {
+    uint32_t a, b;
+    memcpy(&a, &u, sizeof a);
+    memcpy(&b, &v, sizeof b);
+    return ((a <= 0x3FA00000u) | (a - 0x80000000u <= 0x3E800000u)) & ((b <= 0x3FA00000u) | (b - 0x80000000u <= 0x3E800000u));
+}
 
 static int feed_grow(void** p, int* room, int want, size_t size, int first) {
     if (want > *room) {
@@ -457,7 +470,7 @@ static int strip_store(const RD_STATE* s, int st, const RD_VTX* v, int n) {
     const uint8_t* keep_of = NULL;
     int fog = s->fog == RD_FOG_TABLE ? 0 : s->fog == RD_FOG_TABLE2 ? 1 : -1;
     uint32_t zmax = 0, big = 0, z0 = feed_bits(v[0].z), off = 0, alpha = 0xFF000000u;
-    int xlo = 1, xhi = 1, ylo = 1, yhi = 1, zsame = 1, zbad = 0;
+    int xlo = 1, xhi = 1, ylo = 1, yhi = 1, zsame = 1, zbad = 0, uvwide = 0;
     if (fr->ncorners + n > fr->maxcorners) {
         int m = fr->maxcorners ? fr->maxcorners * 2 : 32768;
         RD_VTX* p;
@@ -491,6 +504,14 @@ static int strip_store(const RD_STATE* s, int st, const RD_VTX* v, int n) {
         zbad |= !feed_usable(z);
         off |= v[k].offset & 0xFFFFFFu;
         alpha &= v[k].base;
+    }
+    if (rd_uvwide_on) {
+        for (k = 0; k < n; k++) {
+            uvwide |= !uv_in(v[k].u, v[k].v);
+        }
+    }
+    if (uvwide) {
+        fr->uvwide[st] = 1;
     }
     if (alpha == 0xFF000000u) {
         flags |= RD_S_SOLIDA;
@@ -660,6 +681,9 @@ static int add_tri(int list, int state, const RD_VTX* a, const RD_VTX* b, const 
     t->v[0] = *a;
     t->v[1] = *b;
     t->v[2] = *c;
+    if (rd_uvwide_on && !(uv_in(a->u, a->v) & uv_in(b->u, b->v) & uv_in(c->u, c->v))) {
+        rd_frame->uvwide[state] = 1;     /* (as strip_store's) */
+    }
     if (rd_frame->feed.on) {
         feed_tri(list, state, t, rd_frame->ntris[list] - 1);
     }

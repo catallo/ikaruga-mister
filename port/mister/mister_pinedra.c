@@ -34,7 +34,8 @@ static int surf_w, surf_h;
 /* the chain's box drawn longer in a picture of fewer lines (host/ta.c's ika_hud_wide; IKA_HUD_WIDE=0: as the game has it) */
 extern int ika_hud_wide;
 static int chain_large = 1;        /* the OSD's "Chain box": large (the default) or as the game has it */
-static int turned;                 /* the OSD's "Rotate": the picture a quarter to the left (1) or the right (3), in a frame on end */
+static int turned;                 /* the OSD's "Rotate" and "Flip", in quarters: a quarter to the left (1) or the right (3), in a
+                                       frame on end; half way round (2), in the frame as it is */
 static void hud_wide_set(int lines) {
     const char* e = getenv("IKA_HUD_WIDE");
     ika_hud_wide = lines < RD_HEIGHT && chain_large && !(e != NULL && atoi(e) == 0);
@@ -90,7 +91,7 @@ static int gl_open(void) {
             surf_w = ow, surf_h = oh, chain_large = ochain, turned = orot;
             fprintf(stderr, "gl: the OSD's options: the core's picture %dx%d, the 3D textures %s, the chain's box %s, %s\n",
                     surf_w, surf_h, osoft ? "soft" : "sharp", ochain ? "large" : "as the game's",
-                    orot == 1 ? "turned to the left" : orot == 3 ? "turned to the right" : "not turned");
+                    orot == 1 ? "turned to the left" : orot == 3 ? "turned to the right" : orot == 2 ? "upside down" : "not turned");
         } else if (r != NULL && sscanf(r, "%dx%d", &surf_w, &surf_h) == 2 && surf_w > 0 && surf_h > 0) {
             fprintf(stderr, "gl: IKA_RES: the core's picture %dx%d\n", surf_w, surf_h);
         } else {
@@ -101,11 +102,11 @@ static int gl_open(void) {
             fprintf(stderr, "gl: the core's picture %dx%d (IKA_RES=640x480: every line)\n", surf_w, surf_h);
         }
     }
-    {   /* IKA_TURN=1 or 3 (a test's, without the wrapper): turned as the OSD's "Rotate" */
+    {   /* IKA_TURN=1, 2 or 3 (a test's, without the wrapper): turned as the OSD's "Rotate" and "Flip" */
         const char* t = getenv("IKA_TURN");
-        if (t != NULL && (atoi(t) == 1 || atoi(t) == 3)) turned = atoi(t);
+        if (t != NULL && atoi(t) >= 1 && atoi(t) <= 3) turned = atoi(t);
     }
-    if (turned) {
+    if (turned & 1) {
         /* the picture turned a quarter: the frame on end, the game drawn turned into it (rd_gl1_turn), for a screen
            that lies as a television's. 480 by 640 for the game's 640 by 480; for the picture of fewer lines (640 by
            240) three quarters of it each way, 360 by 480: square pixels as the other (whatever shape the scaler
@@ -116,12 +117,12 @@ static int gl_open(void) {
         else surf_w = RD_HEIGHT, surf_h = RD_WIDTH;
         if (!pnd_open(surf_w, surf_h)) {
             fprintf(stderr, "gl: no %dx%d context for the turned picture: not turned\n", surf_w, surf_h);
-            surf_w = w0, surf_h = h0, turned = 0;
+            surf_w = w0, surf_h = h0, turned &= 2;     /* (upside down, if flipped, in the frame as it was) */
         } else {
             fprintf(stderr, "gl: the picture turned: the core's frame %dx%d\n", surf_w, surf_h);
         }
     }
-    if (!turned && !pnd_open(surf_w, surf_h)) {
+    if (!(turned & 1) && !pnd_open(surf_w, surf_h)) {
         fprintf(stderr, "gl: no %dx%d context\n", surf_w, surf_h);
         if (surf_w == RD_WIDTH && surf_h == RD_HEIGHT) {
             close_gl();
@@ -147,12 +148,20 @@ static int gl_open(void) {
     /* tiny=0.5: a 3D strip's triangle under half a pixel of area not drawn (rd_gl1.c, strip_culled) */
     /* cutout: the translucent list's strips with a one-bit-alpha texture and opaque corners drawn as punch-through */
     /* strips: the lists kept and drawn as strips, a corner made once (rd.c's strip_store, rd_gl1.c's put_strip) */
+    /* direct and sheets (rd_gl1.c, 2026-12-02): mended and checked on the PC's GL, but off: on the cabinet "direct" took
+       stage 4 from 0.2% of the frames late to 16.7% (the render's time doubled: its batches drawn from the frame's
+       whole array of corners), and "sheets" (100 draws a frame fewer) made no frame sooner. The words turn them on. */
     /* glowt: the offset colours (a lit model's highlights) corner by corner, by a second additive draw (rd_gl1.c,
        draw_glow), the translucent list's too: the PVR's lighting, where one a triangle drew flat bright triangles */
+    /* k16m=14 ("keep16", 2026-12-03): the RGB565 and ARGB4444 textures and the palettes kept in the core's memory at
+       their 16 bits (the core reads half as much): stage 4 as a game on the cabinet, 35 frames late where 77 were (the
+       same build). Not ARGB1555 (1): Pinedra's driver (20261126) draws such a texture kept at 16 bits without its
+       see-through texels (stage 2's girders solid); it stays at 32. The others checked against 32 bits on the cabinet,
+       stage 2's boss: within 8 levels. "k1555=1" (unproven on the cabinet) sends ARGB1555 in the other order */
     {   /* IKA_GL1: the words; IKA_GL1_ADD: words more, after the ones in use (the launcher's look.txt: "lod=0") */
         static char words[512];
         const char* w = getenv("IKA_GL1"), *add = getenv("IKA_GL1_ADD");
-        snprintf(words, sizeof words, "%s %s", w != NULL ? w : "less pool clut merge order feed glowt strips cutout tiny=0.5",
+        snprintf(words, sizeof words, "%s %s", w != NULL ? w : "less pool clut merge order feed glowt strips cutout tiny=0.5 k16m=14",
                  add != NULL ? add : "");
         rd_gl1_options(words);
     }
@@ -164,7 +173,7 @@ static int gl_open(void) {
     }
     rd_gl1_turn(turned);
     rd_gl1_size(surf_w, surf_h);
-    hud_wide_set(turned ? RD_HEIGHT : surf_h);      /* (turned, the game keeps three quarters of its lines at the least: the box as it is) */
+    hud_wide_set(turned & 1 ? RD_HEIGHT : surf_h);      /* (turned, the game keeps three quarters of its lines at the least: the box as it is) */
     {   /* IKA_VIEW=w,h (a measurement): the picture drawn into that much of the screen's corner, so the core fills
            fewer pixels for the same triangles (is a late frame the core's fill, or its triangles?) */
         const char* v = getenv("IKA_VIEW");

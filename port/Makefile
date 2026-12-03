@@ -122,10 +122,9 @@ SNDF    := -DARM7_JIT -marm
 endif
 # CvS2's renderer (render/), its software back end on pthreads
 RENDS   := $(patsubst render/%.c,$(B)/render/%.o,$(filter-out render/rd_gl1%.c,$(wildcard render/*.c)))
-# rd_gl1 (OpenGL 1.4's fixed function, the Pinedra core's) only in the MiSTer build
-ifeq ($(TARGET),mister)
+# rd_gl1 (OpenGL 1.4's fixed function, the Pinedra core's): the MiSTer's renderer
+# (and in the PC's, for host/gl_pc.c's IKA_PCGL: the MiSTer's renderer checked on the PC)
 RENDS   += $(B)/render/rd_gl1.o $(B)/render/rd_gl1_tex.o
-endif
 
 # libchdr (ext/libchdr, the Capcom vs. SNK 2 port's copy: its codecs, with dr_flac, LZMA, miniz and zstd), for the
 # GD-ROM's CHD that host/unpack.c reads at the first start: only the sectors' data, so no ECC, subcode or CRC
@@ -173,7 +172,7 @@ $(B)/mister/%.o: mister/%.c mister/*.h host/host.h $(PGSTAMP)
 
 $(B)/snd/%.o: snd/%.c snd/*.h $(PGSTAMP)
 	@mkdir -p $(@D)
-	$(CC) -c -O2 -std=gnu11 -w $(PGF) $(ARCHF) $(SNDF) -I$(HERE)/snd $< -o $@
+	$(CC) -c -O2 -g -std=gnu11 -w $(PGF) $(ARCHF) $(SNDF) -I$(HERE)/snd $< -o $@
 
 $(B)/render/%.o: render/%.c render/rd.h render/rd_list.h $(PGSTAMP)
 	@mkdir -p $(@D)

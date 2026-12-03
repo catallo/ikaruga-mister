@@ -246,6 +246,8 @@ def big_boss_update(t):
     speed = 0.0 if k == 3 else (0.0, 0.02, 0.04, 0.034)[k % 4]
     arms = [((k + i) % 5, 0.0, (0, 0, 0, 0), (0x0082, 0xFFFF, 0x00FF, 0x0082)) for i in range(3)]
     lit = tuple(0x80 if (k >> i) & 1 else 0 for i in range(3))
+    if k == 17:     # state 3, setting 1, timer 0x708, arm 2 with four pieces gone: its beam (lbeam_make's arguments)
+        lit = (0x80, 0x80, 0x80)
     fields = [(0x0C, '<H', 0 if k % 4 != 1 else 3),          # its hit object's hit points (at +8 of it)
               (0x44, 'B', st), (0x45, 'B', k % 3), (0x46, 'B', k % 2), (0x47, 'B', (k >> 1) & 1),
               (0x48, '<H', 0x706 if k == 8 else TIMERS[k % len(TIMERS)]),   # call 9: state 3's last frame before 0x708
